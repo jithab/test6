@@ -1,0 +1,2411 @@
+{
+  "title": "»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",
+  "entries": [
+    {
+      "group": "noun",
+      "word": "Arzt",
+      "meaning": "doctor; physician",
+      "sentences": [
+        51,
+        245,
+        256,
+        257,
+        261,
+        263
+      ],
+      "ipa": "ˈaɾtst"
+    },
+    {
+      "group": "noun",
+      "word": "Beispiel",
+      "meaning": "example",
+      "sentences": [
+        20,
+        38,
+        90,
+        169,
+        206,
+        218,
+        271
+      ],
+      "ipa": "bˈaɪʃpiːl"
+    },
+    {
+      "group": "noun",
+      "word": "Ding",
+      "meaning": "thing",
+      "sentences": [
+        22,
+        33,
+        185,
+        247
+      ],
+      "ipa": "dˈɪŋ"
+    },
+    {
+      "group": "noun",
+      "word": "Frage",
+      "meaning": "question",
+      "sentences": [
+        0,
+        8,
+        9,
+        14,
+        24,
+        26,
+        33,
+        35,
+        67,
+        141,
+        198,
+        209,
+        241,
+        255,
+        261,
+        263,
+        275,
+        295
+      ],
+      "ipa": "frˈɑːɡə"
+    },
+    {
+      "group": "noun",
+      "word": "Gehirn",
+      "meaning": "brain",
+      "sentences": [
+        37,
+        40,
+        41,
+        188
+      ],
+      "ipa": "ɡəhˈɪɾn"
+    },
+    {
+      "group": "noun",
+      "word": "Gesellschaft",
+      "meaning": "society",
+      "sentences": [
+        51,
+        224,
+        248,
+        292
+      ],
+      "ipa": "ɡəzˈɛlʃaft"
+    },
+    {
+      "group": "noun",
+      "word": "Jahr",
+      "meaning": "year",
+      "sentences": [
+        57,
+        60,
+        93,
+        99,
+        125,
+        149,
+        150,
+        193,
+        273
+      ],
+      "ipa": "jˈɑːɾ"
+    },
+    {
+      "group": "noun",
+      "word": "Leben",
+      "meaning": "life",
+      "sentences": [
+        8,
+        189,
+        203,
+        217,
+        236,
+        241,
+        244,
+        245,
+        247,
+        253,
+        274,
+        276
+      ],
+      "ipa": "lˈeːbən"
+    },
+    {
+      "group": "noun",
+      "word": "Longevity",
+      "meaning": "longevity; extended lifespan",
+      "sentences": [
+        147,
+        151,
+        173,
+        178,
+        191,
+        218,
+        227,
+        229,
+        236
+      ],
+      "ipa": "(en)lɒndʒˈɛvɪti(de)"
+    },
+    {
+      "group": "noun",
+      "word": "Medikament",
+      "meaning": "medication; drug",
+      "sentences": [
+        57,
+        70,
+        90,
+        99,
+        139,
+        140,
+        161,
+        169,
+        179
+      ],
+      "ipa": "mˌeːdiːkamˈɛnt"
+    },
+    {
+      "group": "noun",
+      "word": "Medizin",
+      "meaning": "medicine",
+      "sentences": [
+        0,
+        4,
+        17,
+        20,
+        21,
+        27,
+        79,
+        86,
+        152,
+        193,
+        271,
+        284,
+        296
+      ],
+      "ipa": "mˌeːdiːtsˈiːn"
+    },
+    {
+      "group": "noun",
+      "word": "Mensch",
+      "meaning": "human being; person",
+      "sentences": [
+        8,
+        29,
+        39,
+        54,
+        57,
+        70,
+        96,
+        110,
+        139,
+        149,
+        154,
+        167,
+        170,
+        188,
+        202,
+        203,
+        244,
+        246,
+        250,
+        254,
+        259
+      ],
+      "ipa": "mˈɛnʃ"
+    },
+    {
+      "group": "noun",
+      "word": "Moment",
+      "meaning": "moment",
+      "sentences": [
+        149,
+        152,
+        262,
+        267
+      ],
+      "ipa": "moːmˈɛnt"
+    },
+    {
+      "group": "noun",
+      "word": "Möglichkeit",
+      "meaning": "possibility",
+      "sentences": [
+        34,
+        47,
+        59,
+        91,
+        257
+      ],
+      "ipa": "mˈøːklɪçkˌaɪt"
+    },
+    {
+      "group": "noun",
+      "word": "Risiko",
+      "meaning": "risk",
+      "sentences": [
+        48,
+        50,
+        59,
+        170,
+        234
+      ],
+      "ipa": "rˈiːziːkˌoː"
+    },
+    {
+      "group": "noun",
+      "word": "Superpille",
+      "meaning": "wonder drug; super-pill",
+      "sentences": [
+        80,
+        102,
+        103,
+        143,
+        146,
+        194
+      ],
+      "ipa": "zˈuːpɜpˌɪlə"
+    },
+    {
+      "group": "noun",
+      "word": "Sünde",
+      "meaning": "sin",
+      "sentences": [
+        246,
+        276,
+        281,
+        286,
+        288
+      ],
+      "ipa": "zˈʏndə"
+    },
+    {
+      "group": "noun",
+      "word": "Ärztin",
+      "meaning": "female doctor; physician",
+      "sentences": [
+        1,
+        51,
+        73,
+        256,
+        257,
+        261,
+        263
+      ],
+      "ipa": "ˈɛɾtstɪn"
+    },
+    {
+      "group": "verb",
+      "word": "bekommen",
+      "meaning": "to get; to receive",
+      "sentences": [
+        78,
+        119,
+        244,
+        277
+      ],
+      "ipa": "bəkˈɔmən"
+    },
+    {
+      "group": "verb",
+      "word": "brauchen",
+      "meaning": "to need",
+      "sentences": [
+        66,
+        146,
+        188,
+        189,
+        194,
+        213
+      ],
+      "ipa": "bɾˈaʊxən"
+    },
+    {
+      "group": "verb",
+      "word": "denken",
+      "meaning": "to think",
+      "sentences": [
+        31,
+        73,
+        123,
+        254
+      ],
+      "ipa": "dˈɛŋkən"
+    },
+    {
+      "group": "verb",
+      "word": "dürfen",
+      "meaning": "may; to be allowed to",
+      "sentences": [
+        0,
+        17,
+        23,
+        122,
+        187,
+        203,
+        242,
+        261,
+        264,
+        296
+      ],
+      "ipa": "dˈʏɾfən"
+    },
+    {
+      "group": "verb",
+      "word": "entscheiden",
+      "meaning": "to decide",
+      "sentences": [
+        78,
+        119,
+        121,
+        232,
+        247
+      ],
+      "ipa": "ɛntʃˈaɪdən"
+    },
+    {
+      "group": "verb",
+      "word": "finden",
+      "meaning": "to find",
+      "sentences": [
+        10,
+        12,
+        52,
+        63,
+        266
+      ],
+      "ipa": "fˈɪndən"
+    },
+    {
+      "group": "verb",
+      "word": "geben",
+      "meaning": "to give",
+      "sentences": [
+        25,
+        31,
+        32,
+        54,
+        60,
+        80,
+        83,
+        86,
+        103,
+        104,
+        106,
+        117,
+        118,
+        124,
+        130,
+        132,
+        138,
+        158,
+        160,
+        165,
+        168,
+        193,
+        240,
+        257,
+        263,
+        271,
+        273
+      ],
+      "ipa": "ɡˈeːbən"
+    },
+    {
+      "group": "verb",
+      "word": "gehen",
+      "meaning": "to go",
+      "sentences": [
+        40,
+        79,
+        98,
+        176,
+        198,
+        204,
+        267,
+        278
+      ],
+      "ipa": "ɡˈeːən"
+    },
+    {
+      "group": "verb",
+      "word": "heißen",
+      "meaning": "to be called; to mean",
+      "sentences": [
+        30,
+        61,
+        148,
+        172,
+        199,
+        213,
+        229
+      ],
+      "ipa": "hˈaɪsən"
+    },
+    {
+      "group": "verb",
+      "word": "kommen",
+      "meaning": "to come",
+      "sentences": [
+        27,
+        99,
+        133,
+        144,
+        200
+      ],
+      "ipa": "kˈɔmən"
+    },
+    {
+      "group": "verb",
+      "word": "kosten",
+      "meaning": "to cost",
+      "sentences": [
+        81,
+        127,
+        144,
+        162
+      ],
+      "ipa": "kˈɔstən"
+    },
+    {
+      "group": "verb",
+      "word": "leben",
+      "meaning": "to live",
+      "sentences": [
+        149,
+        150,
+        205,
+        212,
+        222,
+        228
+      ],
+      "ipa": "lˈeːbən"
+    },
+    {
+      "group": "verb",
+      "word": "machen",
+      "meaning": "to make; to do",
+      "sentences": [
+        23,
+        25,
+        81,
+        84,
+        95,
+        110,
+        112,
+        129,
+        135,
+        140,
+        146,
+        195,
+        196,
+        197,
+        207,
+        210,
+        215,
+        217,
+        229,
+        232,
+        263,
+        268,
+        272,
+        287,
+        294
+      ],
+      "ipa": "mˈaxən"
+    },
+    {
+      "group": "verb",
+      "word": "müssen",
+      "meaning": "to have to; must",
+      "sentences": [
+        49,
+        53,
+        55,
+        61,
+        84,
+        96,
+        110,
+        114,
+        116,
+        142,
+        146,
+        171,
+        173,
+        196,
+        197,
+        200,
+        221,
+        276
+      ],
+      "ipa": "mˈʏsən"
+    },
+    {
+      "group": "verb",
+      "word": "nehmen",
+      "meaning": "to take",
+      "sentences": [
+        37,
+        59,
+        139,
+        247,
+        272,
+        277,
+        290
+      ],
+      "ipa": "nˈeːmən"
+    },
+    {
+      "group": "verb",
+      "word": "sagen",
+      "meaning": "to say",
+      "sentences": [
+        31,
+        53,
+        68,
+        72,
+        120,
+        122,
+        129,
+        131,
+        139,
+        143,
+        159,
+        221,
+        237,
+        242,
+        254,
+        260,
+        267,
+        280,
+        281
+      ],
+      "ipa": "zˈɑːɡən"
+    },
+    {
+      "group": "verb",
+      "word": "sollen",
+      "meaning": "should; to be supposed to",
+      "sentences": [
+        40,
+        74,
+        131,
+        215,
+        233,
+        254,
+        256
+      ],
+      "ipa": "zˈɔlən"
+    },
+    {
+      "group": "verb",
+      "word": "verhindern",
+      "meaning": "to prevent",
+      "sentences": [
+        50,
+        53,
+        55,
+        57,
+        61
+      ],
+      "ipa": "fɛɾhˈɪndɜn"
+    },
+    {
+      "group": "verb",
+      "word": "werden",
+      "meaning": "to become",
+      "sentences": [
+        3,
+        11,
+        27,
+        33,
+        34,
+        50,
+        62,
+        63,
+        75,
+        76,
+        79,
+        99,
+        103,
+        106,
+        108,
+        109,
+        110,
+        115,
+        119,
+        128,
+        153,
+        157,
+        170,
+        185,
+        187,
+        194,
+        210,
+        212,
+        234,
+        235,
+        237,
+        270
+      ],
+      "ipa": "vˈɛɾdən"
+    },
+    {
+      "group": "verb",
+      "word": "wissen",
+      "meaning": "to know",
+      "sentences": [
+        29,
+        105,
+        197,
+        201,
+        229,
+        289
+      ],
+      "ipa": "vˈɪsən"
+    },
+    {
+      "group": "verb",
+      "word": "wollen",
+      "meaning": "to want",
+      "sentences": [
+        47,
+        51,
+        63,
+        143,
+        149,
+        154,
+        171,
+        177,
+        205,
+        236,
+        292
+      ],
+      "ipa": "vˈɔlən"
+    },
+    {
+      "group": "verb",
+      "word": "zeigen",
+      "meaning": "to show",
+      "sentences": [
+        57,
+        64,
+        164,
+        177
+      ],
+      "ipa": "tsˈaɪɡən"
+    },
+    {
+      "group": "adjective",
+      "word": "anderer",
+      "meaning": "other; different",
+      "sentences": [
+        53,
+        55,
+        133,
+        138,
+        179,
+        188,
+        238,
+        244,
+        263
+      ],
+      "ipa": "ˈandərɜ"
+    },
+    {
+      "group": "adjective",
+      "word": "ethisch",
+      "meaning": "ethical",
+      "sentences": [
+        7,
+        8,
+        33,
+        137,
+        198,
+        254
+      ],
+      "ipa": "ˈeːtɪʃ"
+    },
+    {
+      "group": "adjective",
+      "word": "ganz",
+      "meaning": "whole; entire",
+      "sentences": [
+        158,
+        160,
+        223,
+        225,
+        228
+      ],
+      "ipa": "ɡˈants"
+    },
+    {
+      "group": "adjective",
+      "word": "gesund",
+      "meaning": "healthy",
+      "sentences": [
+        151,
+        179,
+        192,
+        215
+      ],
+      "ipa": "ɡəzˈʊnt"
+    },
+    {
+      "group": "adjective",
+      "word": "individuell",
+      "meaning": "individual",
+      "sentences": [
+        80,
+        102,
+        199,
+        215,
+        217
+      ],
+      "ipa": "ˌɪndiːvˌiːduːˈɛl"
+    },
+    {
+      "group": "adverb",
+      "word": "aber",
+      "meaning": "however; but",
+      "sentences": [
+        49,
+        73,
+        104,
+        152,
+        185,
+        250,
+        259
+      ],
+      "ipa": "ˈɑːbɜ"
+    },
+    {
+      "group": "adverb",
+      "word": "also",
+      "meaning": "so; therefore",
+      "sentences": [
+        67,
+        151,
+        169,
+        203,
+        274
+      ],
+      "ipa": "ˈalzoː"
+    },
+    {
+      "group": "adverb",
+      "word": "auch",
+      "meaning": "also; too",
+      "sentences": [
+        13,
+        20,
+        22,
+        23,
+        25,
+        37,
+        41,
+        45,
+        51,
+        54,
+        70,
+        75,
+        82,
+        83,
+        86,
+        98,
+        125,
+        136,
+        138,
+        143,
+        157,
+        166,
+        172,
+        174,
+        202,
+        206,
+        210,
+        216,
+        236,
+        246,
+        247,
+        253,
+        263
+      ],
+      "ipa": "ˈaʊx"
+    },
+    {
+      "group": "adverb",
+      "word": "dafür",
+      "meaning": "for it; in favor of it",
+      "sentences": [
+        50,
+        64,
+        111,
+        120,
+        124,
+        146
+      ],
+      "ipa": "dɑːfˈyːɾ"
+    },
+    {
+      "group": "adverb",
+      "word": "damit",
+      "meaning": "with it; so that",
+      "sentences": [
+        5,
+        38,
+        45,
+        147,
+        198
+      ],
+      "ipa": "dɑːmˈɪt"
+    },
+    {
+      "group": "adverb",
+      "word": "dann",
+      "meaning": "then",
+      "sentences": [
+        30,
+        55,
+        57,
+        78,
+        96,
+        107,
+        130,
+        140,
+        234,
+        235,
+        238,
+        255,
+        289,
+        291
+      ],
+      "ipa": "dˈan"
+    },
+    {
+      "group": "adverb",
+      "word": "dazu",
+      "meaning": "in addition; for that",
+      "sentences": [
+        43,
+        45,
+        66,
+        78,
+        133,
+        158,
+        193,
+        216,
+        240
+      ],
+      "ipa": "dɑːtsˈuː"
+    },
+    {
+      "group": "adverb",
+      "word": "deswegen",
+      "meaning": "therefore; for that reason",
+      "sentences": [
+        23,
+        124,
+        220,
+        237
+      ],
+      "ipa": "dˈɛsveːɡən"
+    },
+    {
+      "group": "adverb",
+      "word": "doch",
+      "meaning": "however; after all",
+      "sentences": [
+        33,
+        154,
+        200,
+        234,
+        236,
+        277
+      ],
+      "ipa": "dˈɔx"
+    },
+    {
+      "group": "adverb",
+      "word": "eigentlich",
+      "meaning": "actually; really",
+      "sentences": [
+        30,
+        34,
+        116,
+        121,
+        142,
+        143,
+        147,
+        151,
+        179
+      ],
+      "ipa": "ˈaɪɡəntlɪç"
+    },
+    {
+      "group": "adverb",
+      "word": "einfach",
+      "meaning": "simply; easily",
+      "sentences": [
+        72,
+        75,
+        148,
+        167,
+        180,
+        215
+      ],
+      "ipa": "ˈaɪnfˌax"
+    },
+    {
+      "group": "adverb",
+      "word": "ganz",
+      "meaning": "quite; entirely",
+      "sentences": [
+        207,
+        238,
+        268,
+        274
+      ],
+      "ipa": "ɡˈants"
+    },
+    {
+      "group": "adverb",
+      "word": "gerade",
+      "meaning": "just; right now",
+      "sentences": [
+        31,
+        58,
+        159,
+        195
+      ],
+      "ipa": "ɡərˈɑːdə"
+    },
+    {
+      "group": "adverb",
+      "word": "gesund",
+      "meaning": "healthily",
+      "sentences": [
+        150,
+        157,
+        205,
+        212
+      ],
+      "ipa": "ɡəzˈʊnt"
+    },
+    {
+      "group": "adverb",
+      "word": "immer",
+      "meaning": "always",
+      "sentences": [
+        20,
+        72,
+        96,
+        136,
+        153,
+        211
+      ],
+      "ipa": "ˈɪmɜ"
+    },
+    {
+      "group": "adverb",
+      "word": "irgendwann",
+      "meaning": "sometime; at some point",
+      "sentences": [
+        75,
+        79,
+        134,
+        277
+      ],
+      "ipa": "ˈɪɾɡəndvˌan"
+    },
+    {
+      "group": "adverb",
+      "word": "jetzt",
+      "meaning": "now",
+      "sentences": [
+        69,
+        85,
+        105,
+        135,
+        195,
+        199,
+        200,
+        212,
+        243,
+        268,
+        279
+      ],
+      "ipa": "jˈɛtst"
+    },
+    {
+      "group": "adverb",
+      "word": "lange",
+      "meaning": "for a long time",
+      "sentences": [
+        7,
+        54,
+        65,
+        123,
+        149,
+        157
+      ],
+      "ipa": "lˈaŋə"
+    },
+    {
+      "group": "adverb",
+      "word": "mehr",
+      "meaning": "more",
+      "sentences": [
+        192,
+        213,
+        215,
+        232,
+        277,
+        279
+      ],
+      "ipa": "mˈeːɾ"
+    },
+    {
+      "group": "adverb",
+      "word": "natürlich",
+      "meaning": "naturally; of course",
+      "sentences": [
+        40,
+        96,
+        183,
+        213
+      ],
+      "ipa": "nɑːtˈyːɾlɪç"
+    },
+    {
+      "group": "adverb",
+      "word": "noch",
+      "meaning": "still; yet",
+      "sentences": [
+        22,
+        57,
+        65,
+        76,
+        82,
+        84,
+        96,
+        143,
+        164,
+        173,
+        249,
+        271,
+        273,
+        277,
+        279,
+        295
+      ],
+      "ipa": "nˈɔx"
+    },
+    {
+      "group": "adverb",
+      "word": "schon",
+      "meaning": "already",
+      "sentences": [
+        7,
+        60,
+        74,
+        85,
+        86,
+        98,
+        105,
+        117,
+        123,
+        144,
+        212,
+        221,
+        222,
+        286
+      ],
+      "ipa": "ʃˈoːn"
+    },
+    {
+      "group": "adverb",
+      "word": "sehr",
+      "meaning": "very",
+      "sentences": [
+        42,
+        70,
+        89,
+        98,
+        119,
+        123,
+        125,
+        139,
+        171,
+        206,
+        208,
+        212,
+        215,
+        244,
+        247,
+        249,
+        271
+      ],
+      "ipa": "zˈeːɾ"
+    },
+    {
+      "group": "adverb",
+      "word": "selbst",
+      "meaning": "oneself; even",
+      "sentences": [
+        63,
+        114,
+        244,
+        247,
+        259
+      ],
+      "ipa": "zˈɛlpst"
+    },
+    {
+      "group": "adverb",
+      "word": "viel",
+      "meaning": "much; a lot",
+      "sentences": [
+        98,
+        114,
+        157,
+        171,
+        179,
+        215,
+        288
+      ],
+      "ipa": "fˈiːl"
+    },
+    {
+      "group": "adverb",
+      "word": "vielleicht",
+      "meaning": "perhaps; maybe",
+      "sentences": [
+        29,
+        40,
+        45,
+        51,
+        181
+      ],
+      "ipa": "fɪlˈaɪçt"
+    },
+    {
+      "group": "adverb",
+      "word": "wieder",
+      "meaning": "again",
+      "sentences": [
+        20,
+        37,
+        225,
+        275
+      ],
+      "ipa": "vˈiːdɜ"
+    },
+    {
+      "group": "adverb",
+      "word": "wirklich",
+      "meaning": "really; truly",
+      "sentences": [
+        106,
+        164,
+        175,
+        205,
+        227
+      ],
+      "ipa": "vˈɪɾklɪç"
+    }
+  ],
+  "articleSentences": [
+    {
+      "de": "»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",
+      "en": ""
+    },
+    {
+      "de": "Alena Michaela Buyx ist Ärztin, Philosophin, Soziologin und eine der bekanntesten Stimmen der deutschen Medizinethik.",
+      "en": ""
+    },
+    {
+      "de": "Sie studierte in Münster, York und London, forschte in Harvard und habilitierte sich in Münster.",
+      "en": ""
+    },
+    {
+      "de": "2014 wurde sie Professorin für Medizinethik in Kiel, 2018 wechselte sie an die Technische Universität München.",
+      "en": ""
+    },
+    {
+      "de": "Dort ist sie Direktorin des Instituts für Geschichte und Ethik der Medizin.",
+      "en": ""
+    },
+    {
+      "de": "Von 2020 bis 2024 war Alena Buyx Vorsitzende des Deutschen Ethikrats – und damit eine der prominentesten wissenschaftlichen Stimmen während der Coronapandemie.",
+      "en": ""
+    },
+    {
+      "de": "Alena",
+      "en": ""
+    },
+    {
+      "de": "Buyx bewegt sich schon lange dort, wo medizinischer Fortschritt eine politische und ethische Dimension hat.",
+      "en": ""
+    },
+    {
+      "de": "Im März 2025 erschien ihr Buch »Leben und Sterben«, in dem sie sich den existenziellen medizinischen und ethischen Fragen widmet, die fast jeden Menschen im Laufe seines Lebens betreffen.",
+      "en": ""
+    },
+    {
+      "de": "Dieses Interview basiert auf einem Gespräch für den ZEIT-Podcast »Nur eine Frage«.",
+      "en": ""
+    },
+    {
+      "de": "Erstmals in der Geschichte des Videopodcasts fand die Aufnahme live vor Publikum statt: auf dem Big-Bang-KI-Festival in Berlin 2026.",
+      "en": ""
+    },
+    {
+      "de": "Die Auszüge wurden gekürzt, redigiert und teilweise umgestellt, um die Lesbarkeit zu verbessern.",
+      "en": ""
+    },
+    {
+      "de": "Alle Folgen sind auf www.zeit.de/n1f zu finden.",
+      "en": ""
+    },
+    {
+      "de": "Dort können Sie auch den N1F-Newsletter abonnieren.",
+      "en": ""
+    },
+    {
+      "de": "Fragen, Kritik, Anregungen?",
+      "en": ""
+    },
+    {
+      "de": "Schreiben Sie eine Mail an n1f@zeit.de.",
+      "en": ""
+    },
+    {
+      "de": "Redaktion: Jens Lubbadeh, Tobias Oellig",
+      "en": ""
+    },
+    {
+      "de": "DIE ZEIT: Frau Buyx, darf Medizin alles, was sie kann?",
+      "en": ""
+    },
+    {
+      "de": "Alena Buyx:",
+      "en": ""
+    },
+    {
+      "de": "Nein.",
+      "en": ""
+    },
+    {
+      "de": "Weil man mit Medizin zum Beispiel foltern oder morden kann und das in der Vergangenheit auch immer wieder passiert ist.",
+      "en": ""
+    },
+    {
+      "de": "Medizin ist mächtig.",
+      "en": ""
+    },
+    {
+      "de": "Sie kann am Körper die tollsten Dinge tun, was fantastisch ist, worüber wir hoffentlich auch noch reden.",
+      "en": ""
+    },
+    {
+      "de": "Aber sie kann eben auch töten, verletzen, verstümmeln, und deswegen darf sie nicht alles machen, was sie kann.",
+      "en": ""
+    },
+    {
+      "de": "ZEIT: So war die Frage nicht gemeint.",
+      "en": ""
+    },
+    {
+      "de": "Es gibt schließlich Eide, die Mediziner schwören, Sie haben das auch gemacht.",
+      "en": ""
+    },
+    {
+      "de": "Lassen Sie uns die Frage breiter auffächern.",
+      "en": ""
+    },
+    {
+      "de": "Eine der großen Bewegungen dessen, was die Medizin kann oder bald können wird, kommt aus der KI und verwandten Gebieten.",
+      "en": ""
+    },
+    {
+      "de": "Man kann Krankenakten von neuronalen Netzen auswerten lassen und Krankheitsverläufe vorhersagen.",
+      "en": ""
+    },
+    {
+      "de": "Plötzlich wissen Menschen etwas über mich, was vielleicht nie eintritt.",
+      "en": ""
+    },
+    {
+      "de": "Was heißt das dann eigentlich?",
+      "en": ""
+    },
+    {
+      "de": "Es gibt außerdem Implantate, die Hirnaktivität mit KI interpretieren können – sodass sie Sätze aussprechen, die ich gerade denke, aber nicht unbedingt sagen möchte.",
+      "en": ""
+    },
+    {
+      "de": "Und es gibt Roboter, die selbstständig operieren.",
+      "en": ""
+    },
+    {
+      "de": "Für Sie muss das doch der Abgrund sein: Sie beschäftigen sich mit den ethischen Fragen all dieser Dinge, die ständig erfunden werden.",
+      "en": ""
+    },
+    {
+      "de": "Werden Sie angesichts dieser Möglichkeiten als Medizinethikerin eigentlich wahnsinnig?",
+      "en": ""
+    },
+    {
+      "de": "Buyx: Meistens freue ich mich über solche Fragen, denn dahinter steht ja die eine Frage:",
+      "en": ""
+    },
+    {
+      "de": "Was ist verantwortliches Handeln?",
+      "en": ""
+    },
+    {
+      "de": "Nehmen wir Hirnimplantate, die Impulse aus dem Gehirn heraus- und auch wieder hineinsenden können.",
+      "en": ""
+    },
+    {
+      "de": "Damit könnte man zum Beispiel eine Prothese steuern.",
+      "en": ""
+    },
+    {
+      "de": "Für Menschen mit Lähmungen wäre das ein Segen.",
+      "en": ""
+    },
+    {
+      "de": "Gleichzeitig gehen natürlich viele Impulse aus dem Gehirn heraus, und einige davon sollen vielleicht privat bleiben.",
+      "en": ""
+    },
+    {
+      "de": "Und wenn man Signale ausleiten kann, kann man grundsätzlich auch Signale ins Gehirn hineinschicken.",
+      "en": ""
+    },
+    {
+      "de": "Das kann sehr hilfreich sein:",
+      "en": ""
+    },
+    {
+      "de": "Hirnstimulation bestimmter Areale kann dazu führen, dass sich neue Nervenverbindungen bilden.",
+      "en": ""
+    },
+    {
+      "de": "Fantastisch.",
+      "en": ""
+    },
+    {
+      "de": "Aber vielleicht kann ich damit auch jemanden dazu bringen, etwas zu tun, was er gar nicht möchte.",
+      "en": ""
+    },
+    {
+      "de": "ZEIT: Worin besteht Ihre Arbeit als Medizinethikerin?",
+      "en": ""
+    },
+    {
+      "de": "Buyx: Herauszufinden, welche von diesen tollen Möglichkeiten wir nutzen wollen und warum.",
+      "en": ""
+    },
+    {
+      "de": "Manchmal sind die Risiken so hoch, dass wir das Ziel lieber aufgeben.",
+      "en": ""
+    },
+    {
+      "de": "Wenn uns ein Ziel aber wichtig genug ist, müssen wir genau hinschauen:",
+      "en": ""
+    },
+    {
+      "de": "Wie können wir verhindern, dass die verschiedenen Risiken Wirklichkeit werden, und stattdessen dafür sorgen, dass das Gute, was uns die Technologie verspricht, funktioniert?",
+      "en": ""
+    },
+    {
+      "de": "Das ist vielleicht langweilig und hat auch mit Prinzipien und Regulierung zu tun, mit der Verantwortung von Forschenden und Ärztinnen und Ärzten und mit dem, was wir als Gesellschaft wollen.",
+      "en": ""
+    },
+    {
+      "de": "Aber ich finde das super.",
+      "en": ""
+    },
+    {
+      "de": "ZEIT: Um es mal von der anderen Seite zu beleuchten: Sie sagen zu Recht, dass wir verhindern müssen, dass neue Technologien Schaden anrichten.",
+      "en": ""
+    },
+    {
+      "de": "Aber es gibt auch die umgekehrte Gefahr: dass wir zu lange warten und dadurch Menschen sterben, die man hätte retten können.",
+      "en": ""
+    },
+    {
+      "de": "Jonathan Slotkin, ein Neurochirurg, hat in einem Essay für die New York Times über selbstfahrende Autos sinngemäß geschrieben: Wenn Waymo und andere Systeme nachweislich so viele Verkehrstote verhindern, dann müssen wir sie sofort einsetzen – alles andere wäre unverantwortlich.",
+      "en": ""
+    },
+    {
+      "de": "Ähnlich könnte man in der Pharmaforschung argumentieren:",
+      "en": ""
+    },
+    {
+      "de": "Wenn erste Daten zeigen, dass ein Medikament sämtliche Herzinfarkte verhindert – nur als Gedankenexperiment –, können wir dann noch zehn Jahre weiterforschen, während Menschen sterben?",
+      "en": ""
+    },
+    {
+      "de": "Analog diskutieren wir gerade, die KI-Entwicklung zu verlangsamen, weil im schlimmsten Fall sogar die Auslöschung der Menschheit drohen könnte.",
+      "en": ""
+    },
+    {
+      "de": "Wie wägen wir diese Risiken gegeneinander ab – das Risiko, dass etwas schiefgeht, und das Risiko, dass wir Möglichkeiten nicht nutzen und dadurch Millionen vermeidbarer Krankheitsfälle oder Todesfälle in Kauf nehmen?",
+      "en": ""
+    },
+    {
+      "de": "Buyx: Das gleiche Argument gab es in der New York Times schon vor 15 Jahren.",
+      "en": ""
+    },
+    {
+      "de": "Damals wie heute hieß es: Wenn selbstfahrende Autos so viele Todesfälle verhindern können, müssen wir sie sofort einsetzen.",
+      "en": ""
+    },
+    {
+      "de": "Inzwischen bin ich bei solchen Versprechen vorsichtiger geworden.",
+      "en": ""
+    },
+    {
+      "de": "Wenn selbstfahrende Autos nachweislich funktionieren, würde ich sie sofort wollen, selbst lange Autofahren finde ich nervig.",
+      "en": ""
+    },
+    {
+      "de": "Aber dafür muss man zeigen, dass die Ergebnisse nicht nur unter Laborbedingungen oder auf einem abgesperrten Parkplatz gelten, sondern in der dreckigen Realität unseres Alltags.",
+      "en": ""
+    },
+    {
+      "de": "Was in Los Angeles funktioniert, muss deshalb noch lange nicht in Berlin-Mitte funktionieren.",
+      "en": ""
+    },
+    {
+      "de": "Dazu braucht man außerdem eine Infrastruktur, die den Einsatz überhaupt ermöglicht.",
+      "en": ""
+    },
+    {
+      "de": "Die entscheidende Frage der Forschungsethik ist also:",
+      "en": ""
+    },
+    {
+      "de": "Wann haben wir genug belastbare Evidenz und die jeweiligen Voraussetzungen, um zu sagen:",
+      "en": ""
+    },
+    {
+      "de": "Jetzt ist der Einsatz vertretbar?",
+      "en": ""
+    },
+    {
+      "de": "Diese Schwelle zu bestimmen, ist sehr schwer – und sie gilt nicht für alle Orte und Menschen gleichermaßen, auch bei Medikamenten nicht.",
+      "en": ""
+    },
+    {
+      "de": "Darin liegt der ständige Widerstreit:",
+      "en": ""
+    },
+    {
+      "de": "Die einen sagen, immer feste drauf, let us break things, lasst es uns einfach versuchen.",
+      "en": ""
+    },
+    {
+      "de": "Ich bin aber Ärztin und Forschungsethikerin und denke: The things that break are people.",
+      "en": ""
+    },
+    {
+      "de": "Ich habe schon zu viele Versprechen gehört: von Gehirnimplantaten über die Gentechnologie Crispr-Cas, die angeblich alles lösen sollte, bis hin zu der Behauptung, KI habe den Krebs besiegt.",
+      "en": ""
+    },
+    {
+      "de": "Irgendwann wird man einfach gelassener, aber auch etwas zurückhaltender.",
+      "en": ""
+    },
+    {
+      "de": "ZEIT: Um uns komplett zu verwirren, würde ich noch eine dritte Flanke aufmachen:",
+      "en": ""
+    },
+    {
+      "de": "Wenn KI wirksame, aber extrem teure personalisierte Therapien hervorbringt:",
+      "en": ""
+    },
+    {
+      "de": "Wie entscheiden wir dann, wer Zugang dazu bekommt?",
+      "en": ""
+    },
+    {
+      "de": "Wir gehen in eine Welt der Medizin, in der mir irgendwann erklärt wird: »",
+      "en": ""
+    },
+    {
+      "de": "Jochen, wir haben für dich eine individuelle Superpille, die gibt es nur für dich.",
+      "en": ""
+    },
+    {
+      "de": "Dauert ein Vierteljahr, die zu machen, kostet eine Milliarde Tokens.",
+      "en": ""
+    },
+    {
+      "de": "Und wenn du sie für deine Mutter auch haben willst, musst du halt noch mal dasselbe bezahlen.«",
+      "en": ""
+    },
+    {
+      "de": "Können wir alles, was wir können, auch allen geben – wie wägt man das ab?",
+      "en": ""
+    },
+    {
+      "de": "Buyx: Ich muss hier zuvor noch eine Schleife machen, nicht dass der falsche Eindruck entsteht:",
+      "en": ""
+    },
+    {
+      "de": "KI hat jetzt schon die Medizinforschung revolutioniert.",
+      "en": ""
+    },
+    {
+      "de": "Es gibt auch schon den ersten Nobelpreis für KI im Kontext Medizin …",
+      "en": ""
+    },
+    {
+      "de": "ZEIT: … Demis Hassabis, Proteinfaltung.",
+      "en": ""
+    },
+    {
+      "de": "Buyx: Genau, AlphaFold, das ist ein totaler Kracher.",
+      "en": ""
+    },
+    {
+      "de": "Um das sehr vereinfacht zu erklären: Demis Hassabis’ KI-System AlphaFold kann berechnen, wie sich Eiweißmoleküle im Körper dreidimensional zusammenfalten – etwas, das Forschern hilft zu verstehen, wie diese Moleküle funktionieren.",
+      "en": ""
+    },
+    {
+      "de": "Dadurch kann man neue Medikamente entwickeln, Krebsmedikamente zum Beispiel.",
+      "en": ""
+    },
+    {
+      "de": "Man hat dabei wie bei einem Zauberwürfel nahezu unendlich viele Möglichkeiten, Proteine anzuordnen.",
+      "en": ""
+    },
+    {
+      "de": "Aber wenn man nicht die richtige erwischt, wirkt es nicht oder bringt einen sogar um.",
+      "en": ""
+    },
+    {
+      "de": "Früher hat es Jahre gedauert, das zu berechnen.",
+      "en": ""
+    },
+    {
+      "de": "Das war ein absoluter Flaschenhals in der Forschung.",
+      "en": ""
+    },
+    {
+      "de": "Das macht AlphaFold nun in ein paar Stunden.",
+      "en": ""
+    },
+    {
+      "de": "Man muss es natürlich immer noch prüfen, erst mal im Tierversuch und dann in der klinischen Prüfung am Menschen.",
+      "en": ""
+    },
+    {
+      "de": "Das kann man nicht wegkürzen.",
+      "en": ""
+    },
+    {
+      "de": "Aber auch da geht es schon sehr viel schneller und man kann etwa viele Tierversuche vermeiden.",
+      "en": ""
+    },
+    {
+      "de": "Die Pipeline ist voll, und es werden in den nächsten Jahren viele Medikamente auf den Markt kommen, die auf diesem Wege entstanden sind.",
+      "en": ""
+    },
+    {
+      "de": "Eine fantastische Beschleunigung.",
+      "en": ""
+    },
+    {
+      "de": "ZEIT:",
+      "en": ""
+    },
+    {
+      "de": "Und die individuelle »Superpille«?",
+      "en": ""
+    },
+    {
+      "de": "Buyx: Bei der »Superpille«, die Sie angesprochen haben, bin ich aus medizinischen Gründen skeptisch, ob es sie so jemals geben wird.",
+      "en": ""
+    },
+    {
+      "de": "Stellen wir uns aber vor, es gibt zumindest ein Verfahren.",
+      "en": ""
+    },
+    {
+      "de": "Was wir jetzt schon wissen, ist:",
+      "en": ""
+    },
+    {
+      "de": "Es wird eine Art von Kombinationstherapie geben, die wirklich auf Sie zugeschnitten ist.",
+      "en": ""
+    },
+    {
+      "de": "Das ist dann so ein N-of-1 -Versuch, eine wissenschaftliche Untersuchung, bei der eine einzige Person mit ihrer spezifischen Krankheitskonstellation im Mittelpunkt steht.",
+      "en": ""
+    },
+    {
+      "de": "Und das wird irrsinnig teuer.",
+      "en": ""
+    },
+    {
+      "de": "Das werden wir im gegenwärtigen Gesundheitswesen nicht für alle bezahlen können.",
+      "en": ""
+    },
+    {
+      "de": "Man wird darüber nachdenken müssen, wie man das möglichst vielen Menschen zugänglich machen kann.",
+      "en": ""
+    },
+    {
+      "de": "Was zahlen wir als Gesundheitswesen dafür?",
+      "en": ""
+    },
+    {
+      "de": "Wie verhandeln wir mit denen, die das machen?",
+      "en": ""
+    },
+    {
+      "de": "Wie kriegen wir die Preise runter?",
+      "en": ""
+    },
+    {
+      "de": "Zu wie viel muss sich ein Patient selbst beteiligen?",
+      "en": ""
+    },
+    {
+      "de": "Das können Probleme einer Zweiklassenmedizin werden.",
+      "en": ""
+    },
+    {
+      "de": "»Eigentlich müssen wir im Gesundheitswesen massiv umsteuern«",
+      "en": ""
+    },
+    {
+      "de": "ZEIT: Aber eine Analogie gibt es schon heute:",
+      "en": ""
+    },
+    {
+      "de": "Es gibt hochindividuelle Krebstherapien, die bestimmte Krebsarten mit neuen Methoden angehen, etwa auf RNA-Basis.",
+      "en": ""
+    },
+    {
+      "de": "Wie wird in der Praxis entschieden, wer eine solche, sehr teure Therapie bekommt?",
+      "en": ""
+    },
+    {
+      "de": "Wer sagt: »Jochen ist leider zu alt dafür.«",
+      "en": ""
+    },
+    {
+      "de": "Kinderfrage: Wer entscheidet das eigentlich?",
+      "en": ""
+    },
+    {
+      "de": "Buyx: Darf ich etwas Tröstliches sagen?",
+      "en": ""
+    },
+    {
+      "de": "Das ist nichts Neues, darüber denken wir schon sehr lange nach.",
+      "en": ""
+    },
+    {
+      "de": "Deswegen gibt es dafür halbwegs etablierte Verfahren.",
+      "en": ""
+    },
+    {
+      "de": "Als die Antikörpertherapien vor 15 bis 20 Jahren aufkamen, waren die auch sehr teuer – hunderttausend, zweihunderttausend Euro.",
+      "en": ""
+    },
+    {
+      "de": "Oder NovoSeven, ein rekombinanter Gerinnungsfaktor für eine Bluterkrankung.",
+      "en": ""
+    },
+    {
+      "de": "Da hatten wir damals einen Patienten in Münster, ein Vierteljahrhundert her, dessen Behandlung hat Millionen Euro gekostet.",
+      "en": ""
+    },
+    {
+      "de": "Man muss an verschiedenen Strängen ziehen: mit den Herstellern verhandeln, damit es billiger wird.",
+      "en": ""
+    },
+    {
+      "de": "Gucken, wie gut die Evidenz ist, um zu sagen: Wir machen es zu einer Regelleistung.",
+      "en": ""
+    },
+    {
+      "de": "Dann gibt es den Gemeinsamen Bundesausschuss, den GBA.",
+      "en": ""
+    },
+    {
+      "de": "Er soll sagen, was in der allgemeinen Krankenversicherung sinnvoll ist und was nicht:",
+      "en": ""
+    },
+    {
+      "de": "Gibt es einen Zusatznutzen gegenüber der vorhandenen Therapie?",
+      "en": ""
+    },
+    {
+      "de": "Dazu kommen internationale Daten und andere Institutionen.",
+      "en": ""
+    },
+    {
+      "de": "All das führt irgendwann zu der Entscheidung:",
+      "en": ""
+    },
+    {
+      "de": "Das machen wir jetzt.",
+      "en": ""
+    },
+    {
+      "de": "Bisher hat das funktioniert, auch wenn unter anderem deshalb die Krankenkassenbeiträge und der Anteil des Bruttoinlandsprodukts für Gesundheit immer weiter gestiegen sind.",
+      "en": ""
+    },
+    {
+      "de": "ZEIT: Um mich mal ein bisschen weiter in diese ethischen Sumpfgebiete vorzuhangeln:",
+      "en": ""
+    },
+    {
+      "de": "Es gibt auch die andere Seite dieser Geschichte.",
+      "en": ""
+    },
+    {
+      "de": "Nehmen wir Medikamente wie Metformin oder Ozempic, über die Langlebigkeitsforscher sagen, sie könnten möglicherweise präventiv sehr vielen Menschen nutzen.",
+      "en": ""
+    },
+    {
+      "de": "Müsste das Gesundheitssystem solche Medikamente dann nicht grundsätzlich allen zugänglich machen?",
+      "en": ""
+    },
+    {
+      "de": "Buyx: Das ist so eine wichtige Frage.",
+      "en": ""
+    },
+    {
+      "de": "Denn eigentlich müssen wir im Gesundheitswesen massiv umsteuern.",
+      "en": ""
+    },
+    {
+      "de": "Ich wollte zur Superpille auch noch sagen, dass die eigentlich Quatsch ist.",
+      "en": ""
+    },
+    {
+      "de": "Die kommt und repariert, wenn ich schon total krank bin, und das kostet eine Million.",
+      "en": ""
+    },
+    {
+      "de": "Totaler Irrsinn.",
+      "en": ""
+    },
+    {
+      "de": "Was wir machen müssen, ist, dafür zu sorgen, dass wir eine Superpille gar nicht brauchen.",
+      "en": ""
+    },
+    {
+      "de": "Damit sind wir bei dem, was eigentlich wohlverstandene Longevity ist.",
+      "en": ""
+    },
+    {
+      "de": "Übersetzt heißt das einfach Langlebigkeit.",
+      "en": ""
+    },
+    {
+      "de": "Aber kein Mensch will die Art von Langlebigkeit, die wir im Moment haben: lange leben und davon 20 Jahre krank sein.",
+      "en": ""
+    },
+    {
+      "de": "Was wir lieber hätten, wäre: Wir leben bis 90 und sind 89,5 Jahre gesund.",
+      "en": ""
+    },
+    {
+      "de": "Das ist das, was wir eigentlich unter Longevity verstehen, also gesunde Langlebigkeit, quasi der Gral.",
+      "en": ""
+    },
+    {
+      "de": "Wir haben so viel erreicht in der Medizin und kriegen diese Spanne im Moment aber nicht kürzer.",
+      "en": ""
+    },
+    {
+      "de": "Im Gegenteil, die wird immer länger.",
+      "en": ""
+    },
+    {
+      "de": "Das will doch kein Mensch.",
+      "en": ""
+    },
+    {
+      "de": "Ab Anfang, Mitte 60 bist du krank?",
+      "en": ""
+    },
+    {
+      "de": "Blöd.",
+      "en": ""
+    },
+    {
+      "de": "Wenn wir es schaffen würden, gesund lange alt zu werden, wäre das auch viel billiger fürs Gesundheitswesen.",
+      "en": ""
+    },
+    {
+      "de": "Dazu gibt es eine ganze Menge Erkenntnisse.",
+      "en": ""
+    },
+    {
+      "de": "Das eine ist das, was Sie gerade gesagt haben.",
+      "en": ""
+    },
+    {
+      "de": "Es gibt eine ganze Reihe von Wirkstoffen.",
+      "en": ""
+    },
+    {
+      "de": "Metformin ist ein uraltes Medikament …",
+      "en": ""
+    },
+    {
+      "de": "ZEIT: Das ist sogar recht billig, kostet nur ein paar Euro.",
+      "en": ""
+    },
+    {
+      "de": "Buyx: Spottbillig.",
+      "en": ""
+    },
+    {
+      "de": "Aber wir haben noch nicht wirklich die Studien, die sicher zeigen:",
+      "en": ""
+    },
+    {
+      "de": "Das kannst du allen ins Trinkwasser geben, im übertragenen Sinn.",
+      "en": ""
+    },
+    {
+      "de": "Wahrscheinlich funktioniert es auch nicht für alle, sondern nur bei 20 bis 30 Prozent.",
+      "en": ""
+    },
+    {
+      "de": "Wir sind einfach unterschiedlich als Menschen.",
+      "en": ""
+    },
+    {
+      "de": "Trotzdem gibt es vielversprechende Substanzen.",
+      "en": ""
+    },
+    {
+      "de": "Statine zum Beispiel, also Medikamente, die den Cholesterinspiegel im Blut senken.",
+      "en": ""
+    },
+    {
+      "de": "Sie werden vor allem eingesetzt, um das Risiko für Herzinfarkt und Schlaganfall bei Menschen mit erhöhtem Herz-Kreislauf-Risiko zu verringern.",
+      "en": ""
+    },
+    {
+      "de": "Wir müssen viel stärker in diese Substanzen gucken, nicht nur als Reparaturmedizin, sondern als Mittel für Leute, die sehr früh anfangen wollen, sich zu kümmern.",
+      "en": ""
+    },
+    {
+      "de": "Und auch die GLP-1-Agonisten, Ozempic, Mounjaro und wie sie alle heißen, haben Potenzial.",
+      "en": ""
+    },
+    {
+      "de": "Eines muss ich noch hinzufügen beim Thema Longevity:",
+      "en": ""
+    },
+    {
+      "de": "Ich habe auch einen OpenClaw-KI-Agenten.",
+      "en": ""
+    },
+    {
+      "de": "ZEIT: Ach, wirklich?",
+      "en": ""
+    },
+    {
+      "de": "Buyx: Ja, aber darum geht’s nicht.",
+      "en": ""
+    },
+    {
+      "de": "Ich wollte nur zeigen, dass ich keine Tech-Verweigerin bin.",
+      "en": ""
+    },
+    {
+      "de": "Mit dem Agenten bin ich im kontinuierlichen Austausch hinsichtlich Longevity.",
+      "en": ""
+    },
+    {
+      "de": "Eigentlich ist das nur ein hipper Begriff für gesunde Lebensführung und Erkenntnisse des gesunden Alterns – und die sind in der Summe viel wichtiger als jedes Medikament oder andere Substanzen.",
+      "en": ""
+    },
+    {
+      "de": "Letztlich ist es einfach: mediterrane Kost, nichts Hochverarbeitetes.",
+      "en": ""
+    },
+    {
+      "de": "Nicht zu viel Alkohol trinken, ein bisschen vielleicht, aber das ist umstritten.",
+      "en": ""
+    },
+    {
+      "de": "Definitiv nicht rauchen.",
+      "en": ""
+    },
+    {
+      "de": "Ordentlicher Schlaf und natürlich Bewegung:",
+      "en": ""
+    },
+    {
+      "de": "Muskeln, Ausdauer, Balance.",
+      "en": ""
+    },
+    {
+      "de": "Stress wurde jahrzehntelang unterschätzt, ist aber ein massiver Faktor für alle gesundheitlichen Dinge, insbesondere richtig krasse Erkrankungen.",
+      "en": ""
+    },
+    {
+      "de": "Ebenfalls wichtig: soziale Beziehungen.",
+      "en": ""
+    },
+    {
+      "de": "Wir dürfen nicht einsam werden.",
+      "en": ""
+    },
+    {
+      "de": "Unser Gehirn braucht das, unsere Gesundheit braucht es, dass wir mit anderen Menschen zu tun haben.",
+      "en": ""
+    },
+    {
+      "de": "Wir brauchen einen Sinn im Leben.",
+      "en": ""
+    },
+    {
+      "de": "All diese Sachen zusammengenommen ergeben:",
+      "en": ""
+    },
+    {
+      "de": "Longevity – locker",
+      "en": ""
+    },
+    {
+      "de": "15 gesunde Lebensjahre mehr im Schnitt.",
+      "en": ""
+    },
+    {
+      "de": "Es gibt viele Studien dazu, das betet ein Teil der Medizin seit mindestens 50 Jahren herunter.",
+      "en": ""
+    },
+    {
+      "de": "Wir brauchen keine Superpille, und wir würden viel Geld sparen.",
+      "en": ""
+    },
+    {
+      "de": "Aber: Nichts von dem, was ich jetzt gerade erwähnt habe, macht das Gesundheitswesen für mich.",
+      "en": ""
+    },
+    {
+      "de": "Das muss man am Ende des Tages selber machen.",
+      "en": ""
+    },
+    {
+      "de": "Man muss es wissen, und man muss es halt machen, und zwar dauerhaft.",
+      "en": ""
+    },
+    {
+      "de": "Und damit geht eine schwierige ethische Frage einher:",
+      "en": ""
+    },
+    {
+      "de": "Heißt das, dass wir jetzt alle die individuelle Verantwortung haben, Prävention zu betreiben?",
+      "en": ""
+    },
+    {
+      "de": "ZEIT: Jetzt muss ich doch kurz auf die Pandemie zu sprechen kommen.",
+      "en": ""
+    },
+    {
+      "de": "Wir wissen, dass Impfen sinnvoll sein kann.",
+      "en": ""
+    },
+    {
+      "de": "Aber wir haben auch gelernt, wie heikel es ist, Menschen etwas deutlich nahezulegen, weil es wahrscheinlich gut für sie ist.",
+      "en": ""
+    },
+    {
+      "de": "Wie weit darf ein Staat Menschen also zu einem gesünderen Leben bewegen?",
+      "en": ""
+    },
+    {
+      "de": "Singapur etwa geht bei solchen Anreizen und Vorgaben deutlich weiter.",
+      "en": ""
+    },
+    {
+      "de": "Wollen wir wirklich, dass der Staat stärker darauf schaut, ob wir gesund leben?",
+      "en": ""
+    },
+    {
+      "de": "Buyx: Wir haben auch positive Beispiele, sehr weitreichende Präventionsprogramme in Finnland in den 1970er-Jahren fallen mir ein.",
+      "en": ""
+    },
+    {
+      "de": "Die haben das ganz intensiv gemacht und ordentlich gestupst, netter als Singapur und auf dem Boden einer stabilen Demokratie.",
+      "en": ""
+    },
+    {
+      "de": "Die Finnen haben das sehr gut hingekriegt.",
+      "en": ""
+    },
+    {
+      "de": "Aber es bleibt eine schwierige Frage.",
+      "en": ""
+    },
+    {
+      "de": "Und auch wenn ich alles richtig mache, kann ich Krebs kriegen oder überfahren werden.",
+      "en": ""
+    },
+    {
+      "de": "Das sind immer alles nur statistische Hinweise.",
+      "en": ""
+    },
+    {
+      "de": "Die Wahrscheinlichkeit, dass ich diese lange Krankheitsphase nicht haben werde, die wir jetzt im Schnitt alle haben, ist schon sehr kernig, wenn ich wie beschrieben dauerhaft gesund lebe.",
+      "en": ""
+    },
+    {
+      "de": "Trotzdem heißt das natürlich nicht, dass ich überhaupt keine Gesundheitsversorgung mehr brauche.",
+      "en": ""
+    },
+    {
+      "de": "Daraus kann sich der Staat nicht zurückziehen.",
+      "en": ""
+    },
+    {
+      "de": "Dennoch glaube ich, dass wir gesellschaftlich sehr viel mehr stupsen sollten, um gesundes individuelles Verhalten einfach und attraktiv zu machen.",
+      "en": ""
+    },
+    {
+      "de": "Dazu können auch gut gemachte Anreize gehören.",
+      "en": ""
+    },
+    {
+      "de": "Vorgaben sehe ich eher nicht beim individuellen Verhalten, sondern bei unserer Umgebung, die das ungesunde Leben zum Standard macht.",
+      "en": ""
+    },
+    {
+      "de": "Beispiel: Ich versuche das mit der Longevity neben meinem Vollzeitjob an der TU München.",
+      "en": ""
+    },
+    {
+      "de": "Ich sitze ab und zu auf Bühnen rum, habe eine kleine Fernsehsendung, schreibe hier und da was.",
+      "en": ""
+    },
+    {
+      "de": "Ich liebe das alles, deswegen ist der Stress gar nicht so schlimm.",
+      "en": ""
+    },
+    {
+      "de": "Aber ich muss schon sagen:",
+      "en": ""
+    },
+    {
+      "de": "Ich bin höchst privilegiert, und schon mir fällt es schwer, longevity -gemäß zu leben.",
+      "en": ""
+    },
+    {
+      "de": "Was ist mit Leuten, die nicht so viel Spaß in ihrem Job haben, die den Job als Stress erleben, die das Geld nicht haben, das ich habe, die keinen Zugang zu den ganzen neuen Erkenntnissen und keinen top eingerichteten KI-Agenten haben?",
+      "en": ""
+    },
+    {
+      "de": "Außerdem haben wir unsere Gesellschaft so eingerichtet, dass sie oft das Gegenteil von longevity -fördernd ist.",
+      "en": ""
+    },
+    {
+      "de": "Wir hängen auf Social Media ab, fahren unseren Dopaminhaushalt die ganze Zeit hoch und wieder runter.",
+      "en": ""
+    },
+    {
+      "de": "Man muss sich nur mal im Supermarkt umschauen:",
+      "en": ""
+    },
+    {
+      "de": "Die Zahl der hochverarbeiteten Lebensmittel, die wirklich nicht gut sind mit Blick auf Longevity, hat sich unglaublich erhöht.",
+      "en": ""
+    },
+    {
+      "de": "Die Arbeitsdichte, die Art, wie wir uns bewegen und unsere Mobilität, wie wir miteinander kommunizieren, wie viele soziale Beziehungen wir haben – die ganze Art, wie wir leben, steht ein Stück weit dagegen.",
+      "en": ""
+    },
+    {
+      "de": "Das heißt, wir wissen, was wir tun könnten, aber die Realität ist nicht so eingerichtet, dass wir alle perfekte Longevity machen können.",
+      "en": ""
+    },
+    {
+      "de": "»Das wäre ein krasser Systemwechsel«",
+      "en": ""
+    },
+    {
+      "de": "ZEIT: Wir sind ja ein Podcast für Ja-Nein-Fragen.",
+      "en": ""
+    },
+    {
+      "de": "Wenn Sie entscheiden könnten: Jochen muss keine Krankenkassenbeiträge mehr zahlen, wenn er das macht, was Sie empfehlen.",
+      "en": ""
+    },
+    {
+      "de": "Sollten wir so etwas einführen oder nicht?",
+      "en": ""
+    },
+    {
+      "de": "Buyx: Jein, denn ich würde das so einrichten, dass Sie einen Sockelbetrag für eine Basisversorgung zahlen, wenn dann doch mal was ist – wenn Sie umgefahren werden oder ein genetisches Risiko haben, das man bis dahin nicht gekannt hat.",
+      "en": ""
+    },
+    {
+      "de": "Damit Sie dann behandelt werden können.",
+      "en": ""
+    },
+    {
+      "de": "Und wenn Sie doch diese eine blöde Krebszelle haben, die Sie durch Ihr Longevity -Leben nicht weggekriegt haben, will ich Ihnen auch etwas anbieten können.",
+      "en": ""
+    },
+    {
+      "de": "Deswegen würde ich sagen: für Sie ein Sockelbetrag.",
+      "en": ""
+    },
+    {
+      "de": "Dann wären wir bei einem ganz anderen System, als wir es haben.",
+      "en": ""
+    },
+    {
+      "de": "Das wäre ein krasser Systemwechsel.",
+      "en": ""
+    },
+    {
+      "de": "Aber es wäre durchaus verantwortlich möglich, jedenfalls gibt es dazu ausgearbeitete Vorschläge.",
+      "en": ""
+    },
+    {
+      "de": "ZEIT: Am Ende des Lebens stellt sich die umgekehrte Frage:",
+      "en": ""
+    },
+    {
+      "de": "Darf ich als Bürger des 21. Jahrhunderts sagen:",
+      "en": ""
+    },
+    {
+      "de": "Jetzt reicht’s?",
+      "en": ""
+    },
+    {
+      "de": "Es ist sehr kompliziert, sich selbst aus dem Leben zu entfernen, ohne dass andere Menschen wahnsinnige Probleme bekommen.",
+      "en": ""
+    },
+    {
+      "de": "Die Ärzte haben geschworen, mein Leben nicht zu beenden.",
+      "en": ""
+    },
+    {
+      "de": "Aber ist es nicht auch eine Art Sünde, Menschen diese Gnade zu verwehren?",
+      "en": ""
+    },
+    {
+      "de": "Buyx: Wenn man Selbstbestimmung sehr ernst nimmt, ermächtigt uns unser Verständnis von Menschenwürde, nicht nur unser Leben selbst zu gestalten und die entscheidenden Dinge für unser Leben selbst zu entscheiden, sondern auch, über unser Sterben selbst zu entscheiden.",
+      "en": ""
+    },
+    {
+      "de": "Das ist übrigens eine durchaus fundamentale Verschiebung, das war früher die göttliche Aufgabe, in einer christlichen Gesellschaft.",
+      "en": ""
+    },
+    {
+      "de": "Das Bundesverfassungsgericht hat das mit der Selbstbestimmung 2020 im Sterbehilfe-Urteil noch einmal sehr deutlich formuliert.",
+      "en": ""
+    },
+    {
+      "de": "Nach wie vor glauben aber viele Menschen, das sei allein in göttlicher Hand oder bei der Natur.",
+      "en": ""
+    },
+    {
+      "de": "Das bleibt ihnen unbenommen.",
+      "en": ""
+    },
+    {
+      "de": "Aber in unserer Rechtsordnung ist es so, wie im Urteil gesetzt.",
+      "en": ""
+    },
+    {
+      "de": "Das Recht auf freie Persönlichkeitsentfaltung in Verbindung mit der Menschenwürde garantiert ein Recht nicht nur auf selbstbestimmtes Leben, sondern auch auf selbstbestimmtes Sterben.",
+      "en": ""
+    },
+    {
+      "de": "Wenn wir das so denken, sehe ich aus ethischer Perspektive wenig Gründe, zu sagen, dass man das Menschen verwehren sollte.",
+      "en": ""
+    },
+    {
+      "de": "Und dann ist die nächste Frage:",
+      "en": ""
+    },
+    {
+      "de": "Sollten Ärztinnen und Ärzte als eine Berufsgruppe mit besonderen Fürsorgepflichten die Profis sein, die dabei helfen?",
+      "en": ""
+    },
+    {
+      "de": "Es gibt verschiedene Möglichkeiten: aktive Sterbehilfe, bei der Ärztinnen und Ärzte aktiv töten.",
+      "en": ""
+    },
+    {
+      "de": "Das ist in Deutschland klar verboten.",
+      "en": ""
+    },
+    {
+      "de": "Oder aber die Beihilfe zum Suizid, bei der die Tatherrschaft beim Menschen selbst liegt.",
+      "en": ""
+    },
+    {
+      "de": "Das Bundesverfassungsgericht hat gesagt:",
+      "en": ""
+    },
+    {
+      "de": "Wenn das frei verantwortlich ist, stellt sich die Frage, ob Ärztinnen und Ärzte Letzteres begleiten dürfen.",
+      "en": ""
+    },
+    {
+      "de": "Im Moment ist es erlaubt, aber wir haben keine einheitliche gesetzliche Regelung.",
+      "en": ""
+    },
+    {
+      "de": "Das macht es für die Ärztinnen und Ärzte schwierig, weil es ja auch andere rechtliche Fragen gibt:",
+      "en": ""
+    },
+    {
+      "de": "Dürfen sie das im Krankenhaus, im Pflegeheim?",
+      "en": ""
+    },
+    {
+      "de": "Wie ist das haftungs- und arztrechtlich?",
+      "en": ""
+    },
+    {
+      "de": "Ich persönlich finde:",
+      "en": ""
+    },
+    {
+      "de": "Als Berufsgruppe, die so viele Wegstrecken mit Patienten geht, sie begleitet und versucht, bei Erkrankungen zu helfen, kann es Teil unserer Fürsorgepflicht sein, im letzten Moment nicht zu sagen:",
+      "en": ""
+    },
+    {
+      "de": "So, jetzt nicht, das machst du bitte ganz allein, da sind wir raus.",
+      "en": ""
+    },
+    {
+      "de": "Ich könnte mir da eine kluge, verantwortliche Regelung vorstellen.",
+      "en": ""
+    },
+    {
+      "de": "Eine gute Lösung ist meiner Meinung nach das US-Modell aus Oregon zur ärztlich assistierten Selbsttötung, das mit dem Death with Dignity Act 1997 eingeführt wurde.",
+      "en": ""
+    },
+    {
+      "de": "ZEIT: Bei all diesen verrückten Beispielen aus der Medizin, was bald möglich sein könnte, gibt es noch einen Strang, der mich sehr fasziniert:",
+      "en": ""
+    },
+    {
+      "de": "Ich nehme eine Hautzelle und mache daraus eine Eizelle.",
+      "en": ""
+    },
+    {
+      "de": "Das ist verkürzt dargestellt und dauert noch einige Jahre, aber es gibt solche Ansätze.",
+      "en": ""
+    },
+    {
+      "de": "Wir könnten menschliches Leben also auf eine ganz neue Weise erzeugen.",
+      "en": ""
+    },
+    {
+      "de": "Und da sind wir wieder bei der Frage:",
+      "en": ""
+    },
+    {
+      "de": "Ab wann existiert Leben – und ist das eine große Sünde oder etwas, das wir dringend tun müssen?",
+      "en": ""
+    },
+    {
+      "de": "Es wäre doch ein Segen, wenn wir irgendwann keine Eizellen mehr einfrieren müssten, sondern mit sechzig eine Hautzelle nehmen und noch ein Kind bekommen könnten, oder?",
+      "en": ""
+    },
+    {
+      "de": "Buyx: Wir gehen hier im Schweinsgalopp durch das Fach der Biomedizinethik.",
+      "en": ""
+    },
+    {
+      "de": "Ich kann das jetzt nicht mehr umfassend beantworten, wir haben nur noch eine Minute.",
+      "en": ""
+    },
+    {
+      "de": "Ich sage nur:",
+      "en": ""
+    },
+    {
+      "de": "Die Kategorie der Sünde in diesem Zusammenhang sagt jemandem etwas, der an Sünde glaubt.",
+      "en": ""
+    },
+    {
+      "de": "Das respektiere ich zutiefst.",
+      "en": ""
+    },
+    {
+      "de": "Aber es ist eine partikuläre Position, die nicht alle teilen.",
+      "en": ""
+    },
+    {
+      "de": "In der Medizin sind wir für alle da.",
+      "en": ""
+    },
+    {
+      "de": "Und die Forschung funktioniert inzwischen global.",
+      "en": ""
+    },
+    {
+      "de": "Entsprechend können wir mit der Kategorie der Sünde in der Forschung schon gar nicht arbeiten.",
+      "en": ""
+    },
+    {
+      "de": "Das macht übrigens vieles schwieriger.",
+      "en": ""
+    },
+    {
+      "de": "Es ist viel leichter, wenn man so etwas wie eine klare Sünde hat.",
+      "en": ""
+    },
+    {
+      "de": "Dann weiß man, was man tun muss.",
+      "en": ""
+    },
+    {
+      "de": "Das ist uns in einer pluralistischen Welt genommen.",
+      "en": ""
+    },
+    {
+      "de": "Der einzige Weg, den wir dann haben, ist, uns die Nutzenpotenziale anzuschauen, die Schadenspotenziale, uns zu fragen:",
+      "en": ""
+    },
+    {
+      "de": "Wollen wir als Gesellschaft dieses Ziel erreichen?",
+      "en": ""
+    },
+    {
+      "de": "Wie gefährlich sind die Wege dahin und was sind die Folgen für alle möglichen Betroffenen?",
+      "en": ""
+    },
+    {
+      "de": "Diese Art der Abwägung zu machen, ist schwieriger.",
+      "en": ""
+    },
+    {
+      "de": "ZEIT: Ich habe noch eine Frage.",
+      "en": ""
+    },
+    {
+      "de": "Darf die Medizin alles, was sie kann?",
+      "en": ""
+    },
+    {
+      "de": "Buyx: Nein.",
+      "en": ""
+    }
+  ]
+}

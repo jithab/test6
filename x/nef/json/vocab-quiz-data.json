@@ -1,0 +1,3261 @@
+{
+  "entries": [
+    {
+      "group": "noun",
+      "word": "Argument",
+      "meaning": "argument; a reasoned case or dispute",
+      "sentences": [
+        25,
+        28,
+        46,
+        80,
+        105,
+        112,
+        121,
+        158,
+        163,
+        201,
+        203,
+        205,
+        208,
+        217,
+        227,
+        252
+      ],
+      "ipa": "ˌaɾɡuːmˈɛnt"
+    },
+    {
+      "group": "noun",
+      "word": "Aussage",
+      "meaning": "statement",
+      "sentences": [
+        38,
+        39,
+        55,
+        63,
+        64,
+        189,
+        246,
+        247,
+        248
+      ],
+      "ipa": "ˈaʊszˌɑːɡə"
+    },
+    {
+      "group": "noun",
+      "word": "Außenwelt",
+      "meaning": "external world",
+      "sentences": [
+        158,
+        161,
+        162,
+        193,
+        195,
+        202
+      ],
+      "ipa": "ˈaʊsɛnvəlt"
+    },
+    {
+      "group": "noun",
+      "word": "Behauptung",
+      "meaning": "claim; assertion",
+      "sentences": [
+        47,
+        52,
+        162,
+        227
+      ],
+      "ipa": "bəhˈaʊptʊŋ"
+    },
+    {
+      "group": "noun",
+      "word": "Beispiel",
+      "meaning": "example",
+      "sentences": [
+        216,
+        219,
+        271,
+        303
+      ],
+      "ipa": "bˈaɪʃpiːl"
+    },
+    {
+      "group": "noun",
+      "word": "Bewusstsein",
+      "meaning": "consciousness; awareness",
+      "sentences": [
+        1,
+        62,
+        72,
+        75,
+        79,
+        81,
+        83,
+        90,
+        99,
+        100,
+        103,
+        105,
+        114,
+        115,
+        116,
+        119,
+        120,
+        121,
+        126,
+        132,
+        232,
+        233,
+        235,
+        236,
+        237
+      ],
+      "ipa": "bəvˈʊsʃtzaɪn"
+    },
+    {
+      "group": "noun",
+      "word": "Bezug",
+      "meaning": "connection; reference",
+      "sentences": [
+        172,
+        199,
+        207,
+        301
+      ],
+      "ipa": "bətsˈuːk"
+    },
+    {
+      "group": "noun",
+      "word": "Bezugnahme",
+      "meaning": "reference; allusion",
+      "sentences": [
+        167,
+        170,
+        171,
+        174,
+        184,
+        186,
+        187
+      ],
+      "ipa": "bətsˈuːɡnɑːmə"
+    },
+    {
+      "group": "noun",
+      "word": "Buch",
+      "meaning": "book",
+      "sentences": [
+        2,
+        3,
+        201,
+        289
+      ],
+      "ipa": "bˈuːx"
+    },
+    {
+      "group": "noun",
+      "word": "Computer",
+      "meaning": "computer",
+      "sentences": [
+        26,
+        44,
+        69,
+        139,
+        153,
+        204
+      ],
+      "ipa": "kɔmpjˈuːtɜ"
+    },
+    {
+      "group": "noun",
+      "word": "Ding",
+      "meaning": "thing",
+      "sentences": [
+        33,
+        168,
+        187,
+        195,
+        232,
+        281,
+        325
+      ],
+      "ipa": "dˈɪŋ"
+    },
+    {
+      "group": "noun",
+      "word": "Fall",
+      "meaning": "case; instance",
+      "sentences": [
+        24,
+        136,
+        230,
+        244,
+        292
+      ],
+      "ipa": "fˈal"
+    },
+    {
+      "group": "noun",
+      "word": "Frage",
+      "meaning": "question",
+      "sentences": [
+        0,
+        1,
+        6,
+        10,
+        20,
+        98,
+        108,
+        123,
+        168,
+        211,
+        228,
+        232,
+        234,
+        291,
+        315
+      ],
+      "ipa": "frˈɑːɡə"
+    },
+    {
+      "group": "noun",
+      "word": "Gedanke",
+      "meaning": "thought; idea",
+      "sentences": [
+        137,
+        168,
+        189,
+        195,
+        207
+      ],
+      "ipa": "ɡədˈaŋkə"
+    },
+    {
+      "group": "noun",
+      "word": "Gehirn",
+      "meaning": "brain",
+      "sentences": [
+        82,
+        86,
+        93,
+        100,
+        101,
+        137,
+        143,
+        145,
+        147,
+        148,
+        149,
+        150,
+        152,
+        160,
+        164,
+        166,
+        186,
+        191,
+        193,
+        195,
+        196,
+        197,
+        199,
+        273
+      ],
+      "ipa": "ɡəhˈɪɾn"
+    },
+    {
+      "group": "noun",
+      "word": "Geist",
+      "meaning": "mind; spirit",
+      "sentences": [
+        81,
+        82,
+        124,
+        168,
+        254,
+        266,
+        277,
+        283
+      ],
+      "ipa": "ɡˈaɪst"
+    },
+    {
+      "group": "noun",
+      "word": "Grund",
+      "meaning": "reason; basis",
+      "sentences": [
+        16,
+        52,
+        68,
+        122,
+        318
+      ],
+      "ipa": "ɡɾˈʊnt"
+    },
+    {
+      "group": "noun",
+      "word": "Hexe",
+      "meaning": "witch",
+      "sentences": [
+        266,
+        267,
+        279,
+        280
+      ],
+      "ipa": "hˈɛksə"
+    },
+    {
+      "group": "noun",
+      "word": "Idee",
+      "meaning": "idea",
+      "sentences": [
+        18,
+        26,
+        83,
+        90,
+        223,
+        299
+      ],
+      "ipa": "iːdˈeː"
+    },
+    {
+      "group": "noun",
+      "word": "Intelligenz",
+      "meaning": "intelligence",
+      "sentences": [
+        3,
+        4,
+        252,
+        289
+      ],
+      "ipa": "ˌɪntəlɪɡˈɛnts"
+    },
+    {
+      "group": "noun",
+      "word": "Kunst",
+      "meaning": "art",
+      "sentences": [
+        4,
+        289,
+        290,
+        292
+      ],
+      "ipa": "kˈʊnst"
+    },
+    {
+      "group": "noun",
+      "word": "Leben",
+      "meaning": "life",
+      "sentences": [
+        3,
+        4,
+        133,
+        292
+      ],
+      "ipa": "lˈeːbən"
+    },
+    {
+      "group": "noun",
+      "word": "Leute",
+      "meaning": "people",
+      "sentences": [
+        96,
+        130,
+        245,
+        320
+      ],
+      "ipa": "lˈɔøtə"
+    },
+    {
+      "group": "noun",
+      "word": "Maschine",
+      "meaning": "machine",
+      "sentences": [
+        1,
+        3,
+        109,
+        131,
+        132,
+        146
+      ],
+      "ipa": "maʃˈiːnə"
+    },
+    {
+      "group": "noun",
+      "word": "Mensch",
+      "meaning": "human being; person",
+      "sentences": [
+        1,
+        92,
+        188,
+        254
+      ],
+      "ipa": "mˈɛnʃ"
+    },
+    {
+      "group": "noun",
+      "word": "Muss",
+      "meaning": "necessity; something one must do",
+      "sentences": [
+        22,
+        23,
+        38,
+        47,
+        63,
+        188,
+        189
+      ],
+      "ipa": "mˈʊs"
+    },
+    {
+      "group": "noun",
+      "word": "Möglichkeit",
+      "meaning": "possibility",
+      "sentences": [
+        45,
+        50,
+        52,
+        116,
+        161,
+        162,
+        205
+      ],
+      "ipa": "mˈøːklɪçkˌaɪt"
+    },
+    {
+      "group": "noun",
+      "word": "Neuron",
+      "meaning": "neuron",
+      "sentences": [
+        92,
+        93,
+        94,
+        97,
+        143,
+        145
+      ],
+      "ipa": "nˈɔøroːn"
+    },
+    {
+      "group": "noun",
+      "word": "Person",
+      "meaning": "person",
+      "sentences": [
+        62,
+        72,
+        75,
+        115,
+        120
+      ],
+      "ipa": "pɛɾzˈoːn"
+    },
+    {
+      "group": "noun",
+      "word": "Philosophie",
+      "meaning": "philosophy",
+      "sentences": [
+        81,
+        124,
+        151,
+        163,
+        168,
+        243,
+        260,
+        261,
+        278
+      ],
+      "ipa": "fˌiːloːzoːfˈiː"
+    },
+    {
+      "group": "noun",
+      "word": "Punkt",
+      "meaning": "point",
+      "sentences": [
+        19,
+        34,
+        80,
+        134,
+        160,
+        172,
+        269,
+        277
+      ],
+      "ipa": "pˈʊŋkt"
+    },
+    {
+      "group": "noun",
+      "word": "Realität",
+      "meaning": "reality",
+      "sentences": [
+        1,
+        30,
+        34,
+        36,
+        41,
+        258,
+        259,
+        281,
+        284,
+        285
+      ],
+      "ipa": "reːˈɑːliːtˈɛːt"
+    },
+    {
+      "group": "noun",
+      "word": "Sicht",
+      "meaning": "view; perspective",
+      "sentences": [
+        24,
+        45,
+        166,
+        170,
+        233
+      ],
+      "ipa": "zˈɪçt"
+    },
+    {
+      "group": "noun",
+      "word": "Simulation",
+      "meaning": "simulation",
+      "sentences": [
+        0,
+        13,
+        16,
+        22,
+        25,
+        26,
+        32,
+        34,
+        35,
+        39,
+        45,
+        50,
+        52,
+        59,
+        62,
+        73,
+        75,
+        77,
+        83,
+        87,
+        106,
+        108,
+        115,
+        116,
+        120,
+        122,
+        135,
+        136,
+        141,
+        142,
+        144,
+        149,
+        206,
+        208,
+        218,
+        220,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        229,
+        236,
+        257,
+        283,
+        286,
+        292,
+        293,
+        301,
+        307,
+        315,
+        318,
+        326
+      ],
+      "ipa": "zˌiːmuːlatsjˈoːn"
+    },
+    {
+      "group": "noun",
+      "word": "System",
+      "meaning": "system",
+      "sentences": [
+        44,
+        99,
+        100,
+        110,
+        246,
+        250,
+        251,
+        254,
+        255,
+        256,
+        321
+      ],
+      "ipa": "zʏstˈeːm"
+    },
+    {
+      "group": "noun",
+      "word": "Tank",
+      "meaning": "tank",
+      "sentences": [
+        151,
+        160,
+        164,
+        166,
+        186,
+        191,
+        193,
+        195,
+        196,
+        197,
+        198,
+        199
+      ],
+      "ipa": "tˈaŋk"
+    },
+    {
+      "group": "noun",
+      "word": "Theorie",
+      "meaning": "theory",
+      "sentences": [
+        167,
+        170,
+        186,
+        224
+      ],
+      "ipa": "tˌeːoːrˈiː"
+    },
+    {
+      "group": "noun",
+      "word": "These",
+      "meaning": "thesis; proposition",
+      "sentences": [
+        105,
+        111,
+        159,
+        208
+      ],
+      "ipa": "tˈeːzə"
+    },
+    {
+      "group": "noun",
+      "word": "Tisch",
+      "meaning": "table",
+      "sentences": [
+        169,
+        170,
+        173,
+        188,
+        189,
+        271,
+        274,
+        275
+      ],
+      "ipa": "tˈɪʃ"
+    },
+    {
+      "group": "noun",
+      "word": "Unterschied",
+      "meaning": "difference",
+      "sentences": [
+        146,
+        160,
+        233,
+        284,
+        289,
+        300
+      ],
+      "ipa": "ˌʊntɜʃˈiːt"
+    },
+    {
+      "group": "noun",
+      "word": "Version",
+      "meaning": "version",
+      "sentences": [
+        117,
+        311,
+        312,
+        330
+      ],
+      "ipa": "vɛɾzjˈoːn"
+    },
+    {
+      "group": "noun",
+      "word": "Welt",
+      "meaning": "world",
+      "sentences": [
+        45,
+        46,
+        62,
+        119,
+        168,
+        189,
+        205,
+        207,
+        209,
+        236,
+        239,
+        292,
+        306
+      ],
+      "ipa": "vˈɛlt"
+    },
+    {
+      "group": "noun",
+      "word": "Zeit",
+      "meaning": "time",
+      "sentences": [
+        81,
+        124,
+        323,
+        325
+      ],
+      "ipa": "tsˈaɪt"
+    },
+    {
+      "group": "noun",
+      "word": "Zivilisation",
+      "meaning": "civilization",
+      "sentences": [
+        39,
+        40,
+        46,
+        48,
+        50,
+        52,
+        54,
+        59,
+        60,
+        69,
+        73,
+        74,
+        76,
+        313
+      ],
+      "ipa": "tsˌiːviːlˌiːzatsjˈoːn"
+    },
+    {
+      "group": "noun",
+      "word": "Ähnlichkeit",
+      "meaning": "similarity",
+      "sentences": [
+        170,
+        171,
+        172,
+        173,
+        174,
+        182
+      ],
+      "ipa": "ˈɛːnlɪçkˌaɪt"
+    },
+    {
+      "group": "verb",
+      "word": "bauen",
+      "meaning": "to build",
+      "sentences": [
+        141,
+        147,
+        152,
+        216
+      ],
+      "ipa": "bˈaʊən"
+    },
+    {
+      "group": "verb",
+      "word": "behaupten",
+      "meaning": "to claim; to assert",
+      "sentences": [
+        25,
+        37,
+        63,
+        159
+      ],
+      "ipa": "bəhˈaʊptən"
+    },
+    {
+      "group": "verb",
+      "word": "besagen",
+      "meaning": "to state; to mean",
+      "sentences": [
+        52,
+        82,
+        170,
+        217,
+        246
+      ],
+      "ipa": "bəzˈɑːɡən"
+    },
+    {
+      "group": "verb",
+      "word": "beziehen",
+      "meaning": "to relate; to refer",
+      "sentences": [
+        168,
+        173,
+        183,
+        196,
+        205
+      ],
+      "ipa": "bətsˈiːən"
+    },
+    {
+      "group": "verb",
+      "word": "denken",
+      "meaning": "to think",
+      "sentences": [
+        36,
+        129,
+        131,
+        164,
+        191,
+        197,
+        206,
+        302,
+        307,
+        308,
+        310
+      ],
+      "ipa": "dˈɛŋkən"
+    },
+    {
+      "group": "verb",
+      "word": "entstehen",
+      "meaning": "to arise; to come into being",
+      "sentences": [
+        70,
+        79,
+        181,
+        235
+      ],
+      "ipa": "ɛntʃtˈeːən"
+    },
+    {
+      "group": "verb",
+      "word": "entwickeln",
+      "meaning": "to develop",
+      "sentences": [
+        28,
+        50,
+        54,
+        69,
+        141
+      ],
+      "ipa": "ɛntvˈɪkəln"
+    },
+    {
+      "group": "verb",
+      "word": "erkennen",
+      "meaning": "to recognize; to realize",
+      "sentences": [
+        225,
+        236,
+        254,
+        256
+      ],
+      "ipa": "ɛɾkˈɛnən"
+    },
+    {
+      "group": "verb",
+      "word": "existieren",
+      "meaning": "to exist",
+      "sentences": [
+        67,
+        193,
+        265,
+        267,
+        277,
+        279,
+        281
+      ],
+      "ipa": "ˌɛksɪstˈiːrən"
+    },
+    {
+      "group": "verb",
+      "word": "finden",
+      "meaning": "to find",
+      "sentences": [
+        8,
+        111,
+        211,
+        218
+      ],
+      "ipa": "fˈɪndən"
+    },
+    {
+      "group": "verb",
+      "word": "formulieren",
+      "meaning": "to formulate; to phrase",
+      "sentences": [
+        94,
+        195,
+        207,
+        248,
+        297
+      ],
+      "ipa": "fˌɔɾmuːlˈiːrən"
+    },
+    {
+      "group": "verb",
+      "word": "führen",
+      "meaning": "to lead; to conduct",
+      "sentences": [
+        50,
+        83,
+        129,
+        142
+      ],
+      "ipa": "fˈyːrən"
+    },
+    {
+      "group": "verb",
+      "word": "geben",
+      "meaning": "to give",
+      "sentences": [
+        69,
+        72,
+        83,
+        84,
+        92,
+        104,
+        115,
+        117,
+        120,
+        121,
+        125,
+        211,
+        217,
+        218,
+        239,
+        245,
+        246,
+        266,
+        272,
+        275,
+        276,
+        279,
+        280,
+        284,
+        300,
+        301,
+        307,
+        312,
+        313
+      ],
+      "ipa": "ɡˈeːbən"
+    },
+    {
+      "group": "verb",
+      "word": "gehen",
+      "meaning": "to go",
+      "sentences": [
+        44,
+        70,
+        87,
+        151,
+        170,
+        204,
+        217,
+        238
+      ],
+      "ipa": "ɡˈeːən"
+    },
+    {
+      "group": "verb",
+      "word": "handeln",
+      "meaning": "to act; to deal",
+      "sentences": [
+        30,
+        41,
+        73,
+        76,
+        126,
+        180,
+        185,
+        194,
+        248
+      ],
+      "ipa": "hˈandəln"
+    },
+    {
+      "group": "verb",
+      "word": "heißen",
+      "meaning": "to be called; to mean",
+      "sentences": [
+        31,
+        184,
+        186,
+        189,
+        201,
+        205,
+        208,
+        279
+      ],
+      "ipa": "hˈaɪsən"
+    },
+    {
+      "group": "verb",
+      "word": "herstellen",
+      "meaning": "to produce; to manufacture",
+      "sentences": [
+        45,
+        109,
+        147,
+        171
+      ],
+      "ipa": "hˈɛɾʃtɛlən"
+    },
+    {
+      "group": "verb",
+      "word": "kommen",
+      "meaning": "to come",
+      "sentences": [
+        18,
+        26,
+        46,
+        57,
+        123,
+        172,
+        188,
+        190,
+        216,
+        223
+      ],
+      "ipa": "kˈɔmən"
+    },
+    {
+      "group": "verb",
+      "word": "leben",
+      "meaning": "to live",
+      "sentences": [
+        0,
+        13,
+        16,
+        22,
+        25,
+        28,
+        56,
+        61,
+        64,
+        108,
+        122,
+        159,
+        206,
+        208,
+        223,
+        227,
+        239,
+        257,
+        292,
+        293,
+        303,
+        315,
+        318,
+        326
+      ],
+      "ipa": "lˈeːbən"
+    },
+    {
+      "group": "verb",
+      "word": "machen",
+      "meaning": "to make; to do",
+      "sentences": [
+        146,
+        166,
+        212,
+        290,
+        310
+      ],
+      "ipa": "mˈaxən"
+    },
+    {
+      "group": "verb",
+      "word": "muss",
+      "meaning": "must; is required to",
+      "sentences": [
+        76,
+        237,
+        241,
+        270
+      ],
+      "ipa": "mˈʊs"
+    },
+    {
+      "group": "verb",
+      "word": "müssen",
+      "meaning": "to have to; must",
+      "sentences": [
+        29,
+        120,
+        215,
+        227,
+        236,
+        240,
+        308,
+        312
+      ],
+      "ipa": "mˈʏsən"
+    },
+    {
+      "group": "verb",
+      "word": "nehmen",
+      "meaning": "to take",
+      "sentences": [
+        44,
+        60,
+        69,
+        86,
+        172,
+        199,
+        207,
+        271
+      ],
+      "ipa": "nˈeːmən"
+    },
+    {
+      "group": "verb",
+      "word": "realisieren",
+      "meaning": "to realize; to implement",
+      "sentences": [
+        88,
+        91,
+        93,
+        100,
+        126
+      ],
+      "ipa": "rˌeːaliːzˈiːrən"
+    },
+    {
+      "group": "verb",
+      "word": "sagen",
+      "meaning": "to say; to tell",
+      "sentences": [
+        48,
+        58,
+        60,
+        70,
+        73,
+        100,
+        161,
+        164,
+        191,
+        197,
+        206,
+        218,
+        256,
+        298,
+        301,
+        319
+      ],
+      "ipa": "zˈɑːɡən"
+    },
+    {
+      "group": "verb",
+      "word": "sehen",
+      "meaning": "to see",
+      "sentences": [
+        102,
+        133,
+        179,
+        182,
+        274,
+        320,
+        322
+      ],
+      "ipa": "zˈeːən"
+    },
+    {
+      "group": "verb",
+      "word": "simulieren",
+      "meaning": "to simulate",
+      "sentences": [
+        1,
+        41,
+        46,
+        74,
+        86,
+        92,
+        95,
+        97,
+        114,
+        146,
+        213,
+        216,
+        232,
+        256,
+        320
+      ],
+      "ipa": "zˌiːmuːlˈiːrən"
+    },
+    {
+      "group": "verb",
+      "word": "sollen",
+      "meaning": "should; to be supposed to",
+      "sentences": [
+        28,
+        49,
+        96,
+        158,
+        231,
+        238,
+        285,
+        313,
+        328,
+        330
+      ],
+      "ipa": "zˈɔlən"
+    },
+    {
+      "group": "verb",
+      "word": "stellen",
+      "meaning": "to put; to place",
+      "sentences": [
+        60,
+        87,
+        93,
+        178,
+        234
+      ],
+      "ipa": "ʃtˈɛlən"
+    },
+    {
+      "group": "verb",
+      "word": "werden",
+      "meaning": "to become",
+      "sentences": [
+        2,
+        7,
+        58,
+        59,
+        64,
+        75,
+        94,
+        109,
+        116,
+        129,
+        131,
+        139,
+        144,
+        151,
+        204,
+        206,
+        214,
+        216,
+        223,
+        256,
+        273,
+        283,
+        292
+      ],
+      "ipa": "vˈɛɾdən"
+    },
+    {
+      "group": "verb",
+      "word": "zeigen",
+      "meaning": "to show",
+      "sentences": [
+        23,
+        158,
+        176,
+        212,
+        239
+      ],
+      "ipa": "tsˈaɪɡən"
+    },
+    {
+      "group": "adjective",
+      "word": "anderer",
+      "meaning": "other; different",
+      "sentences": [
+        23,
+        79,
+        94,
+        136,
+        150,
+        188,
+        202,
+        211,
+        276,
+        301,
+        309
+      ],
+      "ipa": "ˈandərɜ"
+    },
+    {
+      "group": "adjective",
+      "word": "echt",
+      "meaning": "real; genuine",
+      "sentences": [
+        116,
+        119,
+        148,
+        198,
+        199,
+        292
+      ],
+      "ipa": "ˈɛçt"
+    },
+    {
+      "group": "adjective",
+      "word": "erster",
+      "meaning": "first",
+      "sentences": [
+        39,
+        48,
+        51,
+        64,
+        200,
+        201
+      ],
+      "ipa": "ˈeːɾstɜ"
+    },
+    {
+      "group": "adjective",
+      "word": "formal",
+      "meaning": "formal",
+      "sentences": [
+        246,
+        254,
+        255,
+        256
+      ],
+      "ipa": "fˈɔɾmɑːl"
+    },
+    {
+      "group": "adjective",
+      "word": "menschlich",
+      "meaning": "human; humane",
+      "sentences": [
+        82,
+        86,
+        100,
+        254,
+        277
+      ],
+      "ipa": "mˈɛnʃlɪç"
+    },
+    {
+      "group": "adjective",
+      "word": "perfekt",
+      "meaning": "perfect",
+      "sentences": [
+        222,
+        223,
+        224,
+        225
+      ],
+      "ipa": "pɛɾfˈɛkt"
+    },
+    {
+      "group": "adjective",
+      "word": "physikalisch",
+      "meaning": "physical; relating to physics",
+      "sentences": [
+        34,
+        36,
+        272,
+        281
+      ],
+      "ipa": "fˌyːziːkˈɑlɪʃ"
+    },
+    {
+      "group": "adjective",
+      "word": "simuliert",
+      "meaning": "simulated",
+      "sentences": [
+        72,
+        116,
+        119,
+        205,
+        207,
+        239
+      ],
+      "ipa": "zˌiːmuːlˈiːɾt"
+    },
+    {
+      "group": "adjective",
+      "word": "weit",
+      "meaning": "far; wide",
+      "sentences": [
+        3,
+        113,
+        208,
+        233
+      ],
+      "ipa": "vˈaɪt"
+    },
+    {
+      "group": "adverb",
+      "word": "aber",
+      "meaning": "however; but",
+      "sentences": [
+        64,
+        132,
+        159,
+        175,
+        179,
+        211,
+        228,
+        312
+      ],
+      "ipa": "ˈɑːbɜ"
+    },
+    {
+      "group": "adverb",
+      "word": "also",
+      "meaning": "so; therefore",
+      "sentences": [
+        35,
+        38,
+        46,
+        69,
+        73,
+        74,
+        91,
+        93,
+        103,
+        138,
+        146,
+        152,
+        154,
+        171,
+        180,
+        213,
+        215,
+        244,
+        257,
+        290,
+        310,
+        315,
+        320,
+        325
+      ],
+      "ipa": "ˈalzoː"
+    },
+    {
+      "group": "adverb",
+      "word": "auch",
+      "meaning": "also; too",
+      "sentences": [
+        1,
+        9,
+        36,
+        62,
+        65,
+        70,
+        78,
+        82,
+        83,
+        84,
+        88,
+        100,
+        105,
+        117,
+        126,
+        127,
+        136,
+        137,
+        156,
+        173,
+        175,
+        180,
+        181,
+        203,
+        205,
+        216,
+        239,
+        243,
+        256,
+        262,
+        269,
+        283,
+        286,
+        291,
+        303,
+        313,
+        321,
+        328
+      ],
+      "ipa": "ˈaʊx"
+    },
+    {
+      "group": "adverb",
+      "word": "beweisbar",
+      "meaning": "provably; capable of being proved",
+      "sentences": [
+        249,
+        250,
+        251,
+        254
+      ],
+      "ipa": "bəvˈaɪzbɑːɾ"
+    },
+    {
+      "group": "adverb",
+      "word": "bewusst",
+      "meaning": "consciously; knowingly",
+      "sentences": [
+        110,
+        132,
+        149,
+        150,
+        229,
+        231
+      ],
+      "ipa": "bəvˈʊst"
+    },
+    {
+      "group": "adverb",
+      "word": "dafür",
+      "meaning": "for it; in favor of it",
+      "sentences": [
+        28,
+        59,
+        158,
+        172
+      ],
+      "ipa": "dɑːfˈyːɾ"
+    },
+    {
+      "group": "adverb",
+      "word": "dann",
+      "meaning": "then",
+      "sentences": [
+        45,
+        47,
+        61,
+        69,
+        122,
+        133,
+        142,
+        144,
+        149,
+        153,
+        161,
+        164,
+        195,
+        206,
+        214,
+        215,
+        216,
+        217,
+        218,
+        250,
+        251,
+        274,
+        275,
+        284,
+        298
+      ],
+      "ipa": "dˈan"
+    },
+    {
+      "group": "adverb",
+      "word": "davon",
+      "meaning": "of it; from it",
+      "sentences": [
+        157,
+        231,
+        307,
+        311
+      ],
+      "ipa": "dɑːfˈɔn"
+    },
+    {
+      "group": "adverb",
+      "word": "denn",
+      "meaning": "then; after all",
+      "sentences": [
+        114,
+        115,
+        131,
+        148,
+        215,
+        293
+      ],
+      "ipa": "dˈɛn"
+    },
+    {
+      "group": "adverb",
+      "word": "doch",
+      "meaning": "however; after all",
+      "sentences": [
+        83,
+        88,
+        128,
+        300,
+        301,
+        321,
+        324
+      ],
+      "ipa": "dˈɔx"
+    },
+    {
+      "group": "adverb",
+      "word": "eigentlich",
+      "meaning": "actually; really",
+      "sentences": [
+        21,
+        107,
+        196,
+        202,
+        210,
+        216,
+        229,
+        231,
+        296,
+        325
+      ],
+      "ipa": "ˈaɪɡəntlɪç"
+    },
+    {
+      "group": "adverb",
+      "word": "einfach",
+      "meaning": "simply; easily",
+      "sentences": [
+        65,
+        71,
+        94,
+        148,
+        258,
+        319,
+        320
+      ],
+      "ipa": "ˈaɪnfˌax"
+    },
+    {
+      "group": "adverb",
+      "word": "einmal",
+      "meaning": "once",
+      "sentences": [
+        44,
+        65,
+        123,
+        228,
+        324
+      ],
+      "ipa": "ˈaɪnmˌɑːl"
+    },
+    {
+      "group": "adverb",
+      "word": "ganz",
+      "meaning": "quite; entirely",
+      "sentences": [
+        65,
+        80,
+        94,
+        150,
+        159,
+        160,
+        214,
+        232,
+        297
+      ],
+      "ipa": "ɡˈants"
+    },
+    {
+      "group": "adverb",
+      "word": "gerade",
+      "meaning": "just; right now",
+      "sentences": [
+        107,
+        128,
+        132,
+        212,
+        236,
+        285,
+        311
+      ],
+      "ipa": "ɡərˈɑːdə"
+    },
+    {
+      "group": "adverb",
+      "word": "hingegen",
+      "meaning": "by contrast; on the other hand",
+      "sentences": [
+        226,
+        255,
+        274,
+        282
+      ],
+      "ipa": "hɪnɡˈeːɡən"
+    },
+    {
+      "group": "adverb",
+      "word": "immer",
+      "meaning": "always",
+      "sentences": [
+        3,
+        44,
+        108,
+        153,
+        212,
+        298
+      ],
+      "ipa": "ˈɪmɜ"
+    },
+    {
+      "group": "adverb",
+      "word": "irgendwann",
+      "meaning": "sometime; at some point",
+      "sentences": [
+        44,
+        46,
+        69,
+        70,
+        131,
+        217,
+        293
+      ],
+      "ipa": "ˈɪɾɡəndvˌan"
+    },
+    {
+      "group": "adverb",
+      "word": "jetzt",
+      "meaning": "now",
+      "sentences": [
+        98,
+        127,
+        172,
+        216,
+        310
+      ],
+      "ipa": "jˈɛtst"
+    },
+    {
+      "group": "adverb",
+      "word": "mehr",
+      "meaning": "more",
+      "sentences": [
+        37,
+        121,
+        195,
+        217,
+        223,
+        298
+      ],
+      "ipa": "mˈeːɾ"
+    },
+    {
+      "group": "adverb",
+      "word": "natürlich",
+      "meaning": "of course; naturally",
+      "sentences": [
+        80,
+        256,
+        267,
+        309
+      ],
+      "ipa": "nɑːtˈyːɾlɪç"
+    },
+    {
+      "group": "adverb",
+      "word": "noch",
+      "meaning": "still; yet",
+      "sentences": [
+        37,
+        65,
+        108,
+        113,
+        123,
+        196,
+        211,
+        216,
+        228,
+        245,
+        268,
+        284,
+        298,
+        301,
+        307,
+        310,
+        324
+      ],
+      "ipa": "nˈɔx"
+    },
+    {
+      "group": "adverb",
+      "word": "real",
+      "meaning": "really; in reality",
+      "sentences": [
+        196,
+        265,
+        269,
+        287
+      ],
+      "ipa": "reːˈɑːl"
+    },
+    {
+      "group": "adverb",
+      "word": "schon",
+      "meaning": "already",
+      "sentences": [
+        59,
+        61,
+        78,
+        80,
+        85,
+        114,
+        130,
+        139,
+        188
+      ],
+      "ipa": "ʃˈoːn"
+    },
+    {
+      "group": "adverb",
+      "word": "sehr",
+      "meaning": "very",
+      "sentences": [
+        28,
+        59,
+        71,
+        72,
+        77,
+        111,
+        114,
+        115,
+        120,
+        130,
+        215,
+        218,
+        268
+      ],
+      "ipa": "zˈeːɾ"
+    },
+    {
+      "group": "adverb",
+      "word": "selbst",
+      "meaning": "oneself; even",
+      "sentences": [
+        42,
+        59,
+        61,
+        63,
+        188
+      ],
+      "ipa": "zˈɛlpst"
+    },
+    {
+      "group": "adverb",
+      "word": "vielleicht",
+      "meaning": "perhaps; maybe",
+      "sentences": [
+        245,
+        310,
+        312,
+        313
+      ],
+      "ipa": "fɪlˈaɪçt"
+    },
+    {
+      "group": "adverb",
+      "word": "weiter",
+      "meaning": "further; onward",
+      "sentences": [
+        44,
+        96,
+        155,
+        224,
+        275
+      ],
+      "ipa": "vˈaɪtɜ"
+    },
+    {
+      "group": "adverb",
+      "word": "wieder",
+      "meaning": "again",
+      "sentences": [
+        137,
+        177,
+        256,
+        271,
+        324
+      ],
+      "ipa": "vˈiːdɜ"
+    },
+    {
+      "group": "adverb",
+      "word": "wirklich",
+      "meaning": "really; truly",
+      "sentences": [
+        67,
+        159,
+        193,
+        287,
+        302,
+        312,
+        320
+      ],
+      "ipa": "vˈɪɾklɪç"
+    },
+    {
+      "group": "adverb",
+      "word": "zwar",
+      "meaning": "indeed; admittedly",
+      "sentences": [
+        36,
+        60,
+        239,
+        276,
+        279
+      ],
+      "ipa": "tsvˈɑːɾ"
+    },
+    {
+      "group": "adverb",
+      "word": "ähnlich",
+      "meaning": "similarly",
+      "sentences": [
+        116,
+        136,
+        142,
+        154,
+        292
+      ],
+      "ipa": "ˈɛːnlɪç"
+    },
+    {
+      "group": "adverb",
+      "word": "überhaupt",
+      "meaning": "at all; generally",
+      "sentences": [
+        18,
+        29,
+        79,
+        109,
+        207
+      ],
+      "ipa": "ˌyːbɜhˈaʊpt"
+    }
+  ],
+  "articleSentences": [
+    {
+      "de": "Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",
+      "en": "Just One Question: Are we living in a simulation, Catrin Misselhorn?"
+    },
+    {
+      "de": "Catrin Misselhorn beschäftigt sich mit Realität, Bewusstsein und Empathie – bei Menschen und womöglich auch bei Maschinen – sowie mit der Frage, was moralisches Handeln bedeutet, wenn Maschinen anfangen, all das simulieren.",
+      "en": "Catrin Misselhorn works on reality, consciousness, and empathy—in humans and perhaps also machines—as well as the question of what moral action means when machines begin to simulate all of that."
+    },
+    {
+      "de": "Ihr 2018 veröffentlichtes Buch »Grundfragen der Maschinenethik« schaffte es auf die Sachbuch-Bestenliste von ZEIT, ZDF und Deutschlandfunk Kultur und ist ein Standardwerk geworden.",
+      "en": "Her 2018 book *Grundfragen der Maschinenethik* made the nonfiction bestseller list published by ZEIT, ZDF, and Deutschlandfunk Kultur and has become a standard work."
+    },
+    {
+      "de": "Seitdem sind zwei weitere Bücher von ihr erschienen, die für Nichtphilosophen verständlich diskutieren, wie sich unser Leben durch immer menschlicher wirkende Maschinen verändert: »Künstliche Intelligenz und Empathie.",
+      "en": "Since then, two more books by her have appeared. They explain accessibly to non-philosophers how our lives are changing through machines that seem increasingly human: *Artificial Intelligence and Empathy*."
+    },
+    {
+      "de": "Vom Leben mit Emotionserkennung, Sexrobotern & Co.« (2021) und »Künstliche Intelligenz – das Ende der Kunst?«",
+      "en": "*Living with Emotion Recognition, Sex Robots & Co.* (2021) and *Artificial Intelligence—The End of Art?*"
+    },
+    {
+      "de": "(2023).",
+      "en": "(2023)."
+    },
+    {
+      "de": "Dieses Interview basiert auf einem Gespräch für den ZEIT-Podcast »Nur eine Frage«.",
+      "en": "This interview is based on a conversation for the ZEIT podcast *Just One Question*."
+    },
+    {
+      "de": "Die Auszüge wurden gekürzt, redigiert und teilweise umgestellt, um die Lesbarkeit zu verbessern.",
+      "en": "The excerpts were shortened, edited, and partly rearranged to improve readability."
+    },
+    {
+      "de": "Alle Folgen sind auf www.zeit.de/n1f zu finden.",
+      "en": "All episodes can be found at www.zeit.de/n1f."
+    },
+    {
+      "de": "Dort können Sie auch den N1F-Newsletter abonnieren.",
+      "en": "You can also subscribe to the N1F newsletter there."
+    },
+    {
+      "de": "Fragen, Kritik, Anregungen?",
+      "en": "Questions, criticism, suggestions?"
+    },
+    {
+      "de": "Schreiben Sie eine Mail an n1f@zeit.de.",
+      "en": "Send an email to n1f@zeit.de."
+    },
+    {
+      "de": "Redaktion: Jens Lubbadeh, Tobias Oellig, Sophie Hübner Visuelle Produktion: Michael Pfister",
+      "en": "Editorial team: Jens Lubbadeh, Tobias Oellig, Sophie Hübner. Visual production: Michael Pfister."
+    },
+    {
+      "de": "DIE ZEIT: Frau Misselhorn, leben wir in einer Simulation?",
+      "en": "ZEIT: Ms. Misselhorn, are we living in a simulation?"
+    },
+    {
+      "de": "Catrin Misselhorn: Meine Antwort lautet:",
+      "en": "Catrin Misselhorn: My answer is:"
+    },
+    {
+      "de": "Nein.",
+      "en": "No."
+    },
+    {
+      "de": "Ich glaube, wir haben gute Gründe für die Annahme, dass wir nicht in einer Simulation leben.",
+      "en": "I believe we have good reasons to assume that we are not living in a simulation."
+    },
+    {
+      "de": "ZEIT: Darf ich mal andersherum anfangen:",
+      "en": "ZEIT: Let me start from the other direction:"
+    },
+    {
+      "de": "Wer könnte überhaupt auf so eine bescheuerte Idee kommen?",
+      "en": "Who could come up with such a ridiculous idea in the first place?"
+    },
+    {
+      "de": "Misselhorn: Das trifft den Punkt.",
+      "en": "Misselhorn: That gets to the point."
+    },
+    {
+      "de": "Denn die Frage ist:",
+      "en": "Because the question is:"
+    },
+    {
+      "de": "Wer trägt eigentlich die Beweislast?",
+      "en": "Who actually bears the burden of proof?"
+    },
+    {
+      "de": "Muss ich beweisen, dass wir nicht in einer Simulation leben?",
+      "en": "Do I have to prove that we are not living in a simulation?"
+    },
+    {
+      "de": "Oder muss die andere Seite zeigen, dass es so ist?",
+      "en": "Or does the other side have to show that we are?"
+    },
+    {
+      "de": "Aus meiner Sicht ist letzteres der Fall.",
+      "en": "In my view, the latter is the case."
+    },
+    {
+      "de": "Meine Aufgabe ist es lediglich, die Argumente derer zurückzuweisen, die behaupten, dass wir in einer Simulation leben.",
+      "en": "My task is simply to refute the arguments of those who claim that we are living in a simulation."
+    },
+    {
+      "de": "Denn wir wären vermutlich gar nicht auf diese Idee gekommen, bis Nick Bostrom 2003 mit seinem Aufsatz Are You Living in a Computer Simulation? kam.",
+      "en": "We probably would never have come up with this idea at all until Nick Bostrom published his 2003 paper *Are You Living in a Computer Simulation?*"
+    },
+    {
+      "de": "ZEIT: Der hat alles verändert.",
+      "en": "ZEIT: That changed everything."
+    },
+    {
+      "de": "Misselhorn: Er hat ein Argument dafür entwickelt, warum es sehr wahrscheinlich sein soll, dass wir in einer Computersimulation leben.",
+      "en": "Misselhorn: He developed an argument for why it is supposed to be very likely that we live in a computer simulation."
+    },
+    {
+      "de": "Doch zunächst müssen wir klären, was eine Computersimulation überhaupt ist.",
+      "en": "But first we need to clarify what a computer simulation actually is."
+    },
+    {
+      "de": "Es handelt sich um eine virtuelle Realität, die immersiv ist.",
+      "en": "It is an immersive virtual reality."
+    },
+    {
+      "de": "Das heißt, wir erfahren sie mit allen Sinnen, so wie die Wirklichkeit.",
+      "en": "That means we experience it with all our senses, just like reality."
+    },
+    {
+      "de": "Eine Simulation ist außerdem interaktiv.",
+      "en": "A simulation is interactive as well."
+    },
+    {
+      "de": "Dinge wirken auf mich ein und ich wirke auf die Dinge ein.",
+      "en": "Things act upon me, and I act upon things."
+    },
+    {
+      "de": "Der entscheidende Punkt, der eine Simulation von der physikalischen Realität unterscheidet, ist:",
+      "en": "The decisive point that distinguishes a simulation from physical reality is this:"
+    },
+    {
+      "de": "Eine Simulation ist computergeneriert, also programmiert.",
+      "en": "A simulation is computer-generated, in other words, programmed."
+    },
+    {
+      "de": "Die physikalische Realität ist zwar auch immersiv und interaktiv, aber normalerweise denken wir nicht, dass sie programmiert ist.",
+      "en": "Physical reality is immersive and interactive too, but normally we do not think it is programmed."
+    },
+    {
+      "de": "ZEIT: Aber in dem Aufsatz hat Bostrom noch mehr behauptet.",
+      "en": "ZEIT: But Bostrom claimed more than that in his paper."
+    },
+    {
+      "de": "Misselhorn: Er hat ein Trilemma konstruiert, also drei einander ausschließende Aussagen, von denen seiner Ansicht nach eine wahr sein muss.",
+      "en": "Misselhorn: He constructed a trilemma, that is, three mutually exclusive statements, one of which in his view must be true."
+    },
+    {
+      "de": "Die erste Aussage lautet: Bevor eine Zivilisation die technischen Mittel hat, um solche Simulationen durchzuführen, stirbt sie aus.",
+      "en": "The first statement is: Before a civilization has the technical means to run such simulations, it goes extinct."
+    },
+    {
+      "de": "Wann verfügt eine Zivilisation über diese Mittel?",
+      "en": "When does a civilization have these means?"
+    },
+    {
+      "de": "Es kann sich nicht um Computersimulationen handeln, wie wir sie heutzutage erstellen können, denn wir können nicht die gesamte Realität simulieren.",
+      "en": "They cannot be computer simulations like the ones we can create today, because we cannot simulate all of reality."
+    },
+    {
+      "de": "Selbst wenn es prinzipiell möglich wäre, fehlt uns die nötige Rechenpower.",
+      "en": "Even if that were possible in principle, we lack the computing power needed."
+    },
+    {
+      "de": "Aber wir haben in der Vergangenheit erlebt, dass die Rechenkapazitäten exponentiell gestiegen sind.",
+      "en": "But in the past we have seen computing capacity grow exponentially."
+    },
+    {
+      "de": "Nehmen wir einmal an, das ginge immer so weiter und wir könnten irgendwann ganze planetare Systeme als Computer verwenden.",
+      "en": "Suppose that continued indefinitely and at some point we could use entire planetary systems as computers."
+    },
+    {
+      "de": "Wenn wir diese Möglichkeiten hätten, dann wäre es aus Bostroms Sicht ein Kinderspiel, Simulationen einer ganzen Welt inklusive uns allen herzustellen.",
+      "en": "If we had these capabilities, Bostrom argues, it would be child's play to create simulations of an entire world, including all of us."
+    },
+    {
+      "de": "Eine wichtige Voraussetzung von Bostroms Argument ist also, dass es irgendwann zu einer solchen Vervielfachung der Rechenkapazitäten kommt und Zivilisationen auf dieser Grundlage ganze Welten simulieren können.",
+      "en": "So an important premise of Bostrom's argument is that computing capacity will eventually multiply in this way and civilizations will be able to simulate entire worlds on that basis."
+    },
+    {
+      "de": "Wenn wir diese Voraussetzung annehmen, dann gelangen wir zu den drei Behauptungen, von denen nach Bostrom eine wahr sein muss.",
+      "en": "If we accept this premise, we arrive at the three claims, one of which, according to Bostrom, must be true."
+    },
+    {
+      "de": "Die erste war, wie gesagt, dass möglicherweise alle Zivilisationen aussterben, bevor sie dieses Stadium erreicht haben.",
+      "en": "The first, as I said, was that all civilizations might go extinct before reaching this stage."
+    },
+    {
+      "de": "Doch wieso sollte das so sein?",
+      "en": "But why should that be so?"
+    },
+    {
+      "de": "Eine Möglichkeit wäre: Der technologische Fortschritt führt zwangsläufig zu zunehmender Umweltzerstörung, weshalb Zivilisationen aussterben, bevor sie Simulationen in großem Stil entwickeln können.",
+      "en": "One possibility would be that technological progress inevitably leads to increasing environmental destruction, causing civilizations to go extinct before they can develop simulations on a large scale."
+    },
+    {
+      "de": "ZEIT: Die erste von dreien …",
+      "en": "ZEIT: The first of the three …"
+    },
+    {
+      "de": "Misselhorn: Die zweite Behauptung besagt, dass alle Zivilisationen, die die technischen Möglichkeiten haben, sich aus irgendwelchen Gründen dagegen entscheiden, solche Simulationen durchzuführen.",
+      "en": "Misselhorn: The second claim is that all civilizations with the technical capability decide, for one reason or another, against running such simulations."
+    },
+    {
+      "de": "Diese Entscheidung könnte etwa ethisch motiviert sein.",
+      "en": "That decision might, for example, be ethically motivated."
+    },
+    {
+      "de": "Aber es erscheint eher unwahrscheinlich, dass sich Zivilisationen, die technisch so weit entwickelt sind, derartige ethische Beschränkungen auferlegen.",
+      "en": "But it seems rather unlikely that civilizations so technologically advanced would impose such ethical restrictions on themselves."
+    },
+    {
+      "de": "Bleibt die dritte Aussage:",
+      "en": "That leaves the third statement:"
+    },
+    {
+      "de": "Wir leben wahrscheinlich in einer Computersimulation.",
+      "en": "We are probably living in a computer simulation."
+    },
+    {
+      "de": "Doch wie kommt er zu dieser Schlussfolgerung?",
+      "en": "But how does he arrive at this conclusion?"
+    },
+    {
+      "de": "Bostrom würde sagen:",
+      "en": "Bostrom would say:"
+    },
+    {
+      "de": "Selbst wenn sich nur ein kleiner Bruchteil der Zivilisationen, die über die technischen Mittel verfügen, dafür entscheiden würde, Simulationen durchzuführen, wäre die Wahrscheinlichkeit schon sehr hoch.",
+      "en": "Even if only a small fraction of civilizations with the technical means chose to run simulations, the probability would already be very high."
+    },
+    {
+      "de": "Nehmen wir an, nur eine von zehn Zivilisationen stellt Computersimulationen her, und zwar gar nicht übermäßig viele, sondern, sagen wir, tausend.",
+      "en": "Suppose that only one in ten civilizations creates computer simulations, and not even very many—say, a thousand."
+    },
+    {
+      "de": "Selbst dann läge die Wahrscheinlichkeit, dass wir in einer Computersimulation leben, schon bei 99 Prozent.",
+      "en": "Even then, the probability that we are living in a computer simulation would already be 99 percent."
+    },
+    {
+      "de": "Das gilt jedenfalls unter der Voraussetzung, dass in all diesen Simulationen auch vergleichbar viele Personen mit Bewusstsein auftauchen wie in unserer Welt.",
+      "en": "That is true, at any rate, on the assumption that a comparable number of conscious people appear in all those simulations as in our world."
+    },
+    {
+      "de": "Bostrom selbst entscheidet sich nicht zwischen diesen drei Aussagen, sondern behauptet nur, dass eine von ihnen wahr sein muss.",
+      "en": "Bostrom himself does not choose between these three statements; he only claims that one of them must be true."
+    },
+    {
+      "de": "Er ist aber so gelesen worden, dass die ersten beiden nicht so richtig einleuchten, weswegen die Aussage, dass wir wahrscheinlich in einer Computersimulation leben, als die eigentliche Schlussfolgerung seiner Argumentation wahrgenommen wird.",
+      "en": "But he has been read as saying that the first two are not especially convincing, so the claim that we probably live in a computer simulation has been taken as the real conclusion of his argument."
+    },
+    {
+      "de": "ZEIT: Ich habe das Paper auch noch einmal gelesen, es ist nicht ganz einfach nachzuvollziehen:",
+      "en": "ZEIT: I reread the paper too, and it is not entirely easy to follow:"
+    },
+    {
+      "de": "Die Kernfrage ist:",
+      "en": "The central question is:"
+    },
+    {
+      "de": "Wie wahrscheinlich ist es, dass ich gar nicht wirklich existiere, sondern nur eine Figur in einem Computerprogramm bin, das mir alles vorgaukelt?",
+      "en": "How likely is it that I do not really exist at all, but am only a character in a computer program that is making everything up for me?"
+    },
+    {
+      "de": "Und um das zu beantworten, benutzt Bostrom im Grunde ein Wahrscheinlichkeitsargument.",
+      "en": "And to answer that, Bostrom essentially uses a probabilistic argument."
+    },
+    {
+      "de": "Also: Nehmen wir an, es gibt Zivilisationen, die sich entwickeln und dann irgendwann Computer haben.",
+      "en": "So: suppose there are civilizations that develop and eventually have computers."
+    },
+    {
+      "de": "Wenn die so einen Weg gehen, sterben sie entweder vorher aus oder sie sagen irgendwann: ›Wir wollen etwas simulieren‹ – oder auch nicht, weil sie nicht möchten, dass Leid entsteht.",
+      "en": "If they follow such a path, they either go extinct beforehand, or at some point say: ‘We want to simulate something’—or decide not to, because they do not want suffering to arise."
+    },
+    {
+      "de": "Und wenn beides nicht zutrifft – das Aussterben oder das Nichtsimulieren –, ist es einfach aufgrund der irren Zahl von möglichen Computerprogrammen sehr wahrscheinlich, dass wir in einem Computerprogramm sind.",
+      "en": "And if neither of those things happens—extinction or a decision not to simulate—then, simply because of the staggering number of possible computer programs, it is very likely that we are in one."
+    },
+    {
+      "de": "Misselhorn: Entscheidend ist, dass es sehr viele simulierte Personen mit Bewusstsein gibt.",
+      "en": "Misselhorn: What matters is that there are very many simulated people with consciousness."
+    },
+    {
+      "de": "Bostrom sagt: Es handelt sich um Simulationen von Vorfahren dieser technisch hoch entwickelten Zivilisationen, also Wesen wie uns.",
+      "en": "Bostrom says these are simulations of the ancestors of those technologically advanced civilizations—in other words, beings like us."
+    },
+    {
+      "de": "Diese Zivilisationen simulieren also ihre eigene Geschichte.",
+      "en": "So these civilizations are simulating their own history."
+    },
+    {
+      "de": "Doch im Prinzip würde es genügen, irgendwelche Simulationen zu erstellen, die menschenartige Personen mit Bewusstsein enthalten.",
+      "en": "But in principle it would be enough to create any simulations containing human-like conscious people."
+    },
+    {
+      "de": "Es muss sich nicht unbedingt um Vorfahren jener Zivilisationen handeln.",
+      "en": "They would not necessarily have to be ancestors of those civilizations."
+    },
+    {
+      "de": "Das wäre ausreichend, damit die Wahrscheinlichkeit unter den gegebenen Voraussetzungen sehr hoch ist, dass wir beide uns in einer solchen Simulation befinden.",
+      "en": "That would be enough to make it very likely, given the assumptions, that both of us are in such a simulation."
+    },
+    {
+      "de": "ZEIT: Auch das kann man schon anzweifeln:",
+      "en": "ZEIT: That too can already be questioned:"
+    },
+    {
+      "de": "Ist es überhaupt denkbar, dass Bewusstsein auf anderen Substraten als Nervenzellen entstehen kann?",
+      "en": "Is it even conceivable that consciousness could arise on substrates other than nerve cells?"
+    },
+    {
+      "de": "Misselhorn: Das ist natürlich schon ein ganz wichtiger Punkt, an dem man Bostroms Argument angreifen kann.",
+      "en": "Misselhorn: That is, of course, a very important point at which one can challenge Bostrom's argument."
+    },
+    {
+      "de": "Er setzt ein Verständnis des Bewusstseins voraus, das in der Philosophie des Geistes lange Zeit populär war: den Funktionalismus.",
+      "en": "He assumes a view of consciousness that was popular in the philosophy of mind for a long time: functionalism."
+    },
+    {
+      "de": "Diese philosophische Position besagt, dass der menschliche Geist auch nichts anderes als ein Computerprogramm ist, das auf dem Gehirn wie eine Software abläuft.",
+      "en": "This philosophical position says that the human mind is nothing more than a computer program running on the brain like software."
+    },
+    {
+      "de": "Das führt direkt zu der Idee, dass es Bewusstsein doch auch in einer Simulation geben könnte.",
+      "en": "That leads directly to the idea that consciousness could exist in a simulation too."
+    },
+    {
+      "de": "Allerdings gibt es auch einige berühmte Gegenargumente.",
+      "en": "There are, however, some famous counterarguments as well."
+    },
+    {
+      "de": "Der amerikanische Philosoph Ned Block hat etwa mit dem China-Brain-Gedankenexperiment den Funktionalismus schon recht früh attackiert:",
+      "en": "The American philosopher Ned Block challenged functionalism quite early on with his China Brain thought experiment:"
+    },
+    {
+      "de": "Nehmen wir an, wir haben einen Supercomputer, mit dessen Hilfe sich das gesamte menschliche Gehirn simulieren lässt.",
+      "en": "Suppose we have a supercomputer capable of simulating the entire human brain."
+    },
+    {
+      "de": "Stellen wir uns nun vor, dieser Supercomputer geht kaputt, bevor wir die Simulation starten können.",
+      "en": "Now imagine that this supercomputer breaks down before we can start the simulation."
+    },
+    {
+      "de": "Die chinesische Regierung bietet in dieser Situation an, dass man das Computerprogramm doch auch mit der chinesischen Bevölkerung realisieren könnte.",
+      "en": "In this situation, the Chinese government offers to implement the computer program using the Chinese population instead."
+    },
+    {
+      "de": "Warum mit der chinesischen Bevölkerung?",
+      "en": "Why use the Chinese population?"
+    },
+    {
+      "de": "Die Idee ist: Bewusstsein ist substratunabhängig.",
+      "en": "The idea is that consciousness is substrate-independent."
+    },
+    {
+      "de": "Es ist also egal, wie wir das entsprechende Computerprogramm realisieren.",
+      "en": "So it does not matter how we implement the corresponding computer program."
+    },
+    {
+      "de": "Nun gibt es so viele Menschen in China, dass sie ausreichen, um jedes einzelne Neuron zu simulieren.",
+      "en": "There are so many people in China that there would be enough to simulate every single neuron."
+    },
+    {
+      "de": "Wir stellen uns also vor, jeder einzelne Chinese realisiert eines der Neuronen im Gehirn.",
+      "en": "So let us imagine that each individual Chinese person implements one of the neurons in the brain."
+    },
+    {
+      "de": "Ganz einfach formuliert wird ein solches Neuron aktiviert, wenn verschiedene andere Neuronen feuern.",
+      "en": "Put very simply, a neuron like this is activated when various other neurons fire."
+    },
+    {
+      "de": "Das könnte man mit den Chinesen simulieren.",
+      "en": "That could be simulated using the Chinese population."
+    },
+    {
+      "de": "Jeder von ihnen bekommt ein Handy, und wenn ihn fünf Leute anrufen, soll er jemand anderen anrufen und dieser unter den gegebenen Bedingungen wiederum andere und so weiter.",
+      "en": "Each person gets a mobile phone, and if five people call them, they are supposed to call someone else, who under the given conditions then calls others, and so on."
+    },
+    {
+      "de": "So kann man das Feuern von Neuronen simulieren.",
+      "en": "That is how one can simulate neurons firing."
+    },
+    {
+      "de": "Jetzt die Frage von Ned Block:",
+      "en": "Now Ned Block's question is:"
+    },
+    {
+      "de": "Hätte dieses System Bewusstsein?",
+      "en": "Would this system be conscious?"
+    },
+    {
+      "de": "Er sagt: Nein, das System hat kein Bewusstsein, auch wenn es das gesamte Computerprogramm des menschlichen Gehirns realisiert.",
+      "en": "He says: No, the system is not conscious, even if it implements the entire computer program of the human brain."
+    },
+    {
+      "de": "Das chinesische Gehirn empfindet nichts.",
+      "en": "The Chinese brain feels nothing."
+    },
+    {
+      "de": "Wenn ich eine blaue Wand sehe, habe ich eine Blauempfindung, es fühlt sich auf eine bestimmte Art an, blau zu sehen, und diese Empfindung unterscheidet sich von der, rot zu sehen.",
+      "en": "When I see a blue wall, I have a sensation of blue; seeing blue feels a certain way, and that sensation differs from seeing red."
+    },
+    {
+      "de": "Das nennen wir phänomenales Bewusstsein, also wie es ist oder wie es sich anfühlt, etwas zu empfinden.",
+      "en": "We call this phenomenal consciousness: what it is like, or how it feels, to experience something."
+    },
+    {
+      "de": "Das alles wäre bei diesem China-Brain nicht gegeben.",
+      "en": "None of that would be present in this China Brain."
+    },
+    {
+      "de": "Es ist eines der frühen Argumente gegen den Funktionalismus, aber wir können es auch gegen die von Bostrom vorausgesetzte These der Substratunabhängigkeit des Bewusstseins anwenden, die sich aus dem Funktionalismus ergibt.",
+      "en": "It is one of the early arguments against functionalism, but we can also use it against the thesis of substrate-independent consciousness that Bostrom assumes and that follows from functionalism."
+    },
+    {
+      "de": "»Die Simulation eines Wirbelsturms ist weder nass noch windig«",
+      "en": "‘A simulation of a hurricane is neither wet nor windy.’"
+    },
+    {
+      "de": "ZEIT: Eigentlich schweifen wir gerade ab, aber das ist ja das Schöne an einem Podcast, das dürfen wir.",
+      "en": "ZEIT: We are actually digressing, but that is the beauty of a podcast—we are allowed to."
+    },
+    {
+      "de": "Wir sind ja immer noch bei der Frage, ob wir in einer Simulation leben.",
+      "en": "We are still talking about whether we live in a simulation."
+    },
+    {
+      "de": "Und eng damit verknüpft ist, ob das Ich, das ich empfinde, überhaupt durch eine Maschine hergestellt werden kann?",
+      "en": "And closely connected to that is whether the self I experience can be created by a machine at all."
+    },
+    {
+      "de": "Oder können nur biologische Systeme bewusst sein?",
+      "en": "Or can only biological systems be conscious?"
+    },
+    {
+      "de": "Misselhorn: Das ist eine These, die ich sehr plausibel finde.",
+      "en": "Misselhorn: That is a thesis I find very plausible."
+    },
+    {
+      "de": "Aber wenn es stimmt, ist Bostroms Argument sofort abgeblockt.",
+      "en": "But if it is true, Bostrom's argument is immediately blocked."
+    },
+    {
+      "de": "Ned Blocks Gedankenexperiment deutet jedoch noch auf ein weiteres Problem hin:",
+      "en": "Ned Block's thought experiment points to another problem too:"
+    },
+    {
+      "de": "Es ist sehr aufwendig, schon ein einziges Bewusstsein zu simulieren, geschweige denn jedes Bewusstsein mehrerer Bevölkerungsgenerationen.",
+      "en": "Simulating even a single consciousness is very demanding, let alone every consciousness across several generations of a population."
+    },
+    {
+      "de": "Man könnte sich angesichts dessen fragen, ob es denn tatsächlich so wichtig ist, dass es sehr viele Personen mit Bewusstsein in der Simulation gibt.",
+      "en": "Given that, one might ask whether it is really so important for there to be very many conscious people in the simulation."
+    },
+    {
+      "de": "Würde nicht die Möglichkeit ausreichen, dass du das einzig echte Bewusstsein in der Simulation sein könntest, während alle anderen nur simulierte Figuren ohne Bewusstsein sind, so ähnlich wie Non-Player-Characters in einem Computerspiel?",
+      "en": "Would it not be enough if you could be the only real consciousness in the simulation, while everyone else is merely a simulated character without consciousness, much like non-player characters in a video game?"
+    },
+    {
+      "de": "ZEIT: Übrigens auch eine Version, die es gibt.",
+      "en": "ZEIT: That is another version of the idea, by the way."
+    },
+    {
+      "de": "Misselhorn: Doch daraus ergeben sich nicht die für Bostrom erforderlichen Wahrscheinlichkeiten.",
+      "en": "Misselhorn: But that does not produce the probabilities Bostrom needs."
+    },
+    {
+      "de": "Es reicht nicht aus, dass du das einzig echte Bewusstsein in einer simulierten Welt sein könntest.",
+      "en": "It is not enough that you could be the only real consciousness in a simulated world."
+    },
+    {
+      "de": "Deshalb müssen wir annehmen, dass es in der Simulation sehr viele Personen mit Bewusstsein gibt.",
+      "en": "That is why we have to assume that there are very many conscious people in the simulation."
+    },
+    {
+      "de": "ZEIT: Genau, Bostroms Argument funktioniert nur, wenn es Millionen, Milliarden, Zillionen von Bewusstseinen gibt, weil sonst die Wahrscheinlichkeitsargumentation nicht mehr funktioniert.",
+      "en": "ZEIT: Exactly. Bostrom's argument works only if there are millions, billions, or zillions of consciousnesses, because otherwise the probabilistic reasoning no longer works."
+    },
+    {
+      "de": "Misselhorn: Dann hätten wir keinen Grund mehr, zu glauben, in einer Simulation zu leben.",
+      "en": "Misselhorn: Then we would have no reason to believe that we live in a simulation."
+    },
+    {
+      "de": "Kommen wir noch einmal auf die Frage der Substratunabhängigkeit zurück.",
+      "en": "Let us return to the question of substrate independence."
+    },
+    {
+      "de": "Der Funktionalismus war eine Zeit lang die vorherrschende Orthodoxie in der Philosophie des Geistes.",
+      "en": "For a time, functionalism was the dominant orthodoxy in the philosophy of mind."
+    },
+    {
+      "de": "Aber die Debatte hat sich weiterentwickelt, es gibt nun Ansätze der Bewusstseinsforschung, für die der Lebensbegriff zentral ist.",
+      "en": "But the debate has moved on; there are now approaches in consciousness research that place the concept of life at the center."
+    },
+    {
+      "de": "Es handelt sich um ernsthafte Alternativen, die auch als eine Reaktion auf grundlegende Zweifel an dem Versprechen zu verstehen sind, dass sich Bewusstsein mit KI realisieren lässt.",
+      "en": "These are serious alternatives, also understood as a response to fundamental doubts about the promise that consciousness can be realized with AI."
+    },
+    {
+      "de": "ZEIT: Wäre jetzt auch ein bisschen schnell?",
+      "en": "ZEIT: Would that not be moving a little fast?"
+    },
+    {
+      "de": "Es hat doch gerade erst mit ChatGPT richtig angefangen.",
+      "en": "It has only just really begun with ChatGPT."
+    },
+    {
+      "de": "Denken wir mal an den frühen Chatbot ELIZA zurück, ein Basic-Programm mit 50 Zeilen, das so tat, als würde es einen Dialog führen.",
+      "en": "Think back to the early chatbot ELIZA, a basic program with 50 lines of code that pretended to hold a conversation."
+    },
+    {
+      "de": "Schon damals haben die Leute sehr viel darauf projiziert.",
+      "en": "Even then, people projected a great deal onto it."
+    },
+    {
+      "de": "Es ist ja Ihr Spezialgebiet, aber würden Sie denn ausschließen, dass Maschinen irgendwann mal so komplex werden, dass die irgendetwas fühlen oder denken?",
+      "en": "This is your area of expertise, but would you rule out machines eventually becoming so complex that they could feel or think something?"
+    },
+    {
+      "de": "Misselhorn: Dass wir Bewusstsein auf Maschinen projizieren, ist die eine Sache, beinhaltet aber gerade nicht, dass sie bewusst sind.",
+      "en": "Misselhorn: Projecting consciousness onto machines is one thing, but that does not mean they are conscious."
+    },
+    {
+      "de": "Aber wenn sie den Sprung zum Leben schaffen, dann sehe ich die Chance als gegeben.",
+      "en": "But if they make the leap to life, then I think there is a chance."
+    },
+    {
+      "de": "Das wäre für mich der entscheidende Punkt.",
+      "en": "That would be the decisive point for me."
+    },
+    {
+      "de": "Eine bloße Simulation reicht nicht aus.",
+      "en": "A mere simulation is not enough."
+    },
+    {
+      "de": "Ähnlich verhält es sich auch in anderen Fällen, so ist die Simulation eines Wirbelsturms weder nass noch windig.",
+      "en": "It is similar in other cases too: a simulation of a hurricane is neither wet nor windy."
+    },
+    {
+      "de": "ZEIT: Aber der Output des Gehirns ist ja auch nicht physischer Natur, sondern es sind ja wieder Gedanken.",
+      "en": "ZEIT: But the brain's output is not physical either; it consists of thoughts."
+    },
+    {
+      "de": "Also eine Form von Software.",
+      "en": "So, a form of software."
+    },
+    {
+      "de": "Das ist schon ein bisschen näher dran an dem, was ein Computer mal werden könnte.",
+      "en": "That is already a little closer to what a computer might one day become."
+    },
+    {
+      "de": "Hinkt der Vergleich mit der Wettersimulation daher nicht?",
+      "en": "So is the comparison with a weather simulation not flawed?"
+    },
+    {
+      "de": "Misselhorn: Wir bauen ja keinen Roboter, sondern wir entwickeln eine Simulation.",
+      "en": "Misselhorn: We are not building a robot; we are developing a simulation."
+    },
+    {
+      "de": "Wenn man sich vor Augen führt, wie eine Simulation funktioniert, dann verhält es sich durchaus so ähnlich wie bei dem Wirbelsturm.",
+      "en": "If you consider how a simulation works, it is indeed quite similar to the hurricane example."
+    },
+    {
+      "de": "Man hat Gleichungen, die das Verhalten der Neuronen im Gehirn beschreiben, etwa ihre Aktionspotenziale.",
+      "en": "There are equations describing how neurons in the brain behave, such as their action potentials."
+    },
+    {
+      "de": "In der Simulation werden diese Vorgänge durch Zahlenwerte repräsentiert, die dann in binären Code übersetzt und abgespeichert werden.",
+      "en": "In the simulation, these processes are represented by numerical values, which are then translated into binary code and stored."
+    },
+    {
+      "de": "Die simulierten Neuronen sind letztlich durch Berechnungen miteinander verknüpft und nicht durch die Hardware, wie in einem Gehirn.",
+      "en": "Ultimately, the simulated neurons are connected to one another through calculations, not through hardware as they are in a brain."
+    },
+    {
+      "de": "Es macht also einen grundlegenden Unterschied, ob ich die neuronalen Prozesse in einer Maschine physikalisch nachbaue oder ob ich das Ganze nur simuliere.",
+      "en": "So there is a fundamental difference between physically reproducing neural processes in a machine and merely simulating the whole thing."
+    },
+    {
+      "de": "Wenn man Roboter bauen müsste, verlöre das Wahrscheinlichkeitsargument an Überzeugungskraft, weil es extrem aufwendig wäre, solche robotischen Gehirne herzustellen.",
+      "en": "If one had to build robots, the probability argument would become less convincing, because making such robotic brains would be extremely demanding."
+    },
+    {
+      "de": "ZEIT: Was wäre denn, wenn wir einem echten Gehirn, so wie in Matrix, einfach nur die Informationen zu- und abführen?",
+      "en": "ZEIT: What if we simply fed information into and out of a real brain, as in *The Matrix*?"
+    },
+    {
+      "de": "Wenn das Gehirn in einer Simulation ist, wäre das dann bewusst oder nicht?",
+      "en": "If the brain is in a simulation, would it then be conscious or not?"
+    },
+    {
+      "de": "Misselhorn: Ja, das Gehirn wäre bewusst, aber das ist ein ganz anderes klassisches philosophisches Gedankenexperiment.",
+      "en": "Misselhorn: Yes, the brain would be conscious, but that is a very different, classic philosophical thought experiment."
+    },
+    {
+      "de": "Es geht zurück auf Hilary Putnam und wird in der Philosophie unter dem Begriff »Gehirne im Tank« diskutiert.",
+      "en": "It goes back to Hilary Putnam and is discussed in philosophy under the label ‘brains in a vat.’"
+    },
+    {
+      "de": "Also: Eine Horde böser Neurowissenschaftler entführt dich und baut dein Gehirn aus.",
+      "en": "So: A gang of evil neuroscientists kidnaps you and removes your brain."
+    },
+    {
+      "de": "Sie schließen es an einen Computer an, der dir dann vorspiegelt, alles sei wie immer.",
+      "en": "They connect it to a computer that makes it seem to you as though everything is just as it always was."
+    },
+    {
+      "de": "Also so ähnlich, wie in Matrix.",
+      "en": "Rather like in *The Matrix*."
+    },
+    {
+      "de": "Du fühlst und siehst weiterhin die Bäume draußen und das schöne Wetter und so weiter.",
+      "en": "You still feel and see the trees outside, the lovely weather, and so on."
+    },
+    {
+      "de": "Auch das Eis, das du grade schleckst, schmeckt super.",
+      "en": "Even the ice cream you are licking right now tastes great."
+    },
+    {
+      "de": "Aber nichts davon ist wahr.",
+      "en": "But none of it is true."
+    },
+    {
+      "de": "Putnam wollte nicht dafür argumentieren, dass wir wahrscheinlich in einer solchen Situation sind, sondern er hat das Argument als Gedankenexperiment angeführt, das zeigen soll, dass wir kein Wissen über die Außenwelt haben.",
+      "en": "Putnam was not arguing that we are probably in such a situation; he presented it as a thought experiment meant to show that we have no knowledge of the external world."
+    },
+    {
+      "de": "Das ist aber etwas ganz anderes als Bostroms These, der ja behauptet, dass wir höchstwahrscheinlich wirklich in einer Computersimulation leben.",
+      "en": "That is quite different from Bostrom's thesis, which claims that we are very likely actually living in a computer simulation."
+    },
+    {
+      "de": "Das ist ein ganz neuer Punkt im Unterschied zu bisherigen philosophischen Szenarien wie den Gehirnen im Tank.",
+      "en": "This is a completely new point compared with earlier philosophical scenarios such as brains in a vat."
+    },
+    {
+      "de": "Putnam sagt bloß: Wenn dieses Gedankenexperiment eine Möglichkeit darstellt, dann haben wir kein Wissen über die Außenwelt.",
+      "en": "Putnam is merely saying that if this thought experiment describes a possibility, then we have no knowledge of the external world."
+    },
+    {
+      "de": "Darüber hinaus wollte er diese Behauptung gar nicht positiv verteidigen, sondern sein Ziel war, diese Möglichkeit zurückzuweisen und unser Wissen über die Außenwelt zu verteidigen.",
+      "en": "He did not want to positively defend that claim either; his aim was to reject this possibility and defend our knowledge of the external world."
+    },
+    {
+      "de": "Dieses Argument ist für mich eines der schönsten der Philosophie.",
+      "en": "For me, this is one of philosophy's most beautiful arguments."
+    },
+    {
+      "de": "Es funktioniert so: Wenn wir ein Gehirn im Tank wären, dann könnten wir weder denken noch sagen, dass wir ein Gehirn im Tank sind.",
+      "en": "It works like this: If we were brains in a vat, we could neither think nor say that we are brains in a vat."
+    },
+    {
+      "de": "Warum?",
+      "en": "Why?"
+    },
+    {
+      "de": "Das Gedankenexperiment vom Gehirn im Tank macht aus Putnams Sicht Voraussetzungen, die unplausibel sind.",
+      "en": "In Putnam's view, the brain-in-a-vat thought experiment relies on assumptions that are implausible."
+    },
+    {
+      "de": "Er spricht von einer magischen Theorie der Bezugnahme.",
+      "en": "He speaks of a magical theory of reference."
+    },
+    {
+      "de": "Eine zentrale Frage der Sprachphilosophie und der Philosophie des Geistes ist, wie es sein kann, dass wir uns mit unseren Gedanken und sprachlichen Äußerungen auf Dinge in der Welt beziehen können.",
+      "en": "A central question in the philosophy of language and the philosophy of mind is how our thoughts and spoken words can refer to things in the world."
+    },
+    {
+      "de": "Wie ist es möglich, dass ich über den Tisch reden kann?",
+      "en": "How is it possible for me to talk about the table?"
+    },
+    {
+      "de": "Die magische Theorie der Bezugnahme, die aus Putnams Sicht dem Gedankenexperiment zugrunde liegt, besagt: Das geht, weil meine Tischwahrnehmung eine Ähnlichkeit mit einem richtigen Tisch hat.",
+      "en": "The magical theory of reference underlying the thought experiment, in Putnam's view, says that this works because my perception of a table resembles a real table."
+    },
+    {
+      "de": "Es ist also die Ähnlichkeit, die die Bezugnahme herstellt.",
+      "en": "So it is the resemblance that establishes the reference."
+    },
+    {
+      "de": "Jetzt kommt Putnams Punkt: Ähnlichkeit ist weder notwendig noch hinreichend dafür, dass ich auf etwas Bezug nehmen kann.",
+      "en": "Here is Putnam's point: Resemblance is neither necessary nor sufficient for me to refer to something."
+    },
+    {
+      "de": "So können wir uns auch mit dem Wort »Tisch« auf einen Tisch beziehen, obwohl keine Ähnlichkeit zwischen dem Wort und dem Tisch besteht.",
+      "en": "For example, we can refer to a table with the word ‘table,’ even though the word does not resemble the table."
+    },
+    {
+      "de": "Deswegen ist Ähnlichkeit keine notwendige Bedingung für Bezugnahme.",
+      "en": "That is why resemblance is not a necessary condition for reference."
+    },
+    {
+      "de": "Sie ist aber auch nicht hinreichend.",
+      "en": "But it is not sufficient either."
+    },
+    {
+      "de": "Wie zeigt er das?",
+      "en": "How does he show that?"
+    },
+    {
+      "de": "Wieder mit einem Gedankenexperiment.",
+      "en": "Once again, with a thought experiment."
+    },
+    {
+      "de": "Er stellt sich vor, eine Ameise krabbelt durch den Sand und bringt dabei zufälligerweise ein Gebilde hervor, das aussieht wie eine Karikatur Winston Churchills.",
+      "en": "He imagines an ant crawling through the sand and accidentally producing a shape that looks like a caricature of Winston Churchill."
+    },
+    {
+      "de": "Die Ameise hat Winston Churchill aber nie gesehen und weiß nicht, was eine Karikatur ist.",
+      "en": "But the ant has never seen Winston Churchill and does not know what a caricature is."
+    },
+    {
+      "de": "Also handelt es sich auch nicht um eine Karikatur.",
+      "en": "So it is not a caricature."
+    },
+    {
+      "de": "Das Gebilde ist durch einen, wenn auch unwahrscheinlichen, Zufall entstanden.",
+      "en": "The shape came about by chance, however unlikely that chance may be."
+    },
+    {
+      "de": "Wir können darin eine Ähnlichkeit sehen.",
+      "en": "We can see a resemblance in it."
+    },
+    {
+      "de": "Die Linien im Sand beziehen sich dennoch nicht auf Churchill.",
+      "en": "Nevertheless, the lines in the sand do not refer to Churchill."
+    },
+    {
+      "de": "Das heißt, Ähnlichkeiten sind nicht hinreichend für Bezugnahme.",
+      "en": "That is, resemblance is not sufficient for reference."
+    },
+    {
+      "de": "Es handelt sich nicht um eine Darstellung Churchills, sondern nur um Gekritzel im Sand.",
+      "en": "It is not a depiction of Churchill, just scribbles in the sand."
+    },
+    {
+      "de": "Das heißt, die magische Theorie der Bezugnahme, die dem Szenarium des Gehirns im Tank zugrunde liegt, ist nicht einleuchtend.",
+      "en": "This means the magical theory of reference underlying the brain-in-a-vat scenario is not convincing."
+    },
+    {
+      "de": "Bezugnahme erfordert eine kausale Beziehung zu den Dingen.",
+      "en": "Reference requires a causal connection to things."
+    },
+    {
+      "de": "Man muss entweder selbst schon mit Tischen in Berührung gekommen sein oder es muss eine Kausalkette zu anderen Menschen bestehen, die uns von Tischen erzählt haben, und die ihrerseits schon mit Tischen in Berührung gekommen sind.",
+      "en": "We must either have encountered tables ourselves, or there must be a causal chain linking us to other people who have told us about tables and who have themselves encountered tables."
+    },
+    {
+      "de": "Das heißt, irgendwo muss der Gedanke oder die sprachliche Aussage über Tische in der Welt verankert sein.",
+      "en": "In other words, somewhere the thought or statement about tables must be anchored in the world."
+    },
+    {
+      "de": "Kommen wir nun zum nächsten Schritt.",
+      "en": "Now let us move to the next step."
+    },
+    {
+      "de": "Wie kann es sein, dass ich, wenn ich ein Gehirn im Tank bin, nicht denken oder sagen kann, dass ich ein Gehirn im Tank bin?",
+      "en": "How is it that, if I am a brain in a vat, I cannot think or say that I am a brain in a vat?"
+    },
+    {
+      "de": "Der Schritt ist leicht nachzuvollziehen.",
+      "en": "The step is easy to follow."
+    },
+    {
+      "de": "Ich als Gehirn im Tank existiere ja wirklich in der Außenwelt.",
+      "en": "I, as a brain in a vat, really do exist in the external world."
+    },
+    {
+      "de": "Es handelt sich ja nicht nur um eine Einbildung.",
+      "en": "I am not merely imagining it."
+    },
+    {
+      "de": "Aber wenn ich nicht in Kontakt mit den Dingen der Außenwelt, wie dem Tank, stehe, dann habe ich die Ressourcen nicht mehr, um den Gedanken zu formulieren, dass ich ein Gehirn im Tank bin.",
+      "en": "But if I am not in contact with things in the external world, such as the vat, I no longer have the resources to formulate the thought that I am a brain in a vat."
+    },
+    {
+      "de": "Denn ich kann mich eigentlich nur noch auf Nervenstimulationen in meinem Gehirn oder meinetwegen auf Tankbilder in meiner Vorstellung beziehen, aber nicht auf den real existierenden Tank.",
+      "en": "For I can really refer only to nerve stimulation in my brain, or perhaps to images of a vat in my imagination, but not to the vat that actually exists."
+    },
+    {
+      "de": "Das bedeutet: Wenn ich ein Gehirn im Tank bin, kann ich nicht denken oder sagen, dass ich ein Gehirn im Tank bin.",
+      "en": "That means: If I am a brain in a vat, I cannot think or say that I am a brain in a vat."
+    },
+    {
+      "de": "Ich könnte nur über neuronale Stimulationen oder über Tankbilder reden, aber nicht über echte Tanks.",
+      "en": "I could talk only about neural stimulation or images of a vat, but not real vats."
+    },
+    {
+      "de": "Denn ich kann nicht auf den echten Tank und das echte Gehirn Bezug nehmen.",
+      "en": "Because I cannot refer to the real vat and the real brain."
+    },
+    {
+      "de": "ZEIT: Formale Logik, erstes Semester, Universität.",
+      "en": "ZEIT: Formal logic, first semester, university."
+    },
+    {
+      "de": "Misselhorn: Vernunft, Wahrheit und Geschicht e heißt die deutsche Übersetzung des Buchs von Hilary Putnam und gleich das erste Kapitel beschäftigt sich mit diesem Argument.",
+      "en": "Misselhorn: *Reason, Truth and History* is the German translation of Hilary Putnam's book, and the very first chapter deals with this argument."
+    },
+    {
+      "de": "Eigentlich stammt es aus einem anderen Kontext, nämlich der skeptischen Fragestellung, wie wir etwas über die Außenwelt wissen können.",
+      "en": "It actually comes from a different context: the skeptical question of how we can know anything about the external world."
+    },
+    {
+      "de": "Für uns entscheidend ist, ob man dieses Argument auch auf die Simulationsfrage anwenden kann.",
+      "en": "What matters to us is whether this argument can also be applied to the question of simulation."
+    },
+    {
+      "de": "Das geht tatsächlich, denn Computersimulationen wurden von Programmierern erstellt, auf deren Computern sie laufen.",
+      "en": "It can, in fact, because computer simulations are created by programmers and run on their computers."
+    },
+    {
+      "de": "Das heißt, wenn wir über diese Möglichkeit nachdenken, beziehen wir uns ebenfalls auf etwas jenseits der simulierten Welt Liegendes, deswegen lässt sich Putnams Argument auch auf diese Situation anwenden.",
+      "en": "That means that when we think about this possibility, we are also referring to something beyond the simulated world; Putnam's argument can therefore be applied to this situation too."
+    },
+    {
+      "de": "Wenn wir in einer Simulation leben würden, dann könnten wir nicht denken oder sagen, dass wir uns in einer Simulation befinden.",
+      "en": "If we were living in a simulation, we could not think or say that we are in a simulation."
+    },
+    {
+      "de": "Denn das setzt voraus, dass wir auf die nicht simulierte Welt, in der die Programmierer das Programm geschrieben haben, Bezug nehmen können, um diesen Gedanken überhaupt zu formulieren.",
+      "en": "For that presupposes that we can refer to the unsimulated world in which the programmers wrote the program, in order to formulate this thought at all."
+    },
+    {
+      "de": "Das heißt, wir haben ein weiteres Argument gegen die These, dass wir in einer Simulation leben.",
+      "en": "That gives us another argument against the thesis that we are living in a simulation."
+    },
+    {
+      "de": "»Die Simulationstheorie beeinflusst, wie man mit der Welt umgeht«",
+      "en": "‘Simulation theory influences how we treat the world.’"
+    },
+    {
+      "de": "ZEIT: Damit sind wir eigentlich fertig.",
+      "en": "ZEIT: We are actually done now."
+    },
+    {
+      "de": "Es gibt aber noch andere Debatten bei dieser Frage, die ich interessant fand, da wäre so ein Computer-Coder-Argument:",
+      "en": "But there are other debates around this question that I found interesting—for example, an argument from computer programmers:"
+    },
+    {
+      "de": "Du musst dem Spieler ja immer nur das zeigen, was er gerade macht.",
+      "en": "You only ever have to show the player what they are doing at that moment."
+    },
+    {
+      "de": "Also, während wir hier im Studio sitzen, bräuchte man beispielsweise nicht die Milchstraße zu simulieren.",
+      "en": "So, while we are sitting here in the studio, for instance, there would be no need to simulate the Milky Way."
+    },
+    {
+      "de": "Daraus werden dann ganz viele mathematische Komplexitätsargumente abgeleitet, sprich:",
+      "en": "A whole range of mathematical complexity arguments are then derived from this, in other words:"
+    },
+    {
+      "de": "Also wie viel braucht man denn dann, wie genau müssen die Daten sein, dahinter stecken dann sehr nerdige Physikdebatten.",
+      "en": "How much computing power would it take, and how precise would the data have to be? This leads to some very nerdy debates in physics."
+    },
+    {
+      "de": "Zum Beispiel: Wie tief kommt man eigentlich, wenn man jetzt einen Teilchenbeschleuniger baut, wird das dann auch noch simuliert, wie die Teilchen sich da verteilen?",
+      "en": "For example: How far down do you get? If you build a particle accelerator, would that be simulated too—how the particles move around inside it?"
+    },
+    {
+      "de": "Da gibt es dann Argumente, die besagen, dass das nicht mehr geht, ohne dass es irgendwann auffällt.",
+      "en": "There are arguments that say this could no longer be done without something eventually giving it away."
+    },
+    {
+      "de": "Und dann gibt es andere, die, und das ist sehr lustig, sagen, ja eben, wir finden ja ständig so komische Fehler – das sind eben die Grenzen der Simulation.",
+      "en": "And then there are others who say—and this is very funny—‘Exactly, we keep finding strange errors; those are simply the limits of the simulation.’"
+    },
+    {
+      "de": "Zum Beispiel diese komischen Phänomene in der Quantenphysik.",
+      "en": "For example, those strange phenomena in quantum physics."
+    },
+    {
+      "de": "Die könnten ein Hinweis auf eine Simulation sein.",
+      "en": "They could be a clue that we are in a simulation."
+    },
+    {
+      "de": "Wie blickt man da als Philosophin drauf?",
+      "en": "How do you view this as a philosopher?"
+    },
+    {
+      "de": "Misselhorn: Diese Debatte setzt eine Unterscheidung zwischen perfekten und nicht-perfekten Simulationen voraus.",
+      "en": "Misselhorn: This debate assumes a distinction between perfect and imperfect simulations."
+    },
+    {
+      "de": "Je mehr wir in den philosophischen Bereich kommen, desto mehr wird die Idee so interpretiert, dass wir in einer perfekten Simulation leben.",
+      "en": "The more we move into philosophical territory, the more the idea is interpreted to mean that we live in a perfect simulation."
+    },
+    {
+      "de": "Eine perfekte Simulation weist keine solchen »glitches« auf und umfasst darüber hinaus alle unsere empirischen Evidenzen, Theorien und so weiter.",
+      "en": "A perfect simulation has no such ‘glitches’ and also encompasses all our empirical evidence, theories, and so on."
+    },
+    {
+      "de": "Deshalb ist es nicht möglich, eine perfekte Simulation zu erkennen.",
+      "en": "That is why it is impossible to recognize a perfect simulation."
+    },
+    {
+      "de": "Eine nicht-perfekte Simulation hingegen wäre vergleichbar mit einem Computerspiel, bei dem man Shortcuts und Renderings aufdecken kann.",
+      "en": "An imperfect simulation, by contrast, would be like a computer game in which one can uncover shortcuts and rendering tricks."
+    },
+    {
+      "de": "Ich kenne allerdings kein unumstrittenes Argument für die Behauptung, dass wir in einer nicht-perfekten Simulation leben müssen.",
+      "en": "However, I know of no undisputed argument for the claim that we must be living in an imperfect simulation."
+    },
+    {
+      "de": "Ich möchte aber noch einmal auf die Frage der Substratabhängigkeit zurückkommen, die in diesem Zusammenhang ebenfalls interessant ist.",
+      "en": "But I would like to return to the question of substrate dependence, which is also interesting in this context."
+    },
+    {
+      "de": "Wie unterscheiden wir eigentlich, welche Teile einer Simulation bewusst sind und welche nicht?",
+      "en": "How do we actually distinguish which parts of a simulation are conscious and which are not?"
+    },
+    {
+      "de": "Denn dahinter stecken ja in beiden Fällen mathematische Berechnungen.",
+      "en": "After all, in both cases there are mathematical calculations behind them."
+    },
+    {
+      "de": "Warum sollen einige davon eigentlich bewusst sein und andere nicht?",
+      "en": "Why should some of them be conscious and others not?"
+    },
+    {
+      "de": "Das ist eine Frage der Interpretation, denn derselbe Algorithmus kann im Prinzip ganz unterschiedliche Dinge simulieren, Dinge mit Bewusstsein oder ohne.",
+      "en": "That is a question of interpretation, because in principle the same algorithm can simulate very different things—things with consciousness or without it."
+    },
+    {
+      "de": "Das ist aus meiner Sicht ein weiterer Unterschied zu biologischen Organismen mit Bewusstsein.",
+      "en": "In my view, that is another difference from biological organisms with consciousness."
+    },
+    {
+      "de": "Da stellt sich diese Frage nicht.",
+      "en": "That question does not arise there."
+    },
+    {
+      "de": "Es ist nicht beobachterabhängig, welche Wesen Bewusstsein haben und welche nicht, sondern es entsteht beobachterunabhängig auf einer bestimmten biologischen Grundlage.",
+      "en": "Which beings are conscious is not observer-dependent; rather, consciousness arises independently of the observer on a particular biological basis."
+    },
+    {
+      "de": "Gerade wenn man die Welt für eine nicht-perfekte Simulation hält, müsste das Programm irgendwie erkennen, wo Bewusstsein ist und wo nicht.",
+      "en": "Especially if one thinks the world is an imperfect simulation, the program would somehow have to recognize where consciousness is and where it is not."
+    },
+    {
+      "de": "Denn wenn Bewusstsein vorhanden ist, muss es tiefer reinzoomen, damit dem Bewusstsein kein »glitch« auffällt.",
+      "en": "Because if consciousness is present, it would have to zoom in further so that consciousness does not notice a ‘glitch.’"
+    },
+    {
+      "de": "Aber wie soll das gehen?",
+      "en": "But how would that work?"
+    },
+    {
+      "de": "Übrigens gibt es auch den umgekehrten Versuch, mithilfe mathematischer Überlegungen, und zwar der Gödelschen Unvollständigkeitssätze, zu zeigen, dass wir sicher nicht in einer simulierten Welt leben können.",
+      "en": "Incidentally, there is also an attempt in the opposite direction to use mathematical reasoning—namely, Gödel's incompleteness theorems—to show that we cannot be living in a simulated world."
+    },
+    {
+      "de": "ZEIT: Das müssen wir erklären.",
+      "en": "ZEIT: We have to explain that."
+    },
+    {
+      "de": "Ich muss kurz erwähnen, wir haben biografische Überschneidungen, mindestens zwei.",
+      "en": "I should briefly mention that we have at least two biographical things in common."
+    },
+    {
+      "de": "Eine ist: Wir haben beide einen Atari ST besessen.",
+      "en": "One is that we both owned an Atari ST."
+    },
+    {
+      "de": "Und auch wenn es mich nicht zur Philosophie hingezogen hat, eint uns auch, dass wir Gödel, Escher, Bach gelesen haben.",
+      "en": "And although I was not drawn to philosophy, we also share the fact that we have read *Gödel, Escher, Bach*."
+    },
+    {
+      "de": "Also in meinem Fall etwas zu früh.",
+      "en": "In my case, I read it a little too early."
+    },
+    {
+      "de": "Vielleicht gibt es Leute, die sich noch nicht so ausgiebig mit den Gödelschen Unvollständigkeitssätzen beschäftigt haben.",
+      "en": "Perhaps some people have not yet studied Gödel's incompleteness theorems in depth."
+    },
+    {
+      "de": "Misselhorn: Der erste besagt, dass es Aussagen gibt, die sich in einem formalen System nicht beweisen lassen.",
+      "en": "Misselhorn: The first says that there are statements that cannot be proved within a formal system."
+    },
+    {
+      "de": "Was sind das für Aussagen?",
+      "en": "What kind of statements are those?"
+    },
+    {
+      "de": "Umgangssprachlich formuliert handelt es sich um eine Aussage wie:",
+      "en": "Put in everyday language, it is a statement like this:"
+    },
+    {
+      "de": "Dieser Satz ist nicht beweisbar.",
+      "en": "This sentence is unprovable."
+    },
+    {
+      "de": "Wenn dieser Satz beweisbar ist, dann wäre das System widersprüchlich.",
+      "en": "If this sentence is provable, then the system would be inconsistent."
+    },
+    {
+      "de": "Und wenn er nicht beweisbar ist, dann wäre das System unvollständig.",
+      "en": "And if it is not provable, then the system is incomplete."
+    },
+    {
+      "de": "Einige Philosophen haben das als philosophisches Argument gegen künstliche Intelligenz zu nutzen versucht.",
+      "en": "Some philosophers have tried to use this as a philosophical argument against artificial intelligence."
+    },
+    {
+      "de": "Sie argumentieren:",
+      "en": "They argue:"
+    },
+    {
+      "de": "Der menschliche Geist ist formalen Systemen überlegen, weil wir Menschen erkennen können, dass ein Satz wie dieser wahr und somit tatsächlich nicht beweisbar ist.",
+      "en": "The human mind is superior to formal systems because we can recognize that a sentence like this is true and therefore genuinely unprovable."
+    },
+    {
+      "de": "Das formale System ist dazu hingegen nicht in der Lage.",
+      "en": "A formal system, by contrast, cannot do that."
+    },
+    {
+      "de": "Das könnte man natürlich auch wieder im Simulationskontext nutzen und sagen: Weil wir solche Gödel-Sätze als wahr erkennen können, sind wir keine formalen Systeme, und können aufgrund dieser Fähigkeit auch nicht durch solche simuliert werden.",
+      "en": "One could use this in the context of simulation too and say: Because we can recognize such Gödel sentences as true, we are not formal systems and, by virtue of this ability, cannot be simulated by them either."
+    },
+    {
+      "de": "ZEIT: Also gut, ich akzeptiere: Wir leben in keiner Simulation.",
+      "en": "ZEIT: All right, I accept it: We are not living in a simulation."
+    },
+    {
+      "de": "Aber: Die Realität, das ist einfach eine besondere Sache.",
+      "en": "But reality is simply something special."
+    },
+    {
+      "de": "Was ist Realität?",
+      "en": "What is reality?"
+    },
+    {
+      "de": "Wie steht die Philosophie im 21. Jahrhundert dazu?",
+      "en": "What is philosophy's view of it in the 21st century?"
+    },
+    {
+      "de": "Misselhorn: Für die Philosophie kann ich leider nicht sprechen.",
+      "en": "Misselhorn: Unfortunately, I cannot speak for philosophy as a whole."
+    },
+    {
+      "de": "Aber ich nenne einige grundlegende Kriterien, die auch für einen Simulationstheoretiker wie den australischen Philosophen David Chalmers akzeptabel sind.",
+      "en": "But I will name a few basic criteria that would also be acceptable to a simulation theorist such as the Australian philosopher David Chalmers."
+    },
+    {
+      "de": "ZEIT: Gut, eine Checkliste.",
+      "en": "ZEIT: Good, a checklist."
+    },
+    {
+      "de": "Misselhorn:",
+      "en": "Misselhorn:"
+    },
+    {
+      "de": "Erstens: Was real ist, existiert.",
+      "en": "First: What is real exists."
+    },
+    {
+      "de": "Hexen, Zauberer oder Geister gibt es in diesem Sinn nicht.",
+      "en": "In this sense, witches, wizards, and ghosts do not exist."
+    },
+    {
+      "de": "Aber Bilder und Vorstellungen von Hexen und Zauberern existieren natürlich.",
+      "en": "But images and ideas of witches and wizards certainly do exist."
+    },
+    {
+      "de": "Doch dieses Kriterium ist noch nicht sehr aussagekräftig.",
+      "en": "This criterion, though, does not tell us very much yet."
+    },
+    {
+      "de": "Zweiter Punkt: Was real ist, muss auch Kausalkräfte haben.",
+      "en": "Second point: What is real must also have causal powers."
+    },
+    {
+      "de": "Es muss sich irgendwie auswirken.",
+      "en": "It must have some kind of effect."
+    },
+    {
+      "de": "Nehmen wir als Beispiel wieder den Tisch.",
+      "en": "Let us take the table as an example again."
+    },
+    {
+      "de": "Bei der Wahrnehmung eines realen Tischs gibt es einen physikalischen Gegenstand, der Licht reflektiert.",
+      "en": "When we perceive a real table, there is a physical object reflecting light."
+    },
+    {
+      "de": "Dieses Licht trifft auf die Netzhaut, löst dort photochemische Prozesse aus, die in elektrische Signale umgewandelt und über den Sehnerv ans Gehirn weitergeleitet werden.",
+      "en": "That light hits the retina, triggers photochemical processes there, is converted into electrical signals, and is carried to the brain along the optic nerve."
+    },
+    {
+      "de": "Wenn ich einen virtuellen Tisch in der Computersimulation sehe, dann funktioniert das hingegen nicht so.",
+      "en": "But when I see a virtual table in a computer simulation, it does not work that way."
+    },
+    {
+      "de": "Dann gibt es keinen Tisch, der Licht reflektieren könnte, und so weiter.",
+      "en": "There is no table there that could reflect light, and so on."
+    },
+    {
+      "de": "Es gibt zwar durchaus Kausalbeziehungen zwischen digitalen Objekten, aber sie sind völlig anderer Art.",
+      "en": "There are causal relations between digital objects, of course, but they are of a completely different kind."
+    },
+    {
+      "de": "Dritter Punkt: Die Wirklichkeit muss unabhängig vom menschlichen Geist existieren.",
+      "en": "Third point: Reality must exist independently of the human mind."
+    },
+    {
+      "de": "Wir bezeichnen das in der Philosophie als Realismus.",
+      "en": "In philosophy, we call this realism."
+    },
+    {
+      "de": "Das heißt, es gibt zwar Vorstellungen von Hexen, aber Hexen existieren nicht unabhängig von diesen Vorstellungen.",
+      "en": "That is, we may have ideas of witches, but witches do not exist independently of those ideas."
+    },
+    {
+      "de": "Deshalb gibt es in Wirklichkeit keine Hexen.",
+      "en": "That is why witches do not exist in reality."
+    },
+    {
+      "de": "Bezogen auf die Simulationsthese bedeutet das: Die Dinge in der physikalischen Realität existieren geistunabhängig.",
+      "en": "Applied to the simulation thesis, this means that things in physical reality exist independently of the mind."
+    },
+    {
+      "de": "In der Computersimulation sind sie hingegen geistabhängig.",
+      "en": "In a computer simulation, by contrast, they are mind-dependent."
+    },
+    {
+      "de": "Sie sind sowohl abhängig von meinem Geist, der irgendwie stimuliert wird, als auch vom Geist derjenigen, die die Simulation programmiert haben.",
+      "en": "They depend both on my mind, which is somehow stimulated, and on the minds of those who programmed the simulation."
+    },
+    {
+      "de": "Dann gibt es, viertens, noch den Unterschied zwischen Realität und Illusion.",
+      "en": "Fourth, there is also the difference between reality and illusion."
+    },
+    {
+      "de": "Realität soll das sein, was eben gerade nicht nur eine Illusion ist.",
+      "en": "Reality is supposed to be what is not merely an illusion."
+    },
+    {
+      "de": "Auch das ist in der Simulation fraglich, die ja so etwas wie eine umfassende Illusion darstellt.",
+      "en": "That too is questionable in a simulation, which is something like a comprehensive illusion."
+    },
+    {
+      "de": "Und zuletzt: Wirklich ist, was echt oder real ist.",
+      "en": "And finally: What is genuine is what is real."
+    },
+    {
+      "de": "Der Gegenbegriff dazu ist Fake.",
+      "en": "The opposite of that is fake."
+    },
+    {
+      "de": "Dieser Unterschied ist übrigens in meinem Buch Künstliche Intelligenz – das Ende der Kunst?",
+      "en": "This distinction is also important in my book *Artificial Intelligence—The End of Art?*"
+    },
+    {
+      "de": "wichtig, denn dort argumentiere ich, dass KI nur Fake Art, also keine wirkliche Kunst, machen kann.",
+      "en": "because there I argue that AI can produce only fake art, not genuine art."
+    },
+    {
+      "de": "Dieses letzte Kriterium hat auch etwas mit den ethischen Fragen zu tun, die die Simulationshypothese aufwirft.",
+      "en": "This last criterion also relates to the ethical questions raised by the simulation hypothesis."
+    },
+    {
+      "de": "Denn die Welt wäre nur Fake, wenn wir in einer Simulation leben würden, und das scheint ein solches Leben zu entwerten, ähnlich wie im Fall der Fake-Kunst, die eben nicht über die expressiven und kommunikativen Fähigkeiten echter Kunst verfügt.",
+      "en": "For if we were living in a simulation, the world would be fake, and that seems to devalue such a life—much like fake art, which lacks the expressive and communicative abilities of genuine art."
+    },
+    {
+      "de": "ZEIT: Was wäre denn, wenn wir irgendwann die Erkenntnis hätten, dass wir in der Simulation leben?",
+      "en": "ZEIT: What if we eventually discovered that we are living in a simulation?"
+    },
+    {
+      "de": "Wir könnten ja nicht ausbrechen.",
+      "en": "We could not escape, after all."
+    },
+    {
+      "de": "Haben Sie solche Albträume manchmal?",
+      "en": "Do you ever have nightmares like that?"
+    },
+    {
+      "de": "Misselhorn: Nein, eigentlich nicht.",
+      "en": "Misselhorn: No, not really."
+    },
+    {
+      "de": "Bezogen auf den Skeptizismus hat David Hume das mal ganz treffend formuliert.",
+      "en": "David Hume once put it very aptly in relation to skepticism."
+    },
+    {
+      "de": "Sinngemäß sagte er: Sobald ich mein Studierzimmer verlasse, bereitet mir der Skeptizismus kein Kopfzerbrechen mehr, dann schmeckt mir das Eis immer noch genauso gut wie vorher.",
+      "en": "In effect, he said: As soon as I leave my study, skepticism no longer troubles me; the ice cream still tastes just as good as before."
+    },
+    {
+      "de": "Auf die Lebenspraxis hätten solche skeptischen Szenarien, so seine Idee, nicht unbedingt eine Auswirkung.",
+      "en": "His idea was that such skeptical scenarios would not necessarily affect how we live our lives."
+    },
+    {
+      "de": "Aber moralisch gibt es doch Unterschiede.",
+      "en": "But there are moral differences, after all."
+    },
+    {
+      "de": "So könnte man in Bezug auf die Klimakrise sagen: Ist doch nicht so schlimm, wenn wir die Erderwärmung in unserer Simulation nicht in den Griff kriegen, es gibt ja noch so viele andere Simulationen, in denen es gut läuft.",
+      "en": "For example, with regard to the climate crisis one could say: It is not so bad if we fail to get global warming under control in our simulation; there are so many other simulations where things are going well."
+    },
+    {
+      "de": "Gelegentlich habe ich den Eindruck, dass manche wirklich so denken.",
+      "en": "Sometimes I get the impression that some people really do think that way."
+    },
+    {
+      "de": "Elon Musk zum Beispiel ist ja auch ein Anhänger der Simulationsthese und es wirkt ein wenig so, als ob er sich auch genauso verhält, als lebten wir alle in einer Computersimulation.",
+      "en": "Elon Musk, for example, is also a proponent of the simulation thesis, and it seems a little as if he behaves exactly as though we were all living in a computer simulation."
+    },
+    {
+      "de": "ZEIT: Er hat komischerweise eine herausgehobene Stellung in seinem Spiel.",
+      "en": "ZEIT: Oddly enough, he has a privileged position in his own game."
+    },
+    {
+      "de": "Misselhorn: Genau.",
+      "en": "Misselhorn: Exactly."
+    },
+    {
+      "de": "Ich habe die Befürchtung, dass die Simulationstheorie Einfluss darauf hat, wie man mit der Welt umgeht.",
+      "en": "I am concerned that simulation theory affects how people treat the world."
+    },
+    {
+      "de": "Ob man denkt: alles nicht so wild, es gibt ja noch Billionen von Simulationen und wir sind nur eine davon, auf die es am Ende gar nicht ankommt.",
+      "en": "Whether they think: It is all no big deal; there are trillions of simulations, and we are just one of them, ultimately one that does not matter."
+    },
+    {
+      "de": "Oder ob man denkt: Wir sind dieser kleine blaue Planet, der einzigartig ist und den wir beschützen müssen.",
+      "en": "Or whether they think: We are this small blue planet, unique, and something we have to protect."
+    },
+    {
+      "de": "ZEIT: Eine Sache, die ich mitnehme, die mir nicht klar war, ist, wenn ich dieser Simulationshypothese anhänge, habe ich natürlich ein anderes Verhältnis zum Universum.",
+      "en": "ZEIT: One thing I am taking away, which I had not realized, is that if I subscribe to this simulation hypothesis, I naturally have a different relationship to the universe."
+    },
+    {
+      "de": "Also deswegen, ein Elon Musk, der vielleicht denkt: »Naja gut, ist jetzt schiefgegangen, machen wir es noch mal.«",
+      "en": "So, for instance, an Elon Musk might think: ‘Well, that went wrong. Let us do it again.’"
+    },
+    {
+      "de": "– das kann man tun, wenn man fest davon ausgeht, dass es nur eine Version ist, die man gerade durchlebt.",
+      "en": "You can do that if you firmly assume that the version you are currently experiencing is just one of many."
+    },
+    {
+      "de": "Man müsste ja aber aus Sicherheitsgründen annehmen, dass es vielleicht wirklich nur diese eine Version gibt.",
+      "en": "But for safety's sake, one would have to assume that perhaps this really is the only version."
+    },
+    {
+      "de": "Vielleicht gibt es auch nur die eine Zivilisation, vielleicht gibt es nur die eine Erde, die man bewohnen kann, und man sollte ein bisschen vorsichtiger sein.",
+      "en": "Perhaps there is only one civilization, perhaps there is only one Earth we can inhabit, and we should be a little more careful."
+    },
+    {
+      "de": "Das habe ich heute gelernt.",
+      "en": "That is what I learned today."
+    },
+    {
+      "de": "Also, zum Schluss nochmal die Frage: Leben wir in einer Simulation?",
+      "en": "So, one last time: Are we living in a simulation?"
+    },
+    {
+      "de": "Ja oder nein?",
+      "en": "Yes or no?"
+    },
+    {
+      "de": "Misselhorn: Ich habe meine Meinung nicht geändert:",
+      "en": "Misselhorn: I have not changed my mind:"
+    },
+    {
+      "de": "Wir haben gute Gründe für die Annahme, dass wir nicht in einer Simulation leben.",
+      "en": "We have good reasons to assume that we are not living in a simulation."
+    },
+    {
+      "de": "Aber manchmal fühlt es sich für mich trotzdem an, als ob es so wäre, und die Programmierer da draußen ein bisschen fies sind und die Temperatur, wie man bei den KI-Modellen sagt, hochgesetzt oder einige Parameter verändert haben, einfach nur, um mal zu gucken, wie wir damit umgehen:",
+      "en": "But sometimes it still feels to me as though we are, and that the programmers out there are being a little mean and have turned up the temperature—as they say with AI models—or changed a few parameters, just to see how we deal with it:"
+    },
+    {
+      "de": "Also hier mal eine Klimakrise simuliert, um zu sehen, ob es wirklich sein kann, dass die Leute einfach weitermachen wie bisher.",
+      "en": "For example, simulating a climate crisis to see whether people really might just carry on as before."
+    },
+    {
+      "de": "Oder: Gucken wir doch mal, ob sich in den USA auch ein autokratisches System etablieren ließe.",
+      "en": "Or: Let us see whether an autocratic system could take hold in the United States too."
+    },
+    {
+      "de": "Oder: Wie sieht es in Deutschland aus?",
+      "en": "Or: What is it like in Germany?"
+    },
+    {
+      "de": "Die Deutschen dachten lange Zeit, der Nationalsozialismus sei ein für alle Mal weg vom Fenster.",
+      "en": "For a long time, Germans thought National Socialism was gone for good."
+    },
+    {
+      "de": "Aber könnte es nach 80 Jahren Demokratie nicht sein, dass sie doch noch einmal auf so etwas Ähnliches reinfallen und die Demokratie wieder abschaffen?",
+      "en": "But after 80 years of democracy, might they not fall for something like that again and abolish democracy once more?"
+    },
+    {
+      "de": "Also eigentlich völlig absurd erscheinende und lange Zeit unvorstellbare Dinge.",
+      "en": "Things that seem completely absurd and that for a long time were unimaginable."
+    },
+    {
+      "de": "Das wirft das Gefühl auf, dass ich in einer Simulation leben könnte.",
+      "en": "That gives me the feeling that I might be living in a simulation."
+    },
+    {
+      "de": "Aber es ist nur ein Gefühl angesichts der Absurdität des Weltlaufs und als solches nicht begründet.",
+      "en": "But it is only a feeling prompted by the absurdity of world events, and as such it is not justified."
+    },
+    {
+      "de": "Nicht zuletzt steckt dahinter eine fragwürdige Voraussetzung, nämlich dass das, was nicht sein soll, auch nicht sein kann.",
+      "en": "Underlying it, not least, is a questionable assumption: that what ought not to be cannot be."
+    },
+    {
+      "de": "Aber das ist bekanntlich leider falsch.",
+      "en": "But, as we know, that is unfortunately false."
+    },
+    {
+      "de": "ZEIT: Wir sollten diese Version des Universums retten.",
+      "en": "ZEIT: We should save this version of the universe."
+    },
+    {
+      "de": "Misselhorn: Unbedingt!",
+      "en": "Misselhorn: Absolutely!"
+    }
+  ],
+  "title": "Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?"
+}

@@ -1,0 +1,6355 @@
+{
+  "sentences": [
+    "Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",
+    "Catrin Misselhorn beschäftigt sich mit Realität, Bewusstsein und Empathie – bei Menschen und womöglich auch bei Maschinen – sowie mit der Frage, was moralisches Handeln bedeutet, wenn Maschinen anfangen, all das simulieren.",
+    "Ihr 2018 veröffentlichtes Buch »Grundfragen der Maschinenethik« schaffte es auf die Sachbuch-Bestenliste von ZEIT, ZDF und Deutschlandfunk Kultur und ist ein Standardwerk geworden.",
+    "Seitdem sind zwei weitere Bücher von ihr erschienen, die für Nichtphilosophen verständlich diskutieren, wie sich unser Leben durch immer menschlicher wirkende Maschinen verändert: »Künstliche Intelligenz und Empathie.",
+    "Vom Leben mit Emotionserkennung, Sexrobotern & Co.« (2021) und »Künstliche Intelligenz – das Ende der Kunst?«",
+    "(2023).",
+    "Dieses Interview basiert auf einem Gespräch für den ZEIT-Podcast »Nur eine Frage«.",
+    "Die Auszüge wurden gekürzt, redigiert und teilweise umgestellt, um die Lesbarkeit zu verbessern.",
+    "Alle Folgen sind auf www.zeit.de/n1f zu finden.",
+    "Dort können Sie auch den N1F-Newsletter abonnieren.",
+    "Fragen, Kritik, Anregungen?",
+    "Schreiben Sie eine Mail an n1f@zeit.de.",
+    "Redaktion: Jens Lubbadeh, Tobias Oellig, Sophie Hübner Visuelle Produktion: Michael Pfister",
+    "DIE ZEIT: Frau Misselhorn, leben wir in einer Simulation?",
+    "Catrin Misselhorn: Meine Antwort lautet:",
+    "Nein.",
+    "Ich glaube, wir haben gute Gründe für die Annahme, dass wir nicht in einer Simulation leben.",
+    "ZEIT: Darf ich mal andersherum anfangen:",
+    "Wer könnte überhaupt auf so eine bescheuerte Idee kommen?",
+    "Misselhorn: Das trifft den Punkt.",
+    "Denn die Frage ist:",
+    "Wer trägt eigentlich die Beweislast?",
+    "Muss ich beweisen, dass wir nicht in einer Simulation leben?",
+    "Oder muss die andere Seite zeigen, dass es so ist?",
+    "Aus meiner Sicht ist letzteres der Fall.",
+    "Meine Aufgabe ist es lediglich, die Argumente derer zurückzuweisen, die behaupten, dass wir in einer Simulation leben.",
+    "Denn wir wären vermutlich gar nicht auf diese Idee gekommen, bis Nick Bostrom 2003 mit seinem Aufsatz Are You Living in a Computer Simulation? kam.",
+    "ZEIT: Der hat alles verändert.",
+    "Misselhorn: Er hat ein Argument dafür entwickelt, warum es sehr wahrscheinlich sein soll, dass wir in einer Computersimulation leben.",
+    "Doch zunächst müssen wir klären, was eine Computersimulation überhaupt ist.",
+    "Es handelt sich um eine virtuelle Realität, die immersiv ist.",
+    "Das heißt, wir erfahren sie mit allen Sinnen, so wie die Wirklichkeit.",
+    "Eine Simulation ist außerdem interaktiv.",
+    "Dinge wirken auf mich ein und ich wirke auf die Dinge ein.",
+    "Der entscheidende Punkt, der eine Simulation von der physikalischen Realität unterscheidet, ist:",
+    "Eine Simulation ist computergeneriert, also programmiert.",
+    "Die physikalische Realität ist zwar auch immersiv und interaktiv, aber normalerweise denken wir nicht, dass sie programmiert ist.",
+    "ZEIT: Aber in dem Aufsatz hat Bostrom noch mehr behauptet.",
+    "Misselhorn: Er hat ein Trilemma konstruiert, also drei einander ausschließende Aussagen, von denen seiner Ansicht nach eine wahr sein muss.",
+    "Die erste Aussage lautet: Bevor eine Zivilisation die technischen Mittel hat, um solche Simulationen durchzuführen, stirbt sie aus.",
+    "Wann verfügt eine Zivilisation über diese Mittel?",
+    "Es kann sich nicht um Computersimulationen handeln, wie wir sie heutzutage erstellen können, denn wir können nicht die gesamte Realität simulieren.",
+    "Selbst wenn es prinzipiell möglich wäre, fehlt uns die nötige Rechenpower.",
+    "Aber wir haben in der Vergangenheit erlebt, dass die Rechenkapazitäten exponentiell gestiegen sind.",
+    "Nehmen wir einmal an, das ginge immer so weiter und wir könnten irgendwann ganze planetare Systeme als Computer verwenden.",
+    "Wenn wir diese Möglichkeiten hätten, dann wäre es aus Bostroms Sicht ein Kinderspiel, Simulationen einer ganzen Welt inklusive uns allen herzustellen.",
+    "Eine wichtige Voraussetzung von Bostroms Argument ist also, dass es irgendwann zu einer solchen Vervielfachung der Rechenkapazitäten kommt und Zivilisationen auf dieser Grundlage ganze Welten simulieren können.",
+    "Wenn wir diese Voraussetzung annehmen, dann gelangen wir zu den drei Behauptungen, von denen nach Bostrom eine wahr sein muss.",
+    "Die erste war, wie gesagt, dass möglicherweise alle Zivilisationen aussterben, bevor sie dieses Stadium erreicht haben.",
+    "Doch wieso sollte das so sein?",
+    "Eine Möglichkeit wäre: Der technologische Fortschritt führt zwangsläufig zu zunehmender Umweltzerstörung, weshalb Zivilisationen aussterben, bevor sie Simulationen in großem Stil entwickeln können.",
+    "ZEIT: Die erste von dreien …",
+    "Misselhorn: Die zweite Behauptung besagt, dass alle Zivilisationen, die die technischen Möglichkeiten haben, sich aus irgendwelchen Gründen dagegen entscheiden, solche Simulationen durchzuführen.",
+    "Diese Entscheidung könnte etwa ethisch motiviert sein.",
+    "Aber es erscheint eher unwahrscheinlich, dass sich Zivilisationen, die technisch so weit entwickelt sind, derartige ethische Beschränkungen auferlegen.",
+    "Bleibt die dritte Aussage:",
+    "Wir leben wahrscheinlich in einer Computersimulation.",
+    "Doch wie kommt er zu dieser Schlussfolgerung?",
+    "Bostrom würde sagen:",
+    "Selbst wenn sich nur ein kleiner Bruchteil der Zivilisationen, die über die technischen Mittel verfügen, dafür entscheiden würde, Simulationen durchzuführen, wäre die Wahrscheinlichkeit schon sehr hoch.",
+    "Nehmen wir an, nur eine von zehn Zivilisationen stellt Computersimulationen her, und zwar gar nicht übermäßig viele, sondern, sagen wir, tausend.",
+    "Selbst dann läge die Wahrscheinlichkeit, dass wir in einer Computersimulation leben, schon bei 99 Prozent.",
+    "Das gilt jedenfalls unter der Voraussetzung, dass in all diesen Simulationen auch vergleichbar viele Personen mit Bewusstsein auftauchen wie in unserer Welt.",
+    "Bostrom selbst entscheidet sich nicht zwischen diesen drei Aussagen, sondern behauptet nur, dass eine von ihnen wahr sein muss.",
+    "Er ist aber so gelesen worden, dass die ersten beiden nicht so richtig einleuchten, weswegen die Aussage, dass wir wahrscheinlich in einer Computersimulation leben, als die eigentliche Schlussfolgerung seiner Argumentation wahrgenommen wird.",
+    "ZEIT: Ich habe das Paper auch noch einmal gelesen, es ist nicht ganz einfach nachzuvollziehen:",
+    "Die Kernfrage ist:",
+    "Wie wahrscheinlich ist es, dass ich gar nicht wirklich existiere, sondern nur eine Figur in einem Computerprogramm bin, das mir alles vorgaukelt?",
+    "Und um das zu beantworten, benutzt Bostrom im Grunde ein Wahrscheinlichkeitsargument.",
+    "Also: Nehmen wir an, es gibt Zivilisationen, die sich entwickeln und dann irgendwann Computer haben.",
+    "Wenn die so einen Weg gehen, sterben sie entweder vorher aus oder sie sagen irgendwann: ›Wir wollen etwas simulieren‹ – oder auch nicht, weil sie nicht möchten, dass Leid entsteht.",
+    "Und wenn beides nicht zutrifft – das Aussterben oder das Nichtsimulieren –, ist es einfach aufgrund der irren Zahl von möglichen Computerprogrammen sehr wahrscheinlich, dass wir in einem Computerprogramm sind.",
+    "Misselhorn: Entscheidend ist, dass es sehr viele simulierte Personen mit Bewusstsein gibt.",
+    "Bostrom sagt: Es handelt sich um Simulationen von Vorfahren dieser technisch hoch entwickelten Zivilisationen, also Wesen wie uns.",
+    "Diese Zivilisationen simulieren also ihre eigene Geschichte.",
+    "Doch im Prinzip würde es genügen, irgendwelche Simulationen zu erstellen, die menschenartige Personen mit Bewusstsein enthalten.",
+    "Es muss sich nicht unbedingt um Vorfahren jener Zivilisationen handeln.",
+    "Das wäre ausreichend, damit die Wahrscheinlichkeit unter den gegebenen Voraussetzungen sehr hoch ist, dass wir beide uns in einer solchen Simulation befinden.",
+    "ZEIT: Auch das kann man schon anzweifeln:",
+    "Ist es überhaupt denkbar, dass Bewusstsein auf anderen Substraten als Nervenzellen entstehen kann?",
+    "Misselhorn: Das ist natürlich schon ein ganz wichtiger Punkt, an dem man Bostroms Argument angreifen kann.",
+    "Er setzt ein Verständnis des Bewusstseins voraus, das in der Philosophie des Geistes lange Zeit populär war: den Funktionalismus.",
+    "Diese philosophische Position besagt, dass der menschliche Geist auch nichts anderes als ein Computerprogramm ist, das auf dem Gehirn wie eine Software abläuft.",
+    "Das führt direkt zu der Idee, dass es Bewusstsein doch auch in einer Simulation geben könnte.",
+    "Allerdings gibt es auch einige berühmte Gegenargumente.",
+    "Der amerikanische Philosoph Ned Block hat etwa mit dem China-Brain-Gedankenexperiment den Funktionalismus schon recht früh attackiert:",
+    "Nehmen wir an, wir haben einen Supercomputer, mit dessen Hilfe sich das gesamte menschliche Gehirn simulieren lässt.",
+    "Stellen wir uns nun vor, dieser Supercomputer geht kaputt, bevor wir die Simulation starten können.",
+    "Die chinesische Regierung bietet in dieser Situation an, dass man das Computerprogramm doch auch mit der chinesischen Bevölkerung realisieren könnte.",
+    "Warum mit der chinesischen Bevölkerung?",
+    "Die Idee ist: Bewusstsein ist substratunabhängig.",
+    "Es ist also egal, wie wir das entsprechende Computerprogramm realisieren.",
+    "Nun gibt es so viele Menschen in China, dass sie ausreichen, um jedes einzelne Neuron zu simulieren.",
+    "Wir stellen uns also vor, jeder einzelne Chinese realisiert eines der Neuronen im Gehirn.",
+    "Ganz einfach formuliert wird ein solches Neuron aktiviert, wenn verschiedene andere Neuronen feuern.",
+    "Das könnte man mit den Chinesen simulieren.",
+    "Jeder von ihnen bekommt ein Handy, und wenn ihn fünf Leute anrufen, soll er jemand anderen anrufen und dieser unter den gegebenen Bedingungen wiederum andere und so weiter.",
+    "So kann man das Feuern von Neuronen simulieren.",
+    "Jetzt die Frage von Ned Block:",
+    "Hätte dieses System Bewusstsein?",
+    "Er sagt: Nein, das System hat kein Bewusstsein, auch wenn es das gesamte Computerprogramm des menschlichen Gehirns realisiert.",
+    "Das chinesische Gehirn empfindet nichts.",
+    "Wenn ich eine blaue Wand sehe, habe ich eine Blauempfindung, es fühlt sich auf eine bestimmte Art an, blau zu sehen, und diese Empfindung unterscheidet sich von der, rot zu sehen.",
+    "Das nennen wir phänomenales Bewusstsein, also wie es ist oder wie es sich anfühlt, etwas zu empfinden.",
+    "Das alles wäre bei diesem China-Brain nicht gegeben.",
+    "Es ist eines der frühen Argumente gegen den Funktionalismus, aber wir können es auch gegen die von Bostrom vorausgesetzte These der Substratunabhängigkeit des Bewusstseins anwenden, die sich aus dem Funktionalismus ergibt.",
+    "»Die Simulation eines Wirbelsturms ist weder nass noch windig«",
+    "ZEIT: Eigentlich schweifen wir gerade ab, aber das ist ja das Schöne an einem Podcast, das dürfen wir.",
+    "Wir sind ja immer noch bei der Frage, ob wir in einer Simulation leben.",
+    "Und eng damit verknüpft ist, ob das Ich, das ich empfinde, überhaupt durch eine Maschine hergestellt werden kann?",
+    "Oder können nur biologische Systeme bewusst sein?",
+    "Misselhorn: Das ist eine These, die ich sehr plausibel finde.",
+    "Aber wenn es stimmt, ist Bostroms Argument sofort abgeblockt.",
+    "Ned Blocks Gedankenexperiment deutet jedoch noch auf ein weiteres Problem hin:",
+    "Es ist sehr aufwendig, schon ein einziges Bewusstsein zu simulieren, geschweige denn jedes Bewusstsein mehrerer Bevölkerungsgenerationen.",
+    "Man könnte sich angesichts dessen fragen, ob es denn tatsächlich so wichtig ist, dass es sehr viele Personen mit Bewusstsein in der Simulation gibt.",
+    "Würde nicht die Möglichkeit ausreichen, dass du das einzig echte Bewusstsein in der Simulation sein könntest, während alle anderen nur simulierte Figuren ohne Bewusstsein sind, so ähnlich wie Non-Player-Characters in einem Computerspiel?",
+    "ZEIT: Übrigens auch eine Version, die es gibt.",
+    "Misselhorn: Doch daraus ergeben sich nicht die für Bostrom erforderlichen Wahrscheinlichkeiten.",
+    "Es reicht nicht aus, dass du das einzig echte Bewusstsein in einer simulierten Welt sein könntest.",
+    "Deshalb müssen wir annehmen, dass es in der Simulation sehr viele Personen mit Bewusstsein gibt.",
+    "ZEIT: Genau, Bostroms Argument funktioniert nur, wenn es Millionen, Milliarden, Zillionen von Bewusstseinen gibt, weil sonst die Wahrscheinlichkeitsargumentation nicht mehr funktioniert.",
+    "Misselhorn: Dann hätten wir keinen Grund mehr, zu glauben, in einer Simulation zu leben.",
+    "Kommen wir noch einmal auf die Frage der Substratunabhängigkeit zurück.",
+    "Der Funktionalismus war eine Zeit lang die vorherrschende Orthodoxie in der Philosophie des Geistes.",
+    "Aber die Debatte hat sich weiterentwickelt, es gibt nun Ansätze der Bewusstseinsforschung, für die der Lebensbegriff zentral ist.",
+    "Es handelt sich um ernsthafte Alternativen, die auch als eine Reaktion auf grundlegende Zweifel an dem Versprechen zu verstehen sind, dass sich Bewusstsein mit KI realisieren lässt.",
+    "ZEIT: Wäre jetzt auch ein bisschen schnell?",
+    "Es hat doch gerade erst mit ChatGPT richtig angefangen.",
+    "Denken wir mal an den frühen Chatbot ELIZA zurück, ein Basic-Programm mit 50 Zeilen, das so tat, als würde es einen Dialog führen.",
+    "Schon damals haben die Leute sehr viel darauf projiziert.",
+    "Es ist ja Ihr Spezialgebiet, aber würden Sie denn ausschließen, dass Maschinen irgendwann mal so komplex werden, dass die irgendetwas fühlen oder denken?",
+    "Misselhorn: Dass wir Bewusstsein auf Maschinen projizieren, ist die eine Sache, beinhaltet aber gerade nicht, dass sie bewusst sind.",
+    "Aber wenn sie den Sprung zum Leben schaffen, dann sehe ich die Chance als gegeben.",
+    "Das wäre für mich der entscheidende Punkt.",
+    "Eine bloße Simulation reicht nicht aus.",
+    "Ähnlich verhält es sich auch in anderen Fällen, so ist die Simulation eines Wirbelsturms weder nass noch windig.",
+    "ZEIT: Aber der Output des Gehirns ist ja auch nicht physischer Natur, sondern es sind ja wieder Gedanken.",
+    "Also eine Form von Software.",
+    "Das ist schon ein bisschen näher dran an dem, was ein Computer mal werden könnte.",
+    "Hinkt der Vergleich mit der Wettersimulation daher nicht?",
+    "Misselhorn: Wir bauen ja keinen Roboter, sondern wir entwickeln eine Simulation.",
+    "Wenn man sich vor Augen führt, wie eine Simulation funktioniert, dann verhält es sich durchaus so ähnlich wie bei dem Wirbelsturm.",
+    "Man hat Gleichungen, die das Verhalten der Neuronen im Gehirn beschreiben, etwa ihre Aktionspotenziale.",
+    "In der Simulation werden diese Vorgänge durch Zahlenwerte repräsentiert, die dann in binären Code übersetzt und abgespeichert werden.",
+    "Die simulierten Neuronen sind letztlich durch Berechnungen miteinander verknüpft und nicht durch die Hardware, wie in einem Gehirn.",
+    "Es macht also einen grundlegenden Unterschied, ob ich die neuronalen Prozesse in einer Maschine physikalisch nachbaue oder ob ich das Ganze nur simuliere.",
+    "Wenn man Roboter bauen müsste, verlöre das Wahrscheinlichkeitsargument an Überzeugungskraft, weil es extrem aufwendig wäre, solche robotischen Gehirne herzustellen.",
+    "ZEIT: Was wäre denn, wenn wir einem echten Gehirn, so wie in Matrix, einfach nur die Informationen zu- und abführen?",
+    "Wenn das Gehirn in einer Simulation ist, wäre das dann bewusst oder nicht?",
+    "Misselhorn: Ja, das Gehirn wäre bewusst, aber das ist ein ganz anderes klassisches philosophisches Gedankenexperiment.",
+    "Es geht zurück auf Hilary Putnam und wird in der Philosophie unter dem Begriff »Gehirne im Tank« diskutiert.",
+    "Also: Eine Horde böser Neurowissenschaftler entführt dich und baut dein Gehirn aus.",
+    "Sie schließen es an einen Computer an, der dir dann vorspiegelt, alles sei wie immer.",
+    "Also so ähnlich, wie in Matrix.",
+    "Du fühlst und siehst weiterhin die Bäume draußen und das schöne Wetter und so weiter.",
+    "Auch das Eis, das du grade schleckst, schmeckt super.",
+    "Aber nichts davon ist wahr.",
+    "Putnam wollte nicht dafür argumentieren, dass wir wahrscheinlich in einer solchen Situation sind, sondern er hat das Argument als Gedankenexperiment angeführt, das zeigen soll, dass wir kein Wissen über die Außenwelt haben.",
+    "Das ist aber etwas ganz anderes als Bostroms These, der ja behauptet, dass wir höchstwahrscheinlich wirklich in einer Computersimulation leben.",
+    "Das ist ein ganz neuer Punkt im Unterschied zu bisherigen philosophischen Szenarien wie den Gehirnen im Tank.",
+    "Putnam sagt bloß: Wenn dieses Gedankenexperiment eine Möglichkeit darstellt, dann haben wir kein Wissen über die Außenwelt.",
+    "Darüber hinaus wollte er diese Behauptung gar nicht positiv verteidigen, sondern sein Ziel war, diese Möglichkeit zurückzuweisen und unser Wissen über die Außenwelt zu verteidigen.",
+    "Dieses Argument ist für mich eines der schönsten der Philosophie.",
+    "Es funktioniert so: Wenn wir ein Gehirn im Tank wären, dann könnten wir weder denken noch sagen, dass wir ein Gehirn im Tank sind.",
+    "Warum?",
+    "Das Gedankenexperiment vom Gehirn im Tank macht aus Putnams Sicht Voraussetzungen, die unplausibel sind.",
+    "Er spricht von einer magischen Theorie der Bezugnahme.",
+    "Eine zentrale Frage der Sprachphilosophie und der Philosophie des Geistes ist, wie es sein kann, dass wir uns mit unseren Gedanken und sprachlichen Äußerungen auf Dinge in der Welt beziehen können.",
+    "Wie ist es möglich, dass ich über den Tisch reden kann?",
+    "Die magische Theorie der Bezugnahme, die aus Putnams Sicht dem Gedankenexperiment zugrunde liegt, besagt: Das geht, weil meine Tischwahrnehmung eine Ähnlichkeit mit einem richtigen Tisch hat.",
+    "Es ist also die Ähnlichkeit, die die Bezugnahme herstellt.",
+    "Jetzt kommt Putnams Punkt: Ähnlichkeit ist weder notwendig noch hinreichend dafür, dass ich auf etwas Bezug nehmen kann.",
+    "So können wir uns auch mit dem Wort »Tisch« auf einen Tisch beziehen, obwohl keine Ähnlichkeit zwischen dem Wort und dem Tisch besteht.",
+    "Deswegen ist Ähnlichkeit keine notwendige Bedingung für Bezugnahme.",
+    "Sie ist aber auch nicht hinreichend.",
+    "Wie zeigt er das?",
+    "Wieder mit einem Gedankenexperiment.",
+    "Er stellt sich vor, eine Ameise krabbelt durch den Sand und bringt dabei zufälligerweise ein Gebilde hervor, das aussieht wie eine Karikatur Winston Churchills.",
+    "Die Ameise hat Winston Churchill aber nie gesehen und weiß nicht, was eine Karikatur ist.",
+    "Also handelt es sich auch nicht um eine Karikatur.",
+    "Das Gebilde ist durch einen, wenn auch unwahrscheinlichen, Zufall entstanden.",
+    "Wir können darin eine Ähnlichkeit sehen.",
+    "Die Linien im Sand beziehen sich dennoch nicht auf Churchill.",
+    "Das heißt, Ähnlichkeiten sind nicht hinreichend für Bezugnahme.",
+    "Es handelt sich nicht um eine Darstellung Churchills, sondern nur um Gekritzel im Sand.",
+    "Das heißt, die magische Theorie der Bezugnahme, die dem Szenarium des Gehirns im Tank zugrunde liegt, ist nicht einleuchtend.",
+    "Bezugnahme erfordert eine kausale Beziehung zu den Dingen.",
+    "Man muss entweder selbst schon mit Tischen in Berührung gekommen sein oder es muss eine Kausalkette zu anderen Menschen bestehen, die uns von Tischen erzählt haben, und die ihrerseits schon mit Tischen in Berührung gekommen sind.",
+    "Das heißt, irgendwo muss der Gedanke oder die sprachliche Aussage über Tische in der Welt verankert sein.",
+    "Kommen wir nun zum nächsten Schritt.",
+    "Wie kann es sein, dass ich, wenn ich ein Gehirn im Tank bin, nicht denken oder sagen kann, dass ich ein Gehirn im Tank bin?",
+    "Der Schritt ist leicht nachzuvollziehen.",
+    "Ich als Gehirn im Tank existiere ja wirklich in der Außenwelt.",
+    "Es handelt sich ja nicht nur um eine Einbildung.",
+    "Aber wenn ich nicht in Kontakt mit den Dingen der Außenwelt, wie dem Tank, stehe, dann habe ich die Ressourcen nicht mehr, um den Gedanken zu formulieren, dass ich ein Gehirn im Tank bin.",
+    "Denn ich kann mich eigentlich nur noch auf Nervenstimulationen in meinem Gehirn oder meinetwegen auf Tankbilder in meiner Vorstellung beziehen, aber nicht auf den real existierenden Tank.",
+    "Das bedeutet: Wenn ich ein Gehirn im Tank bin, kann ich nicht denken oder sagen, dass ich ein Gehirn im Tank bin.",
+    "Ich könnte nur über neuronale Stimulationen oder über Tankbilder reden, aber nicht über echte Tanks.",
+    "Denn ich kann nicht auf den echten Tank und das echte Gehirn Bezug nehmen.",
+    "ZEIT: Formale Logik, erstes Semester, Universität.",
+    "Misselhorn: Vernunft, Wahrheit und Geschicht e heißt die deutsche Übersetzung des Buchs von Hilary Putnam und gleich das erste Kapitel beschäftigt sich mit diesem Argument.",
+    "Eigentlich stammt es aus einem anderen Kontext, nämlich der skeptischen Fragestellung, wie wir etwas über die Außenwelt wissen können.",
+    "Für uns entscheidend ist, ob man dieses Argument auch auf die Simulationsfrage anwenden kann.",
+    "Das geht tatsächlich, denn Computersimulationen wurden von Programmierern erstellt, auf deren Computern sie laufen.",
+    "Das heißt, wenn wir über diese Möglichkeit nachdenken, beziehen wir uns ebenfalls auf etwas jenseits der simulierten Welt Liegendes, deswegen lässt sich Putnams Argument auch auf diese Situation anwenden.",
+    "Wenn wir in einer Simulation leben würden, dann könnten wir nicht denken oder sagen, dass wir uns in einer Simulation befinden.",
+    "Denn das setzt voraus, dass wir auf die nicht simulierte Welt, in der die Programmierer das Programm geschrieben haben, Bezug nehmen können, um diesen Gedanken überhaupt zu formulieren.",
+    "Das heißt, wir haben ein weiteres Argument gegen die These, dass wir in einer Simulation leben.",
+    "»Die Simulationstheorie beeinflusst, wie man mit der Welt umgeht«",
+    "ZEIT: Damit sind wir eigentlich fertig.",
+    "Es gibt aber noch andere Debatten bei dieser Frage, die ich interessant fand, da wäre so ein Computer-Coder-Argument:",
+    "Du musst dem Spieler ja immer nur das zeigen, was er gerade macht.",
+    "Also, während wir hier im Studio sitzen, bräuchte man beispielsweise nicht die Milchstraße zu simulieren.",
+    "Daraus werden dann ganz viele mathematische Komplexitätsargumente abgeleitet, sprich:",
+    "Also wie viel braucht man denn dann, wie genau müssen die Daten sein, dahinter stecken dann sehr nerdige Physikdebatten.",
+    "Zum Beispiel: Wie tief kommt man eigentlich, wenn man jetzt einen Teilchenbeschleuniger baut, wird das dann auch noch simuliert, wie die Teilchen sich da verteilen?",
+    "Da gibt es dann Argumente, die besagen, dass das nicht mehr geht, ohne dass es irgendwann auffällt.",
+    "Und dann gibt es andere, die, und das ist sehr lustig, sagen, ja eben, wir finden ja ständig so komische Fehler – das sind eben die Grenzen der Simulation.",
+    "Zum Beispiel diese komischen Phänomene in der Quantenphysik.",
+    "Die könnten ein Hinweis auf eine Simulation sein.",
+    "Wie blickt man da als Philosophin drauf?",
+    "Misselhorn: Diese Debatte setzt eine Unterscheidung zwischen perfekten und nicht-perfekten Simulationen voraus.",
+    "Je mehr wir in den philosophischen Bereich kommen, desto mehr wird die Idee so interpretiert, dass wir in einer perfekten Simulation leben.",
+    "Eine perfekte Simulation weist keine solchen »glitches« auf und umfasst darüber hinaus alle unsere empirischen Evidenzen, Theorien und so weiter.",
+    "Deshalb ist es nicht möglich, eine perfekte Simulation zu erkennen.",
+    "Eine nicht-perfekte Simulation hingegen wäre vergleichbar mit einem Computerspiel, bei dem man Shortcuts und Renderings aufdecken kann.",
+    "Ich kenne allerdings kein unumstrittenes Argument für die Behauptung, dass wir in einer nicht-perfekten Simulation leben müssen.",
+    "Ich möchte aber noch einmal auf die Frage der Substratabhängigkeit zurückkommen, die in diesem Zusammenhang ebenfalls interessant ist.",
+    "Wie unterscheiden wir eigentlich, welche Teile einer Simulation bewusst sind und welche nicht?",
+    "Denn dahinter stecken ja in beiden Fällen mathematische Berechnungen.",
+    "Warum sollen einige davon eigentlich bewusst sein und andere nicht?",
+    "Das ist eine Frage der Interpretation, denn derselbe Algorithmus kann im Prinzip ganz unterschiedliche Dinge simulieren, Dinge mit Bewusstsein oder ohne.",
+    "Das ist aus meiner Sicht ein weiterer Unterschied zu biologischen Organismen mit Bewusstsein.",
+    "Da stellt sich diese Frage nicht.",
+    "Es ist nicht beobachterabhängig, welche Wesen Bewusstsein haben und welche nicht, sondern es entsteht beobachterunabhängig auf einer bestimmten biologischen Grundlage.",
+    "Gerade wenn man die Welt für eine nicht-perfekte Simulation hält, müsste das Programm irgendwie erkennen, wo Bewusstsein ist und wo nicht.",
+    "Denn wenn Bewusstsein vorhanden ist, muss es tiefer reinzoomen, damit dem Bewusstsein kein »glitch« auffällt.",
+    "Aber wie soll das gehen?",
+    "Übrigens gibt es auch den umgekehrten Versuch, mithilfe mathematischer Überlegungen, und zwar der Gödelschen Unvollständigkeitssätze, zu zeigen, dass wir sicher nicht in einer simulierten Welt leben können.",
+    "ZEIT: Das müssen wir erklären.",
+    "Ich muss kurz erwähnen, wir haben biografische Überschneidungen, mindestens zwei.",
+    "Eine ist: Wir haben beide einen Atari ST besessen.",
+    "Und auch wenn es mich nicht zur Philosophie hingezogen hat, eint uns auch, dass wir Gödel, Escher, Bach gelesen haben.",
+    "Also in meinem Fall etwas zu früh.",
+    "Vielleicht gibt es Leute, die sich noch nicht so ausgiebig mit den Gödelschen Unvollständigkeitssätzen beschäftigt haben.",
+    "Misselhorn: Der erste besagt, dass es Aussagen gibt, die sich in einem formalen System nicht beweisen lassen.",
+    "Was sind das für Aussagen?",
+    "Umgangssprachlich formuliert handelt es sich um eine Aussage wie:",
+    "Dieser Satz ist nicht beweisbar.",
+    "Wenn dieser Satz beweisbar ist, dann wäre das System widersprüchlich.",
+    "Und wenn er nicht beweisbar ist, dann wäre das System unvollständig.",
+    "Einige Philosophen haben das als philosophisches Argument gegen künstliche Intelligenz zu nutzen versucht.",
+    "Sie argumentieren:",
+    "Der menschliche Geist ist formalen Systemen überlegen, weil wir Menschen erkennen können, dass ein Satz wie dieser wahr und somit tatsächlich nicht beweisbar ist.",
+    "Das formale System ist dazu hingegen nicht in der Lage.",
+    "Das könnte man natürlich auch wieder im Simulationskontext nutzen und sagen: Weil wir solche Gödel-Sätze als wahr erkennen können, sind wir keine formalen Systeme, und können aufgrund dieser Fähigkeit auch nicht durch solche simuliert werden.",
+    "ZEIT: Also gut, ich akzeptiere: Wir leben in keiner Simulation.",
+    "Aber: Die Realität, das ist einfach eine besondere Sache.",
+    "Was ist Realität?",
+    "Wie steht die Philosophie im 21. Jahrhundert dazu?",
+    "Misselhorn: Für die Philosophie kann ich leider nicht sprechen.",
+    "Aber ich nenne einige grundlegende Kriterien, die auch für einen Simulationstheoretiker wie den australischen Philosophen David Chalmers akzeptabel sind.",
+    "ZEIT: Gut, eine Checkliste.",
+    "Misselhorn:",
+    "Erstens: Was real ist, existiert.",
+    "Hexen, Zauberer oder Geister gibt es in diesem Sinn nicht.",
+    "Aber Bilder und Vorstellungen von Hexen und Zauberern existieren natürlich.",
+    "Doch dieses Kriterium ist noch nicht sehr aussagekräftig.",
+    "Zweiter Punkt: Was real ist, muss auch Kausalkräfte haben.",
+    "Es muss sich irgendwie auswirken.",
+    "Nehmen wir als Beispiel wieder den Tisch.",
+    "Bei der Wahrnehmung eines realen Tischs gibt es einen physikalischen Gegenstand, der Licht reflektiert.",
+    "Dieses Licht trifft auf die Netzhaut, löst dort photochemische Prozesse aus, die in elektrische Signale umgewandelt und über den Sehnerv ans Gehirn weitergeleitet werden.",
+    "Wenn ich einen virtuellen Tisch in der Computersimulation sehe, dann funktioniert das hingegen nicht so.",
+    "Dann gibt es keinen Tisch, der Licht reflektieren könnte, und so weiter.",
+    "Es gibt zwar durchaus Kausalbeziehungen zwischen digitalen Objekten, aber sie sind völlig anderer Art.",
+    "Dritter Punkt: Die Wirklichkeit muss unabhängig vom menschlichen Geist existieren.",
+    "Wir bezeichnen das in der Philosophie als Realismus.",
+    "Das heißt, es gibt zwar Vorstellungen von Hexen, aber Hexen existieren nicht unabhängig von diesen Vorstellungen.",
+    "Deshalb gibt es in Wirklichkeit keine Hexen.",
+    "Bezogen auf die Simulationsthese bedeutet das: Die Dinge in der physikalischen Realität existieren geistunabhängig.",
+    "In der Computersimulation sind sie hingegen geistabhängig.",
+    "Sie sind sowohl abhängig von meinem Geist, der irgendwie stimuliert wird, als auch vom Geist derjenigen, die die Simulation programmiert haben.",
+    "Dann gibt es, viertens, noch den Unterschied zwischen Realität und Illusion.",
+    "Realität soll das sein, was eben gerade nicht nur eine Illusion ist.",
+    "Auch das ist in der Simulation fraglich, die ja so etwas wie eine umfassende Illusion darstellt.",
+    "Und zuletzt: Wirklich ist, was echt oder real ist.",
+    "Der Gegenbegriff dazu ist Fake.",
+    "Dieser Unterschied ist übrigens in meinem Buch Künstliche Intelligenz – das Ende der Kunst?",
+    "wichtig, denn dort argumentiere ich, dass KI nur Fake Art, also keine wirkliche Kunst, machen kann.",
+    "Dieses letzte Kriterium hat auch etwas mit den ethischen Fragen zu tun, die die Simulationshypothese aufwirft.",
+    "Denn die Welt wäre nur Fake, wenn wir in einer Simulation leben würden, und das scheint ein solches Leben zu entwerten, ähnlich wie im Fall der Fake-Kunst, die eben nicht über die expressiven und kommunikativen Fähigkeiten echter Kunst verfügt.",
+    "ZEIT: Was wäre denn, wenn wir irgendwann die Erkenntnis hätten, dass wir in der Simulation leben?",
+    "Wir könnten ja nicht ausbrechen.",
+    "Haben Sie solche Albträume manchmal?",
+    "Misselhorn: Nein, eigentlich nicht.",
+    "Bezogen auf den Skeptizismus hat David Hume das mal ganz treffend formuliert.",
+    "Sinngemäß sagte er: Sobald ich mein Studierzimmer verlasse, bereitet mir der Skeptizismus kein Kopfzerbrechen mehr, dann schmeckt mir das Eis immer noch genauso gut wie vorher.",
+    "Auf die Lebenspraxis hätten solche skeptischen Szenarien, so seine Idee, nicht unbedingt eine Auswirkung.",
+    "Aber moralisch gibt es doch Unterschiede.",
+    "So könnte man in Bezug auf die Klimakrise sagen: Ist doch nicht so schlimm, wenn wir die Erderwärmung in unserer Simulation nicht in den Griff kriegen, es gibt ja noch so viele andere Simulationen, in denen es gut läuft.",
+    "Gelegentlich habe ich den Eindruck, dass manche wirklich so denken.",
+    "Elon Musk zum Beispiel ist ja auch ein Anhänger der Simulationsthese und es wirkt ein wenig so, als ob er sich auch genauso verhält, als lebten wir alle in einer Computersimulation.",
+    "ZEIT: Er hat komischerweise eine herausgehobene Stellung in seinem Spiel.",
+    "Misselhorn: Genau.",
+    "Ich habe die Befürchtung, dass die Simulationstheorie Einfluss darauf hat, wie man mit der Welt umgeht.",
+    "Ob man denkt: alles nicht so wild, es gibt ja noch Billionen von Simulationen und wir sind nur eine davon, auf die es am Ende gar nicht ankommt.",
+    "Oder ob man denkt: Wir sind dieser kleine blaue Planet, der einzigartig ist und den wir beschützen müssen.",
+    "ZEIT: Eine Sache, die ich mitnehme, die mir nicht klar war, ist, wenn ich dieser Simulationshypothese anhänge, habe ich natürlich ein anderes Verhältnis zum Universum.",
+    "Also deswegen, ein Elon Musk, der vielleicht denkt: »Naja gut, ist jetzt schiefgegangen, machen wir es noch mal.«",
+    "– das kann man tun, wenn man fest davon ausgeht, dass es nur eine Version ist, die man gerade durchlebt.",
+    "Man müsste ja aber aus Sicherheitsgründen annehmen, dass es vielleicht wirklich nur diese eine Version gibt.",
+    "Vielleicht gibt es auch nur die eine Zivilisation, vielleicht gibt es nur die eine Erde, die man bewohnen kann, und man sollte ein bisschen vorsichtiger sein.",
+    "Das habe ich heute gelernt.",
+    "Also, zum Schluss nochmal die Frage: Leben wir in einer Simulation?",
+    "Ja oder nein?",
+    "Misselhorn: Ich habe meine Meinung nicht geändert:",
+    "Wir haben gute Gründe für die Annahme, dass wir nicht in einer Simulation leben.",
+    "Aber manchmal fühlt es sich für mich trotzdem an, als ob es so wäre, und die Programmierer da draußen ein bisschen fies sind und die Temperatur, wie man bei den KI-Modellen sagt, hochgesetzt oder einige Parameter verändert haben, einfach nur, um mal zu gucken, wie wir damit umgehen:",
+    "Also hier mal eine Klimakrise simuliert, um zu sehen, ob es wirklich sein kann, dass die Leute einfach weitermachen wie bisher.",
+    "Oder: Gucken wir doch mal, ob sich in den USA auch ein autokratisches System etablieren ließe.",
+    "Oder: Wie sieht es in Deutschland aus?",
+    "Die Deutschen dachten lange Zeit, der Nationalsozialismus sei ein für alle Mal weg vom Fenster.",
+    "Aber könnte es nach 80 Jahren Demokratie nicht sein, dass sie doch noch einmal auf so etwas Ähnliches reinfallen und die Demokratie wieder abschaffen?",
+    "Also eigentlich völlig absurd erscheinende und lange Zeit unvorstellbare Dinge.",
+    "Das wirft das Gefühl auf, dass ich in einer Simulation leben könnte.",
+    "Aber es ist nur ein Gefühl angesichts der Absurdität des Weltlaufs und als solches nicht begründet.",
+    "Nicht zuletzt steckt dahinter eine fragwürdige Voraussetzung, nämlich dass das, was nicht sein soll, auch nicht sein kann.",
+    "Aber das ist bekanntlich leider falsch.",
+    "ZEIT: Wir sollten diese Version des Universums retten.",
+    "Misselhorn: Unbedingt!"
+  ],
+  "words": {
+    "noun": [
+      {
+        "word": "Absurdität",
+        "sentences": [
+          327
+        ]
+      },
+      {
+        "word": "Albtraum",
+        "sentences": [
+          295
+        ]
+      },
+      {
+        "word": "Algorithmus",
+        "sentences": [
+          232
+        ]
+      },
+      {
+        "word": "Alternative",
+        "sentences": [
+          126
+        ]
+      },
+      {
+        "word": "Ameise",
+        "sentences": [
+          178,
+          179
+        ]
+      },
+      {
+        "word": "Anhänger",
+        "sentences": [
+          303
+        ]
+      },
+      {
+        "word": "Annahme",
+        "sentences": [
+          16,
+          318
+        ]
+      },
+      {
+        "word": "Anregung",
+        "sentences": [
+          10
+        ]
+      },
+      {
+        "word": "Ansatz",
+        "sentences": [
+          125
+        ]
+      },
+      {
+        "word": "Ansicht",
+        "sentences": [
+          38
+        ]
+      },
+      {
+        "word": "Antwort",
+        "sentences": [
+          14
+        ]
+      },
+      {
+        "word": "Argument",
+        "sentences": [
+          25,
+          28,
+          46,
+          80,
+          105,
+          112,
+          121,
+          158,
+          163,
+          201,
+          203,
+          205,
+          208,
+          217,
+          227,
+          252
+        ]
+      },
+      {
+        "word": "Atari",
+        "sentences": [
+          242
+        ]
+      },
+      {
+        "word": "Aufgabe",
+        "sentences": [
+          25
+        ]
+      },
+      {
+        "word": "Aufsatz",
+        "sentences": [
+          26,
+          37
+        ]
+      },
+      {
+        "word": "Auge",
+        "sentences": [
+          142
+        ]
+      },
+      {
+        "word": "Aussage",
+        "sentences": [
+          38,
+          39,
+          55,
+          63,
+          64,
+          189,
+          246,
+          247,
+          248
+        ]
+      },
+      {
+        "word": "Außenwelt",
+        "sentences": [
+          158,
+          161,
+          162,
+          193,
+          195,
+          202
+        ]
+      },
+      {
+        "word": "Aussterben",
+        "sentences": [
+          71
+        ]
+      },
+      {
+        "word": "Auswirkung",
+        "sentences": [
+          299
+        ]
+      },
+      {
+        "word": "Auszug",
+        "sentences": [
+          7
+        ]
+      },
+      {
+        "word": "Bach",
+        "sentences": [
+          243
+        ]
+      },
+      {
+        "word": "Baum",
+        "sentences": [
+          155
+        ]
+      },
+      {
+        "word": "Bedingung",
+        "sentences": [
+          96,
+          174
+        ]
+      },
+      {
+        "word": "Befürchtung",
+        "sentences": [
+          306
+        ]
+      },
+      {
+        "word": "Begriff",
+        "sentences": [
+          151
+        ]
+      },
+      {
+        "word": "Behauptung",
+        "sentences": [
+          47,
+          52,
+          162,
+          227
+        ]
+      },
+      {
+        "word": "Beispiel",
+        "sentences": [
+          216,
+          219,
+          271,
+          303
+        ]
+      },
+      {
+        "word": "Berechnung",
+        "sentences": [
+          145,
+          230
+        ]
+      },
+      {
+        "word": "Bereich",
+        "sentences": [
+          223
+        ]
+      },
+      {
+        "word": "Berührung",
+        "sentences": [
+          188
+        ]
+      },
+      {
+        "word": "Beschränkung",
+        "sentences": [
+          54
+        ]
+      },
+      {
+        "word": "Bevölkerung",
+        "sentences": [
+          88,
+          89
+        ]
+      },
+      {
+        "word": "Beweislast",
+        "sentences": [
+          21
+        ]
+      },
+      {
+        "word": "Bewusstsein",
+        "sentences": [
+          1,
+          62,
+          72,
+          75,
+          79,
+          81,
+          83,
+          90,
+          99,
+          100,
+          103,
+          105,
+          114,
+          115,
+          116,
+          119,
+          120,
+          121,
+          126,
+          132,
+          232,
+          233,
+          235,
+          236,
+          237
+        ]
+      },
+      {
+        "word": "Beziehen",
+        "sentences": [
+          281
+        ]
+      },
+      {
+        "word": "Beziehung",
+        "sentences": [
+          187
+        ]
+      },
+      {
+        "word": "Bezug",
+        "sentences": [
+          172,
+          199,
+          207,
+          301
+        ]
+      },
+      {
+        "word": "Bezugnahme",
+        "sentences": [
+          167,
+          170,
+          171,
+          174,
+          184,
+          186,
+          187
+        ]
+      },
+      {
+        "word": "Bild",
+        "sentences": [
+          267
+        ]
+      },
+      {
+        "word": "Billion",
+        "sentences": [
+          307
+        ]
+      },
+      {
+        "word": "Bissch",
+        "sentences": [
+          139,
+          319
+        ]
+      },
+      {
+        "word": "Bisschen",
+        "sentences": [
+          127
+        ]
+      },
+      {
+        "word": "Block",
+        "sentences": [
+          85,
+          98,
+          113
+        ]
+      },
+      {
+        "word": "Bostrom",
+        "sentences": [
+          26,
+          37,
+          45,
+          46,
+          47,
+          58,
+          63,
+          68,
+          73,
+          80,
+          105,
+          112,
+          118,
+          121,
+          159
+        ]
+      },
+      {
+        "word": "Bruchteil",
+        "sentences": [
+          59
+        ]
+      },
+      {
+        "word": "Buch",
+        "sentences": [
+          2,
+          3,
+          201,
+          289
+        ]
+      },
+      {
+        "word": "Catrin",
+        "sentences": [
+          0,
+          1,
+          14
+        ]
+      },
+      {
+        "word": "Chalmer",
+        "sentences": [
+          262
+        ]
+      },
+      {
+        "word": "Chance",
+        "sentences": [
+          133
+        ]
+      },
+      {
+        "word": "Chatbot",
+        "sentences": [
+          129
+        ]
+      },
+      {
+        "word": "ChatGPT",
+        "sentences": [
+          128
+        ]
+      },
+      {
+        "word": "Checkliste",
+        "sentences": [
+          263
+        ]
+      },
+      {
+        "word": "China",
+        "sentences": [
+          92
+        ]
+      },
+      {
+        "word": "China-Brain",
+        "sentences": [
+          104
+        ]
+      },
+      {
+        "word": "Chinese",
+        "sentences": [
+          93,
+          95
+        ]
+      },
+      {
+        "word": "Churchill",
+        "sentences": [
+          178,
+          179,
+          183,
+          185
+        ]
+      },
+      {
+        "word": "Code",
+        "sentences": [
+          144
+        ]
+      },
+      {
+        "word": "Computer",
+        "sentences": [
+          26,
+          44,
+          69,
+          139,
+          153,
+          204
+        ]
+      },
+      {
+        "word": "Darstellung",
+        "sentences": [
+          185
+        ]
+      },
+      {
+        "word": "Datum",
+        "sentences": [
+          215
+        ]
+      },
+      {
+        "word": "David",
+        "sentences": [
+          262,
+          297
+        ]
+      },
+      {
+        "word": "Debatte",
+        "sentences": [
+          125,
+          211,
+          222
+        ]
+      },
+      {
+        "word": "Demokratie",
+        "sentences": [
+          324
+        ]
+      },
+      {
+        "word": "Deutsche",
+        "sentences": [
+          323
+        ]
+      },
+      {
+        "word": "Deutschland",
+        "sentences": [
+          322
+        ]
+      },
+      {
+        "word": "Dialog",
+        "sentences": [
+          129
+        ]
+      },
+      {
+        "word": "Ding",
+        "sentences": [
+          33,
+          168,
+          187,
+          195,
+          232,
+          281,
+          325
+        ]
+      },
+      {
+        "word": "Dreien",
+        "sentences": [
+          51
+        ]
+      },
+      {
+        "word": "Einbildung",
+        "sentences": [
+          194
+        ]
+      },
+      {
+        "word": "Eindruck",
+        "sentences": [
+          302
+        ]
+      },
+      {
+        "word": "ELIZA",
+        "sentences": [
+          129
+        ]
+      },
+      {
+        "word": "Elon",
+        "sentences": [
+          303,
+          310
+        ]
+      },
+      {
+        "word": "Empathie",
+        "sentences": [
+          1,
+          3
+        ]
+      },
+      {
+        "word": "Empfindung",
+        "sentences": [
+          102
+        ]
+      },
+      {
+        "word": "Ende",
+        "sentences": [
+          4,
+          289,
+          307
+        ]
+      },
+      {
+        "word": "Entscheidung",
+        "sentences": [
+          53
+        ]
+      },
+      {
+        "word": "Erde",
+        "sentences": [
+          313
+        ]
+      },
+      {
+        "word": "Erderwärmung",
+        "sentences": [
+          301
+        ]
+      },
+      {
+        "word": "Erkenntnis",
+        "sentences": [
+          293
+        ]
+      },
+      {
+        "word": "Escher",
+        "sentences": [
+          243
+        ]
+      },
+      {
+        "word": "Evidenz",
+        "sentences": [
+          224
+        ]
+      },
+      {
+        "word": "Fake",
+        "sentences": [
+          288,
+          290,
+          292
+        ]
+      },
+      {
+        "word": "Fake-Kunst",
+        "sentences": [
+          292
+        ]
+      },
+      {
+        "word": "Fall",
+        "sentences": [
+          24,
+          136,
+          230,
+          244,
+          292
+        ]
+      },
+      {
+        "word": "Fehler",
+        "sentences": [
+          218
+        ]
+      },
+      {
+        "word": "Fenster",
+        "sentences": [
+          323
+        ]
+      },
+      {
+        "word": "Feuern",
+        "sentences": [
+          97
+        ]
+      },
+      {
+        "word": "Figur",
+        "sentences": [
+          67,
+          116
+        ]
+      },
+      {
+        "word": "Folge",
+        "sentences": [
+          8
+        ]
+      },
+      {
+        "word": "Form",
+        "sentences": [
+          138
+        ]
+      },
+      {
+        "word": "Fortschritt",
+        "sentences": [
+          50
+        ]
+      },
+      {
+        "word": "Frage",
+        "sentences": [
+          0,
+          1,
+          6,
+          10,
+          20,
+          98,
+          108,
+          123,
+          168,
+          211,
+          228,
+          232,
+          234,
+          291,
+          315
+        ]
+      },
+      {
+        "word": "Frau",
+        "sentences": [
+          13
+        ]
+      },
+      {
+        "word": "Fähigkeit",
+        "sentences": [
+          256,
+          292
+        ]
+      },
+      {
+        "word": "Ganze",
+        "sentences": [
+          146
+        ]
+      },
+      {
+        "word": "Gebilde",
+        "sentences": [
+          178,
+          181
+        ]
+      },
+      {
+        "word": "Gedanke",
+        "sentences": [
+          137,
+          168,
+          189,
+          195,
+          207
+        ]
+      },
+      {
+        "word": "Gefühl",
+        "sentences": [
+          326,
+          327
+        ]
+      },
+      {
+        "word": "Gegenbegriff",
+        "sentences": [
+          288
+        ]
+      },
+      {
+        "word": "Gegenstand",
+        "sentences": [
+          272
+        ]
+      },
+      {
+        "word": "Gehirn",
+        "sentences": [
+          82,
+          86,
+          93,
+          100,
+          101,
+          137,
+          143,
+          145,
+          147,
+          148,
+          149,
+          150,
+          152,
+          160,
+          164,
+          166,
+          186,
+          191,
+          193,
+          195,
+          196,
+          197,
+          199,
+          273
+        ]
+      },
+      {
+        "word": "Gehirne",
+        "sentences": [
+          151
+        ]
+      },
+      {
+        "word": "Geist",
+        "sentences": [
+          81,
+          82,
+          124,
+          168,
+          254,
+          266,
+          277,
+          283
+        ]
+      },
+      {
+        "word": "Gekritzel",
+        "sentences": [
+          185
+        ]
+      },
+      {
+        "word": "Geschicht",
+        "sentences": [
+          201
+        ]
+      },
+      {
+        "word": "Geschichte",
+        "sentences": [
+          74
+        ]
+      },
+      {
+        "word": "Gespräch",
+        "sentences": [
+          6
+        ]
+      },
+      {
+        "word": "Gleichung",
+        "sentences": [
+          143
+        ]
+      },
+      {
+        "word": "Glitch",
+        "sentences": [
+          224,
+          237
+        ]
+      },
+      {
+        "word": "Grenze",
+        "sentences": [
+          218
+        ]
+      },
+      {
+        "word": "Griff",
+        "sentences": [
+          301
+        ]
+      },
+      {
+        "word": "Grund",
+        "sentences": [
+          16,
+          52,
+          68,
+          122,
+          318
+        ]
+      },
+      {
+        "word": "Grundfrage",
+        "sentences": [
+          2
+        ]
+      },
+      {
+        "word": "Grundlage",
+        "sentences": [
+          46,
+          235
+        ]
+      },
+      {
+        "word": "Gödel",
+        "sentences": [
+          243
+        ]
+      },
+      {
+        "word": "Gödel-Satz",
+        "sentences": [
+          256
+        ]
+      },
+      {
+        "word": "Gödelsche",
+        "sentences": [
+          239,
+          245
+        ]
+      },
+      {
+        "word": "Handeln",
+        "sentences": [
+          1
+        ]
+      },
+      {
+        "word": "Handy",
+        "sentences": [
+          96
+        ]
+      },
+      {
+        "word": "Hardware",
+        "sentences": [
+          145
+        ]
+      },
+      {
+        "word": "Hexe",
+        "sentences": [
+          266,
+          267,
+          279,
+          280
+        ]
+      },
+      {
+        "word": "Hilary",
+        "sentences": [
+          151,
+          201
+        ]
+      },
+      {
+        "word": "Hilfe",
+        "sentences": [
+          86
+        ]
+      },
+      {
+        "word": "Hinkt",
+        "sentences": [
+          140
+        ]
+      },
+      {
+        "word": "Hinweis",
+        "sentences": [
+          220
+        ]
+      },
+      {
+        "word": "Horde",
+        "sentences": [
+          152
+        ]
+      },
+      {
+        "word": "Hume",
+        "sentences": [
+          297
+        ]
+      },
+      {
+        "word": "Hübner",
+        "sentences": [
+          12
+        ]
+      },
+      {
+        "word": "Idee",
+        "sentences": [
+          18,
+          26,
+          83,
+          90,
+          223,
+          299
+        ]
+      },
+      {
+        "word": "Illusion",
+        "sentences": [
+          284,
+          285,
+          286
+        ]
+      },
+      {
+        "word": "Information",
+        "sentences": [
+          148
+        ]
+      },
+      {
+        "word": "Intelligenz",
+        "sentences": [
+          3,
+          4,
+          252,
+          289
+        ]
+      },
+      {
+        "word": "Interview",
+        "sentences": [
+          6
+        ]
+      },
+      {
+        "word": "Jahr",
+        "sentences": [
+          324
+        ]
+      },
+      {
+        "word": "Jahrhundert",
+        "sentences": [
+          260
+        ]
+      },
+      {
+        "word": "Jens",
+        "sentences": [
+          12
+        ]
+      },
+      {
+        "word": "Kapitel",
+        "sentences": [
+          201
+        ]
+      },
+      {
+        "word": "Karikatur",
+        "sentences": [
+          178,
+          179,
+          180
+        ]
+      },
+      {
+        "word": "Kausalkette",
+        "sentences": [
+          188
+        ]
+      },
+      {
+        "word": "Kausalkräfte",
+        "sentences": [
+          269
+        ]
+      },
+      {
+        "word": "Kernfrage",
+        "sentences": [
+          66
+        ]
+      },
+      {
+        "word": "KI-Modelle",
+        "sentences": [
+          319
+        ]
+      },
+      {
+        "word": "Kinderspiel",
+        "sentences": [
+          45
+        ]
+      },
+      {
+        "word": "Klimakrise",
+        "sentences": [
+          301,
+          320
+        ]
+      },
+      {
+        "word": "Kontakt",
+        "sentences": [
+          195
+        ]
+      },
+      {
+        "word": "Kontext",
+        "sentences": [
+          202
+        ]
+      },
+      {
+        "word": "Kriterium",
+        "sentences": [
+          262,
+          268,
+          291
+        ]
+      },
+      {
+        "word": "Kritik",
+        "sentences": [
+          10
+        ]
+      },
+      {
+        "word": "Kultur",
+        "sentences": [
+          2
+        ]
+      },
+      {
+        "word": "Kunst",
+        "sentences": [
+          4,
+          289,
+          290,
+          292
+        ]
+      },
+      {
+        "word": "Könntest",
+        "sentences": [
+          116,
+          119
+        ]
+      },
+      {
+        "word": "Lage",
+        "sentences": [
+          255
+        ]
+      },
+      {
+        "word": "Leben",
+        "sentences": [
+          3,
+          4,
+          133,
+          292
+        ]
+      },
+      {
+        "word": "Lebenspraxis",
+        "sentences": [
+          299
+        ]
+      },
+      {
+        "word": "Leid",
+        "sentences": [
+          70
+        ]
+      },
+      {
+        "word": "Lesbarkeit",
+        "sentences": [
+          7
+        ]
+      },
+      {
+        "word": "Leute",
+        "sentences": [
+          96,
+          130,
+          245,
+          320
+        ]
+      },
+      {
+        "word": "Licht",
+        "sentences": [
+          272,
+          273,
+          275
+        ]
+      },
+      {
+        "word": "Liegend",
+        "sentences": [
+          205
+        ]
+      },
+      {
+        "word": "Linie",
+        "sentences": [
+          183
+        ]
+      },
+      {
+        "word": "Living",
+        "sentences": [
+          26
+        ]
+      },
+      {
+        "word": "Logik",
+        "sentences": [
+          200
+        ]
+      },
+      {
+        "word": "Lubbadeh",
+        "sentences": [
+          12
+        ]
+      },
+      {
+        "word": "Lässt",
+        "sentences": [
+          126
+        ]
+      },
+      {
+        "word": "Mail",
+        "sentences": [
+          11
+        ]
+      },
+      {
+        "word": "Maschine",
+        "sentences": [
+          1,
+          3,
+          109,
+          131,
+          132,
+          146
+        ]
+      },
+      {
+        "word": "Matrix",
+        "sentences": [
+          148,
+          154
+        ]
+      },
+      {
+        "word": "Meinung",
+        "sentences": [
+          317
+        ]
+      },
+      {
+        "word": "Mensch",
+        "sentences": [
+          1,
+          92,
+          188,
+          254
+        ]
+      },
+      {
+        "word": "Michael",
+        "sentences": [
+          12
+        ]
+      },
+      {
+        "word": "Milchstraße",
+        "sentences": [
+          213
+        ]
+      },
+      {
+        "word": "Milliarde",
+        "sentences": [
+          121
+        ]
+      },
+      {
+        "word": "Million",
+        "sentences": [
+          121
+        ]
+      },
+      {
+        "word": "Misselhorn",
+        "sentences": [
+          0,
+          1,
+          13,
+          14,
+          19,
+          28,
+          38,
+          52,
+          72,
+          80,
+          111,
+          118,
+          122,
+          132,
+          141,
+          150,
+          201,
+          222,
+          246,
+          261,
+          264,
+          296,
+          305,
+          317,
+          331
+        ]
+      },
+      {
+        "word": "Mittel",
+        "sentences": [
+          39,
+          40,
+          59
+        ]
+      },
+      {
+        "word": "Musk",
+        "sentences": [
+          303,
+          310
+        ]
+      },
+      {
+        "word": "Muss",
+        "sentences": [
+          22,
+          23,
+          38,
+          47,
+          63,
+          188,
+          189
+        ]
+      },
+      {
+        "word": "Möglichkeit",
+        "sentences": [
+          45,
+          50,
+          52,
+          116,
+          161,
+          162,
+          205
+        ]
+      },
+      {
+        "word": "Müsste",
+        "sentences": [
+          147
+        ]
+      },
+      {
+        "word": "N1f@zeit.de",
+        "sentences": [
+          11
+        ]
+      },
+      {
+        "word": "Natur",
+        "sentences": [
+          137
+        ]
+      },
+      {
+        "word": "Nervenzelle",
+        "sentences": [
+          79
+        ]
+      },
+      {
+        "word": "Netzhaut",
+        "sentences": [
+          273
+        ]
+      },
+      {
+        "word": "Neuron",
+        "sentences": [
+          92,
+          93,
+          94,
+          97,
+          143,
+          145
+        ]
+      },
+      {
+        "word": "Nick",
+        "sentences": [
+          26
+        ]
+      },
+      {
+        "word": "Objekt",
+        "sentences": [
+          276
+        ]
+      },
+      {
+        "word": "Oellig",
+        "sentences": [
+          12
+        ]
+      },
+      {
+        "word": "Organismus",
+        "sentences": [
+          233
+        ]
+      },
+      {
+        "word": "Orthodoxie",
+        "sentences": [
+          124
+        ]
+      },
+      {
+        "word": "Output",
+        "sentences": [
+          137
+        ]
+      },
+      {
+        "word": "Paper",
+        "sentences": [
+          65
+        ]
+      },
+      {
+        "word": "Parameter",
+        "sentences": [
+          319
+        ]
+      },
+      {
+        "word": "Person",
+        "sentences": [
+          62,
+          72,
+          75,
+          115,
+          120
+        ]
+      },
+      {
+        "word": "Pfister",
+        "sentences": [
+          12
+        ]
+      },
+      {
+        "word": "Philosoph",
+        "sentences": [
+          85,
+          252,
+          262
+        ]
+      },
+      {
+        "word": "Philosophie",
+        "sentences": [
+          81,
+          124,
+          151,
+          163,
+          168,
+          243,
+          260,
+          261,
+          278
+        ]
+      },
+      {
+        "word": "Philosophin",
+        "sentences": [
+          221
+        ]
+      },
+      {
+        "word": "Physikdebatt",
+        "sentences": [
+          215
+        ]
+      },
+      {
+        "word": "Phänomen",
+        "sentences": [
+          219
+        ]
+      },
+      {
+        "word": "Planet",
+        "sentences": [
+          308
+        ]
+      },
+      {
+        "word": "Podcast",
+        "sentences": [
+          107
+        ]
+      },
+      {
+        "word": "Position",
+        "sentences": [
+          82
+        ]
+      },
+      {
+        "word": "Prinzip",
+        "sentences": [
+          75,
+          232
+        ]
+      },
+      {
+        "word": "Problem",
+        "sentences": [
+          113
+        ]
+      },
+      {
+        "word": "Produktion",
+        "sentences": [
+          12
+        ]
+      },
+      {
+        "word": "Programm",
+        "sentences": [
+          207,
+          236
+        ]
+      },
+      {
+        "word": "Prozent",
+        "sentences": [
+          61
+        ]
+      },
+      {
+        "word": "Prozeß",
+        "sentences": [
+          146,
+          273
+        ]
+      },
+      {
+        "word": "Punkt",
+        "sentences": [
+          19,
+          34,
+          80,
+          134,
+          160,
+          172,
+          269,
+          277
+        ]
+      },
+      {
+        "word": "Putnam",
+        "sentences": [
+          151,
+          158,
+          161,
+          166,
+          170,
+          172,
+          201,
+          205
+        ]
+      },
+      {
+        "word": "Reaktion",
+        "sentences": [
+          126
+        ]
+      },
+      {
+        "word": "Realismus",
+        "sentences": [
+          278
+        ]
+      },
+      {
+        "word": "Realität",
+        "sentences": [
+          1,
+          30,
+          34,
+          36,
+          41,
+          258,
+          259,
+          281,
+          284,
+          285
+        ]
+      },
+      {
+        "word": "Rechenpower",
+        "sentences": [
+          42
+        ]
+      },
+      {
+        "word": "Redaktion",
+        "sentences": [
+          12
+        ]
+      },
+      {
+        "word": "Regierung",
+        "sentences": [
+          88
+        ]
+      },
+      {
+        "word": "Rendering",
+        "sentences": [
+          226
+        ]
+      },
+      {
+        "word": "Ressource",
+        "sentences": [
+          195
+        ]
+      },
+      {
+        "word": "Roboter",
+        "sentences": [
+          141
+        ]
+      },
+      {
+        "word": "Sache",
+        "sentences": [
+          132,
+          258,
+          309
+        ]
+      },
+      {
+        "word": "Sand",
+        "sentences": [
+          178,
+          183,
+          185
+        ]
+      },
+      {
+        "word": "Satz",
+        "sentences": [
+          249,
+          250,
+          254
+        ]
+      },
+      {
+        "word": "Schluss",
+        "sentences": [
+          315
+        ]
+      },
+      {
+        "word": "Schritt",
+        "sentences": [
+          190,
+          192
+        ]
+      },
+      {
+        "word": "Schöne",
+        "sentences": [
+          107
+        ]
+      },
+      {
+        "word": "Sehnerv",
+        "sentences": [
+          273
+        ]
+      },
+      {
+        "word": "Seite",
+        "sentences": [
+          23
+        ]
+      },
+      {
+        "word": "Semester",
+        "sentences": [
+          200
+        ]
+      },
+      {
+        "word": "Sexroboter",
+        "sentences": [
+          4
+        ]
+      },
+      {
+        "word": "Shortcut",
+        "sentences": [
+          226
+        ]
+      },
+      {
+        "word": "Sicht",
+        "sentences": [
+          24,
+          45,
+          166,
+          170,
+          233
+        ]
+      },
+      {
+        "word": "Signal",
+        "sentences": [
+          273
+        ]
+      },
+      {
+        "word": "Simulation",
+        "sentences": [
+          0,
+          13,
+          16,
+          22,
+          25,
+          26,
+          32,
+          34,
+          35,
+          39,
+          45,
+          50,
+          52,
+          59,
+          62,
+          73,
+          75,
+          77,
+          83,
+          87,
+          106,
+          108,
+          115,
+          116,
+          120,
+          122,
+          135,
+          136,
+          141,
+          142,
+          144,
+          149,
+          206,
+          208,
+          218,
+          220,
+          222,
+          223,
+          224,
+          225,
+          226,
+          227,
+          229,
+          236,
+          257,
+          283,
+          286,
+          292,
+          293,
+          301,
+          307,
+          315,
+          318,
+          326
+        ]
+      },
+      {
+        "word": "Simulieren‹",
+        "sentences": [
+          70
+        ]
+      },
+      {
+        "word": "Sinn",
+        "sentences": [
+          31,
+          266
+        ]
+      },
+      {
+        "word": "Situation",
+        "sentences": [
+          88,
+          158,
+          205
+        ]
+      },
+      {
+        "word": "Skeptizismus",
+        "sentences": [
+          297,
+          298
+        ]
+      },
+      {
+        "word": "Software",
+        "sentences": [
+          82,
+          138
+        ]
+      },
+      {
+        "word": "Sophie",
+        "sentences": [
+          12
+        ]
+      },
+      {
+        "word": "Spiel",
+        "sentences": [
+          304
+        ]
+      },
+      {
+        "word": "Spieler",
+        "sentences": [
+          212
+        ]
+      },
+      {
+        "word": "Sprung",
+        "sentences": [
+          133
+        ]
+      },
+      {
+        "word": "Stadium",
+        "sentences": [
+          48
+        ]
+      },
+      {
+        "word": "Standardwerk",
+        "sentences": [
+          2
+        ]
+      },
+      {
+        "word": "Stellung",
+        "sentences": [
+          304
+        ]
+      },
+      {
+        "word": "Stil",
+        "sentences": [
+          50
+        ]
+      },
+      {
+        "word": "Stimulatione",
+        "sentences": [
+          198
+        ]
+      },
+      {
+        "word": "Studio",
+        "sentences": [
+          213
+        ]
+      },
+      {
+        "word": "Substraten",
+        "sentences": [
+          79
+        ]
+      },
+      {
+        "word": "Super",
+        "sentences": [
+          156
+        ]
+      },
+      {
+        "word": "System",
+        "sentences": [
+          44,
+          99,
+          100,
+          110,
+          246,
+          250,
+          251,
+          254,
+          255,
+          256,
+          321
+        ]
+      },
+      {
+        "word": "Szenarium",
+        "sentences": [
+          160,
+          186,
+          299
+        ]
+      },
+      {
+        "word": "Tank",
+        "sentences": [
+          151,
+          160,
+          164,
+          166,
+          186,
+          191,
+          193,
+          195,
+          196,
+          197,
+          198,
+          199
+        ]
+      },
+      {
+        "word": "Tankbild",
+        "sentences": [
+          196,
+          198
+        ]
+      },
+      {
+        "word": "Teil",
+        "sentences": [
+          229
+        ]
+      },
+      {
+        "word": "Teilche",
+        "sentences": [
+          216
+        ]
+      },
+      {
+        "word": "Temperatur",
+        "sentences": [
+          319
+        ]
+      },
+      {
+        "word": "Theorie",
+        "sentences": [
+          167,
+          170,
+          186,
+          224
+        ]
+      },
+      {
+        "word": "These",
+        "sentences": [
+          105,
+          111,
+          159,
+          208
+        ]
+      },
+      {
+        "word": "Tisch",
+        "sentences": [
+          169,
+          170,
+          173,
+          188,
+          189,
+          271,
+          274,
+          275
+        ]
+      },
+      {
+        "word": "Tischs",
+        "sentences": [
+          272
+        ]
+      },
+      {
+        "word": "Tobias",
+        "sentences": [
+          12
+        ]
+      },
+      {
+        "word": "Trilemma",
+        "sentences": [
+          38
+        ]
+      },
+      {
+        "word": "Universität",
+        "sentences": [
+          200
+        ]
+      },
+      {
+        "word": "Universum",
+        "sentences": [
+          309,
+          330
+        ]
+      },
+      {
+        "word": "Unterschied",
+        "sentences": [
+          146,
+          160,
+          233,
+          284,
+          289,
+          300
+        ]
+      },
+      {
+        "word": "Vergleich",
+        "sentences": [
+          140
+        ]
+      },
+      {
+        "word": "Verhalten",
+        "sentences": [
+          143
+        ]
+      },
+      {
+        "word": "Verhältnis",
+        "sentences": [
+          309
+        ]
+      },
+      {
+        "word": "Vernunft",
+        "sentences": [
+          201
+        ]
+      },
+      {
+        "word": "Version",
+        "sentences": [
+          117,
+          311,
+          312,
+          330
+        ]
+      },
+      {
+        "word": "Versprechen",
+        "sentences": [
+          126
+        ]
+      },
+      {
+        "word": "Verständnis",
+        "sentences": [
+          81
+        ]
+      },
+      {
+        "word": "Versuch",
+        "sentences": [
+          239
+        ]
+      },
+      {
+        "word": "Vorfahr",
+        "sentences": [
+          73
+        ]
+      },
+      {
+        "word": "Vorfahren",
+        "sentences": [
+          76
+        ]
+      },
+      {
+        "word": "Vorgang",
+        "sentences": [
+          144
+        ]
+      },
+      {
+        "word": "Vorsichtiger",
+        "sentences": [
+          313
+        ]
+      },
+      {
+        "word": "Vorstellung",
+        "sentences": [
+          196,
+          267,
+          279
+        ]
+      },
+      {
+        "word": "Wahr",
+        "sentences": [
+          38,
+          47,
+          254
+        ]
+      },
+      {
+        "word": "Wahrheit",
+        "sentences": [
+          201
+        ]
+      },
+      {
+        "word": "Wahrnehmung",
+        "sentences": [
+          272
+        ]
+      },
+      {
+        "word": "Wand",
+        "sentences": [
+          102
+        ]
+      },
+      {
+        "word": "Welt",
+        "sentences": [
+          45,
+          46,
+          62,
+          119,
+          168,
+          189,
+          205,
+          207,
+          209,
+          236,
+          239,
+          292,
+          306
+        ]
+      },
+      {
+        "word": "Weltlauf",
+        "sentences": [
+          327
+        ]
+      },
+      {
+        "word": "Wesen",
+        "sentences": [
+          73,
+          235
+        ]
+      },
+      {
+        "word": "Wetter",
+        "sentences": [
+          155
+        ]
+      },
+      {
+        "word": "Winston",
+        "sentences": [
+          178,
+          179
+        ]
+      },
+      {
+        "word": "Wirbelsturm",
+        "sentences": [
+          106,
+          136,
+          142
+        ]
+      },
+      {
+        "word": "Wirklichkeit",
+        "sentences": [
+          31,
+          277,
+          280
+        ]
+      },
+      {
+        "word": "Wissen",
+        "sentences": [
+          158,
+          161,
+          162
+        ]
+      },
+      {
+        "word": "Wort",
+        "sentences": [
+          173
+        ]
+      },
+      {
+        "word": "Zahl",
+        "sentences": [
+          71
+        ]
+      },
+      {
+        "word": "Zahlenwerte",
+        "sentences": [
+          144
+        ]
+      },
+      {
+        "word": "Zauberer",
+        "sentences": [
+          266,
+          267
+        ]
+      },
+      {
+        "word": "Zeile",
+        "sentences": [
+          129
+        ]
+      },
+      {
+        "word": "ZEIT",
+        "sentences": [
+          2,
+          13,
+          17,
+          27,
+          37,
+          51,
+          65,
+          78,
+          107,
+          117,
+          121,
+          127,
+          137,
+          148,
+          200,
+          210,
+          240,
+          257,
+          263,
+          293,
+          304,
+          309,
+          330
+        ]
+      },
+      {
+        "word": "Zeit",
+        "sentences": [
+          81,
+          124,
+          323,
+          325
+        ]
+      },
+      {
+        "word": "ZEIT-Podcast",
+        "sentences": [
+          6
+        ]
+      },
+      {
+        "word": "Ziel",
+        "sentences": [
+          162
+        ]
+      },
+      {
+        "word": "Zillion",
+        "sentences": [
+          121
+        ]
+      },
+      {
+        "word": "Zivilisation",
+        "sentences": [
+          39,
+          40,
+          46,
+          48,
+          50,
+          52,
+          54,
+          59,
+          60,
+          69,
+          73,
+          74,
+          76,
+          313
+        ]
+      },
+      {
+        "word": "Zufall",
+        "sentences": [
+          181
+        ]
+      },
+      {
+        "word": "Zusammenhang",
+        "sentences": [
+          228
+        ]
+      },
+      {
+        "word": "Zweifel",
+        "sentences": [
+          126
+        ]
+      },
+      {
+        "word": "Ähnliches",
+        "sentences": [
+          324
+        ]
+      },
+      {
+        "word": "Ähnlichkeit",
+        "sentences": [
+          170,
+          171,
+          172,
+          173,
+          174,
+          182
+        ]
+      },
+      {
+        "word": "Äußerung",
+        "sentences": [
+          168
+        ]
+      },
+      {
+        "word": "Überlegung",
+        "sentences": [
+          239
+        ]
+      },
+      {
+        "word": "Übersetzung",
+        "sentences": [
+          201
+        ]
+      },
+      {
+        "word": "›Wir",
+        "sentences": [
+          70
+        ]
+      }
+    ],
+    "verb": [
+      {
+        "word": "abführen",
+        "sentences": [
+          148
+        ]
+      },
+      {
+        "word": "abgeblocken",
+        "sentences": [
+          112
+        ]
+      },
+      {
+        "word": "ablaufen",
+        "sentences": [
+          82
+        ]
+      },
+      {
+        "word": "ableiten",
+        "sentences": [
+          214
+        ]
+      },
+      {
+        "word": "abonnieren",
+        "sentences": [
+          9
+        ]
+      },
+      {
+        "word": "abschaffen",
+        "sentences": [
+          324
+        ]
+      },
+      {
+        "word": "aktivieren",
+        "sentences": [
+          94
+        ]
+      },
+      {
+        "word": "akzeptieren",
+        "sentences": [
+          257
+        ]
+      },
+      {
+        "word": "anfangen",
+        "sentences": [
+          1,
+          17,
+          128
+        ]
+      },
+      {
+        "word": "anfühlt",
+        "sentences": [
+          103
+        ]
+      },
+      {
+        "word": "anführen",
+        "sentences": [
+          158
+        ]
+      },
+      {
+        "word": "angreifen",
+        "sentences": [
+          80
+        ]
+      },
+      {
+        "word": "anhängen",
+        "sentences": [
+          309
+        ]
+      },
+      {
+        "word": "ankommen",
+        "sentences": [
+          307
+        ]
+      },
+      {
+        "word": "annehmen",
+        "sentences": [
+          47,
+          120,
+          312
+        ]
+      },
+      {
+        "word": "anrufen",
+        "sentences": [
+          96
+        ]
+      },
+      {
+        "word": "anwenden",
+        "sentences": [
+          105,
+          203,
+          205
+        ]
+      },
+      {
+        "word": "anzweifeln",
+        "sentences": [
+          78
+        ]
+      },
+      {
+        "word": "attackieren",
+        "sentences": [
+          85
+        ]
+      },
+      {
+        "word": "aufdecken",
+        "sentences": [
+          226
+        ]
+      },
+      {
+        "word": "auferlegen",
+        "sentences": [
+          54
+        ]
+      },
+      {
+        "word": "auffallen",
+        "sentences": [
+          217,
+          237
+        ]
+      },
+      {
+        "word": "auftauchen",
+        "sentences": [
+          62
+        ]
+      },
+      {
+        "word": "aufwirft",
+        "sentences": [
+          291
+        ]
+      },
+      {
+        "word": "ausbrechen",
+        "sentences": [
+          294
+        ]
+      },
+      {
+        "word": "ausgehen",
+        "sentences": [
+          311
+        ]
+      },
+      {
+        "word": "ausreichen",
+        "sentences": [
+          92,
+          116
+        ]
+      },
+      {
+        "word": "ausschließen",
+        "sentences": [
+          131
+        ]
+      },
+      {
+        "word": "aussehen",
+        "sentences": [
+          178
+        ]
+      },
+      {
+        "word": "aussterben",
+        "sentences": [
+          48,
+          50
+        ]
+      },
+      {
+        "word": "auswirken",
+        "sentences": [
+          270
+        ]
+      },
+      {
+        "word": "basieren",
+        "sentences": [
+          6
+        ]
+      },
+      {
+        "word": "bauen",
+        "sentences": [
+          141,
+          147,
+          152,
+          216
+        ]
+      },
+      {
+        "word": "beantworten",
+        "sentences": [
+          68
+        ]
+      },
+      {
+        "word": "bedeuten",
+        "sentences": [
+          1,
+          197,
+          281
+        ]
+      },
+      {
+        "word": "beeinflussen",
+        "sentences": [
+          209
+        ]
+      },
+      {
+        "word": "befinden",
+        "sentences": [
+          77,
+          206
+        ]
+      },
+      {
+        "word": "begründen",
+        "sentences": [
+          327
+        ]
+      },
+      {
+        "word": "behaupten",
+        "sentences": [
+          25,
+          37,
+          63,
+          159
+        ]
+      },
+      {
+        "word": "beinhalten",
+        "sentences": [
+          132
+        ]
+      },
+      {
+        "word": "bekommen",
+        "sentences": [
+          96
+        ]
+      },
+      {
+        "word": "benutzen",
+        "sentences": [
+          68
+        ]
+      },
+      {
+        "word": "bereiten",
+        "sentences": [
+          298
+        ]
+      },
+      {
+        "word": "besagen",
+        "sentences": [
+          52,
+          82,
+          170,
+          217,
+          246
+        ]
+      },
+      {
+        "word": "beschreiben",
+        "sentences": [
+          143
+        ]
+      },
+      {
+        "word": "beschäftigen",
+        "sentences": [
+          1,
+          201,
+          245
+        ]
+      },
+      {
+        "word": "beschützen",
+        "sentences": [
+          308
+        ]
+      },
+      {
+        "word": "besessen",
+        "sentences": [
+          242
+        ]
+      },
+      {
+        "word": "bestehen",
+        "sentences": [
+          173,
+          188
+        ]
+      },
+      {
+        "word": "beweisen",
+        "sentences": [
+          22,
+          246
+        ]
+      },
+      {
+        "word": "bewohnen",
+        "sentences": [
+          313
+        ]
+      },
+      {
+        "word": "bezeichnen",
+        "sentences": [
+          278
+        ]
+      },
+      {
+        "word": "beziehen",
+        "sentences": [
+          168,
+          173,
+          183,
+          196,
+          205
+        ]
+      },
+      {
+        "word": "bezogen",
+        "sentences": [
+          297
+        ]
+      },
+      {
+        "word": "bieten",
+        "sentences": [
+          88
+        ]
+      },
+      {
+        "word": "bleiben",
+        "sentences": [
+          55
+        ]
+      },
+      {
+        "word": "blicken",
+        "sentences": [
+          221
+        ]
+      },
+      {
+        "word": "brauchen",
+        "sentences": [
+          215
+        ]
+      },
+      {
+        "word": "bringen",
+        "sentences": [
+          178
+        ]
+      },
+      {
+        "word": "bräuchte",
+        "sentences": [
+          213
+        ]
+      },
+      {
+        "word": "dachn",
+        "sentences": [
+          323
+        ]
+      },
+      {
+        "word": "darstellen",
+        "sentences": [
+          161,
+          286
+        ]
+      },
+      {
+        "word": "denken",
+        "sentences": [
+          36,
+          129,
+          131,
+          164,
+          191,
+          197,
+          206,
+          302,
+          307,
+          308,
+          310
+        ]
+      },
+      {
+        "word": "deuten",
+        "sentences": [
+          113
+        ]
+      },
+      {
+        "word": "diskutieren",
+        "sentences": [
+          3,
+          151
+        ]
+      },
+      {
+        "word": "durchführen",
+        "sentences": [
+          39,
+          52,
+          59
+        ]
+      },
+      {
+        "word": "durchleben",
+        "sentences": [
+          311
+        ]
+      },
+      {
+        "word": "dürfen",
+        "sentences": [
+          17,
+          107
+        ]
+      },
+      {
+        "word": "einen",
+        "sentences": [
+          243
+        ]
+      },
+      {
+        "word": "einleucht",
+        "sentences": [
+          64
+        ]
+      },
+      {
+        "word": "empfinden",
+        "sentences": [
+          101,
+          103,
+          109
+        ]
+      },
+      {
+        "word": "entführen",
+        "sentences": [
+          152
+        ]
+      },
+      {
+        "word": "enthalten",
+        "sentences": [
+          75
+        ]
+      },
+      {
+        "word": "entscheiden",
+        "sentences": [
+          52,
+          59,
+          63
+        ]
+      },
+      {
+        "word": "entstehen",
+        "sentences": [
+          70,
+          79,
+          181,
+          235
+        ]
+      },
+      {
+        "word": "entwerten",
+        "sentences": [
+          292
+        ]
+      },
+      {
+        "word": "entwickeln",
+        "sentences": [
+          28,
+          50,
+          54,
+          69,
+          141
+        ]
+      },
+      {
+        "word": "erfahren",
+        "sentences": [
+          31
+        ]
+      },
+      {
+        "word": "erfordern",
+        "sentences": [
+          187
+        ]
+      },
+      {
+        "word": "ergeben",
+        "sentences": [
+          105,
+          118
+        ]
+      },
+      {
+        "word": "erkennen",
+        "sentences": [
+          225,
+          236,
+          254,
+          256
+        ]
+      },
+      {
+        "word": "erklären",
+        "sentences": [
+          240
+        ]
+      },
+      {
+        "word": "erleben",
+        "sentences": [
+          43
+        ]
+      },
+      {
+        "word": "erreichen",
+        "sentences": [
+          48
+        ]
+      },
+      {
+        "word": "erscheinen",
+        "sentences": [
+          3,
+          54
+        ]
+      },
+      {
+        "word": "erstellen",
+        "sentences": [
+          41,
+          75,
+          204
+        ]
+      },
+      {
+        "word": "erwähnen",
+        "sentences": [
+          241
+        ]
+      },
+      {
+        "word": "erzählen",
+        "sentences": [
+          188
+        ]
+      },
+      {
+        "word": "etablieren",
+        "sentences": [
+          321
+        ]
+      },
+      {
+        "word": "existieren",
+        "sentences": [
+          67,
+          193,
+          265,
+          267,
+          277,
+          279,
+          281
+        ]
+      },
+      {
+        "word": "fehlen",
+        "sentences": [
+          42
+        ]
+      },
+      {
+        "word": "feuern",
+        "sentences": [
+          94
+        ]
+      },
+      {
+        "word": "finden",
+        "sentences": [
+          8,
+          111,
+          211,
+          218
+        ]
+      },
+      {
+        "word": "formulieren",
+        "sentences": [
+          94,
+          195,
+          207,
+          248,
+          297
+        ]
+      },
+      {
+        "word": "fragen",
+        "sentences": [
+          115
+        ]
+      },
+      {
+        "word": "fühlen",
+        "sentences": [
+          102,
+          131,
+          319
+        ]
+      },
+      {
+        "word": "fühlsen",
+        "sentences": [
+          155
+        ]
+      },
+      {
+        "word": "führen",
+        "sentences": [
+          50,
+          83,
+          129,
+          142
+        ]
+      },
+      {
+        "word": "geben",
+        "sentences": [
+          69,
+          72,
+          83,
+          84,
+          92,
+          104,
+          115,
+          117,
+          120,
+          121,
+          125,
+          211,
+          217,
+          218,
+          239,
+          245,
+          246,
+          266,
+          272,
+          275,
+          276,
+          279,
+          280,
+          284,
+          300,
+          301,
+          307,
+          312,
+          313
+        ]
+      },
+      {
+        "word": "gehen",
+        "sentences": [
+          44,
+          70,
+          87,
+          151,
+          170,
+          204,
+          217,
+          238
+        ]
+      },
+      {
+        "word": "gelangen",
+        "sentences": [
+          47
+        ]
+      },
+      {
+        "word": "gelten",
+        "sentences": [
+          62
+        ]
+      },
+      {
+        "word": "genügen",
+        "sentences": [
+          75
+        ]
+      },
+      {
+        "word": "glauben",
+        "sentences": [
+          16,
+          122
+        ]
+      },
+      {
+        "word": "graden",
+        "sentences": [
+          156
+        ]
+      },
+      {
+        "word": "gucken",
+        "sentences": [
+          319,
+          321
+        ]
+      },
+      {
+        "word": "halten",
+        "sentences": [
+          236
+        ]
+      },
+      {
+        "word": "handeln",
+        "sentences": [
+          30,
+          41,
+          73,
+          76,
+          126,
+          180,
+          185,
+          194,
+          248
+        ]
+      },
+      {
+        "word": "heißen",
+        "sentences": [
+          31,
+          184,
+          186,
+          189,
+          201,
+          205,
+          208,
+          279
+        ]
+      },
+      {
+        "word": "herstellen",
+        "sentences": [
+          45,
+          109,
+          147,
+          171
+        ]
+      },
+      {
+        "word": "hingezogen",
+        "sentences": [
+          243
+        ]
+      },
+      {
+        "word": "hochgesetzt",
+        "sentences": [
+          319
+        ]
+      },
+      {
+        "word": "kennen",
+        "sentences": [
+          227
+        ]
+      },
+      {
+        "word": "klären",
+        "sentences": [
+          29
+        ]
+      },
+      {
+        "word": "kommen",
+        "sentences": [
+          18,
+          26,
+          46,
+          57,
+          123,
+          172,
+          188,
+          190,
+          216,
+          223
+        ]
+      },
+      {
+        "word": "konstruieren",
+        "sentences": [
+          38
+        ]
+      },
+      {
+        "word": "krabbeln",
+        "sentences": [
+          178
+        ]
+      },
+      {
+        "word": "kriegen",
+        "sentences": [
+          301
+        ]
+      },
+      {
+        "word": "kürzen",
+        "sentences": [
+          7
+        ]
+      },
+      {
+        "word": "lassen",
+        "sentences": [
+          246,
+          321
+        ]
+      },
+      {
+        "word": "laufen",
+        "sentences": [
+          204,
+          301
+        ]
+      },
+      {
+        "word": "lauten",
+        "sentences": [
+          14,
+          39
+        ]
+      },
+      {
+        "word": "leben",
+        "sentences": [
+          0,
+          13,
+          16,
+          22,
+          25,
+          28,
+          56,
+          61,
+          64,
+          108,
+          122,
+          159,
+          206,
+          208,
+          223,
+          227,
+          239,
+          257,
+          292,
+          293,
+          303,
+          315,
+          318,
+          326
+        ]
+      },
+      {
+        "word": "lernen",
+        "sentences": [
+          314
+        ]
+      },
+      {
+        "word": "lesen",
+        "sentences": [
+          64,
+          65,
+          243
+        ]
+      },
+      {
+        "word": "liegen",
+        "sentences": [
+          61,
+          170,
+          186
+        ]
+      },
+      {
+        "word": "lässt",
+        "sentences": [
+          86,
+          205
+        ]
+      },
+      {
+        "word": "lösen",
+        "sentences": [
+          273
+        ]
+      },
+      {
+        "word": "machen",
+        "sentences": [
+          146,
+          166,
+          212,
+          290,
+          310
+        ]
+      },
+      {
+        "word": "mitnehmen",
+        "sentences": [
+          309
+        ]
+      },
+      {
+        "word": "motivieren",
+        "sentences": [
+          53
+        ]
+      },
+      {
+        "word": "muss",
+        "sentences": [
+          76,
+          237,
+          241,
+          270
+        ]
+      },
+      {
+        "word": "musst",
+        "sentences": [
+          212
+        ]
+      },
+      {
+        "word": "möchten",
+        "sentences": [
+          70,
+          228
+        ]
+      },
+      {
+        "word": "müssen",
+        "sentences": [
+          29,
+          120,
+          215,
+          227,
+          236,
+          240,
+          308,
+          312
+        ]
+      },
+      {
+        "word": "nachbauen",
+        "sentences": [
+          146
+        ]
+      },
+      {
+        "word": "nachdenken",
+        "sentences": [
+          205
+        ]
+      },
+      {
+        "word": "nehmen",
+        "sentences": [
+          44,
+          60,
+          69,
+          86,
+          172,
+          199,
+          207,
+          271
+        ]
+      },
+      {
+        "word": "nennen",
+        "sentences": [
+          103,
+          262
+        ]
+      },
+      {
+        "word": "nutzen",
+        "sentences": [
+          252,
+          256
+        ]
+      },
+      {
+        "word": "projizieren",
+        "sentences": [
+          130,
+          132
+        ]
+      },
+      {
+        "word": "realisieren",
+        "sentences": [
+          88,
+          91,
+          93,
+          100,
+          126
+        ]
+      },
+      {
+        "word": "reden",
+        "sentences": [
+          169,
+          198
+        ]
+      },
+      {
+        "word": "redigieren",
+        "sentences": [
+          7
+        ]
+      },
+      {
+        "word": "reflektieren",
+        "sentences": [
+          272,
+          275
+        ]
+      },
+      {
+        "word": "reichen",
+        "sentences": [
+          119,
+          135
+        ]
+      },
+      {
+        "word": "reinfallen",
+        "sentences": [
+          324
+        ]
+      },
+      {
+        "word": "reinzoomen",
+        "sentences": [
+          237
+        ]
+      },
+      {
+        "word": "retten",
+        "sentences": [
+          330
+        ]
+      },
+      {
+        "word": "sagen",
+        "sentences": [
+          48,
+          58,
+          60,
+          70,
+          73,
+          100,
+          161,
+          164,
+          191,
+          197,
+          206,
+          218,
+          256,
+          298,
+          301,
+          319
+        ]
+      },
+      {
+        "word": "schaffen",
+        "sentences": [
+          2,
+          133
+        ]
+      },
+      {
+        "word": "scheinen",
+        "sentences": [
+          292
+        ]
+      },
+      {
+        "word": "schlecken",
+        "sentences": [
+          156
+        ]
+      },
+      {
+        "word": "schließen",
+        "sentences": [
+          153
+        ]
+      },
+      {
+        "word": "schmecken",
+        "sentences": [
+          156,
+          298
+        ]
+      },
+      {
+        "word": "schreiben",
+        "sentences": [
+          11,
+          207
+        ]
+      },
+      {
+        "word": "schweifen",
+        "sentences": [
+          107
+        ]
+      },
+      {
+        "word": "sehen",
+        "sentences": [
+          102,
+          133,
+          179,
+          182,
+          274,
+          320,
+          322
+        ]
+      },
+      {
+        "word": "setzen",
+        "sentences": [
+          81,
+          207,
+          222
+        ]
+      },
+      {
+        "word": "siehen",
+        "sentences": [
+          155
+        ]
+      },
+      {
+        "word": "simulieren",
+        "sentences": [
+          1,
+          41,
+          46,
+          74,
+          86,
+          92,
+          95,
+          97,
+          114,
+          146,
+          213,
+          216,
+          232,
+          256,
+          320
+        ]
+      },
+      {
+        "word": "sitzen",
+        "sentences": [
+          213
+        ]
+      },
+      {
+        "word": "sollen",
+        "sentences": [
+          28,
+          49,
+          96,
+          158,
+          231,
+          238,
+          285,
+          313,
+          328,
+          330
+        ]
+      },
+      {
+        "word": "sprechen",
+        "sentences": [
+          167,
+          261
+        ]
+      },
+      {
+        "word": "stammen",
+        "sentences": [
+          202
+        ]
+      },
+      {
+        "word": "starten",
+        "sentences": [
+          87
+        ]
+      },
+      {
+        "word": "stecken",
+        "sentences": [
+          215,
+          230,
+          328
+        ]
+      },
+      {
+        "word": "stehen",
+        "sentences": [
+          195,
+          260
+        ]
+      },
+      {
+        "word": "steigen",
+        "sentences": [
+          43
+        ]
+      },
+      {
+        "word": "stellen",
+        "sentences": [
+          60,
+          87,
+          93,
+          178,
+          234
+        ]
+      },
+      {
+        "word": "sterben",
+        "sentences": [
+          39,
+          70
+        ]
+      },
+      {
+        "word": "stimmen",
+        "sentences": [
+          112
+        ]
+      },
+      {
+        "word": "stimulieren",
+        "sentences": [
+          283
+        ]
+      },
+      {
+        "word": "tragen",
+        "sentences": [
+          21
+        ]
+      },
+      {
+        "word": "treffen",
+        "sentences": [
+          19,
+          273
+        ]
+      },
+      {
+        "word": "umgehen",
+        "sentences": [
+          209,
+          306,
+          319
+        ]
+      },
+      {
+        "word": "umstellen",
+        "sentences": [
+          7
+        ]
+      },
+      {
+        "word": "umwandeln",
+        "sentences": [
+          273
+        ]
+      },
+      {
+        "word": "unbedingt",
+        "sentences": [
+          331
+        ]
+      },
+      {
+        "word": "verankern",
+        "sentences": [
+          189
+        ]
+      },
+      {
+        "word": "verbessern",
+        "sentences": [
+          7
+        ]
+      },
+      {
+        "word": "verfügen",
+        "sentences": [
+          40,
+          59,
+          292
+        ]
+      },
+      {
+        "word": "verhalten",
+        "sentences": [
+          136,
+          142,
+          303
+        ]
+      },
+      {
+        "word": "verknüpfen",
+        "sentences": [
+          109,
+          145
+        ]
+      },
+      {
+        "word": "verlassen",
+        "sentences": [
+          298
+        ]
+      },
+      {
+        "word": "verlöre",
+        "sentences": [
+          147
+        ]
+      },
+      {
+        "word": "verstehen",
+        "sentences": [
+          126
+        ]
+      },
+      {
+        "word": "versuchen",
+        "sentences": [
+          252
+        ]
+      },
+      {
+        "word": "verteidigen",
+        "sentences": [
+          162
+        ]
+      },
+      {
+        "word": "verteilen",
+        "sentences": [
+          216
+        ]
+      },
+      {
+        "word": "verwenden",
+        "sentences": [
+          44
+        ]
+      },
+      {
+        "word": "verändern",
+        "sentences": [
+          3,
+          27,
+          319
+        ]
+      },
+      {
+        "word": "vorgaukeln",
+        "sentences": [
+          67
+        ]
+      },
+      {
+        "word": "vorspiegeln",
+        "sentences": [
+          153
+        ]
+      },
+      {
+        "word": "wahrnehmen",
+        "sentences": [
+          64
+        ]
+      },
+      {
+        "word": "weisen",
+        "sentences": [
+          224
+        ]
+      },
+      {
+        "word": "weitermachen",
+        "sentences": [
+          320
+        ]
+      },
+      {
+        "word": "werden",
+        "sentences": [
+          2,
+          7,
+          58,
+          59,
+          64,
+          75,
+          94,
+          109,
+          116,
+          129,
+          131,
+          139,
+          144,
+          151,
+          204,
+          206,
+          214,
+          216,
+          223,
+          256,
+          273,
+          283,
+          292
+        ]
+      },
+      {
+        "word": "werfen",
+        "sentences": [
+          326
+        ]
+      },
+      {
+        "word": "wirken",
+        "sentences": [
+          33,
+          303
+        ]
+      },
+      {
+        "word": "wissen",
+        "sentences": [
+          179,
+          202
+        ]
+      },
+      {
+        "word": "wollen",
+        "sentences": [
+          70,
+          158,
+          162
+        ]
+      },
+      {
+        "word": "zeigen",
+        "sentences": [
+          23,
+          158,
+          176,
+          212,
+          239
+        ]
+      },
+      {
+        "word": "zurückkommen",
+        "sentences": [
+          228
+        ]
+      },
+      {
+        "word": "zurückweisen",
+        "sentences": [
+          25,
+          162
+        ]
+      },
+      {
+        "word": "zutreffen",
+        "sentences": [
+          71
+        ]
+      },
+      {
+        "word": "ändern",
+        "sentences": [
+          317
+        ]
+      },
+      {
+        "word": "überlegen",
+        "sentences": [
+          254
+        ]
+      },
+      {
+        "word": "übersetzen",
+        "sentences": [
+          144
+        ]
+      }
+    ],
+    "adjective": [
+      {
+        "word": "amerikanisch",
+        "sentences": [
+          85
+        ]
+      },
+      {
+        "word": "anderer",
+        "sentences": [
+          23,
+          79,
+          94,
+          136,
+          150,
+          188,
+          202,
+          211,
+          276,
+          301,
+          309
+        ]
+      },
+      {
+        "word": "australisch",
+        "sentences": [
+          262
+        ]
+      },
+      {
+        "word": "autokratisch",
+        "sentences": [
+          321
+        ]
+      },
+      {
+        "word": "berühmt",
+        "sentences": [
+          84
+        ]
+      },
+      {
+        "word": "bescheuert",
+        "sentences": [
+          18
+        ]
+      },
+      {
+        "word": "besonderer",
+        "sentences": [
+          258
+        ]
+      },
+      {
+        "word": "bestimmt",
+        "sentences": [
+          102,
+          235
+        ]
+      },
+      {
+        "word": "binär",
+        "sentences": [
+          144
+        ]
+      },
+      {
+        "word": "biografisch",
+        "sentences": [
+          241
+        ]
+      },
+      {
+        "word": "biologisch",
+        "sentences": [
+          110,
+          233,
+          235
+        ]
+      },
+      {
+        "word": "bisherig",
+        "sentences": [
+          160
+        ]
+      },
+      {
+        "word": "bissch",
+        "sentences": [
+          313
+        ]
+      },
+      {
+        "word": "blau",
+        "sentences": [
+          102,
+          308
+        ]
+      },
+      {
+        "word": "bloß",
+        "sentences": [
+          135
+        ]
+      },
+      {
+        "word": "chinesisch",
+        "sentences": [
+          88,
+          89,
+          101
+        ]
+      },
+      {
+        "word": "derartig",
+        "sentences": [
+          54
+        ]
+      },
+      {
+        "word": "deutsch",
+        "sentences": [
+          201
+        ]
+      },
+      {
+        "word": "digital",
+        "sentences": [
+          276
+        ]
+      },
+      {
+        "word": "dritter",
+        "sentences": [
+          55,
+          277
+        ]
+      },
+      {
+        "word": "echt",
+        "sentences": [
+          116,
+          119,
+          148,
+          198,
+          199,
+          292
+        ]
+      },
+      {
+        "word": "eigen",
+        "sentences": [
+          74
+        ]
+      },
+      {
+        "word": "eigentlich",
+        "sentences": [
+          64
+        ]
+      },
+      {
+        "word": "einzeln",
+        "sentences": [
+          92,
+          93
+        ]
+      },
+      {
+        "word": "einzig",
+        "sentences": [
+          114
+        ]
+      },
+      {
+        "word": "elektrisch",
+        "sentences": [
+          273
+        ]
+      },
+      {
+        "word": "empirisch",
+        "sentences": [
+          224
+        ]
+      },
+      {
+        "word": "entscheidend",
+        "sentences": [
+          34,
+          134
+        ]
+      },
+      {
+        "word": "entsprechend",
+        "sentences": [
+          91
+        ]
+      },
+      {
+        "word": "entwickelt",
+        "sentences": [
+          73
+        ]
+      },
+      {
+        "word": "erforderlich",
+        "sentences": [
+          118
+        ]
+      },
+      {
+        "word": "ernsthaft",
+        "sentences": [
+          126
+        ]
+      },
+      {
+        "word": "erscheinend",
+        "sentences": [
+          325
+        ]
+      },
+      {
+        "word": "erster",
+        "sentences": [
+          39,
+          48,
+          51,
+          64,
+          200,
+          201
+        ]
+      },
+      {
+        "word": "ethisch",
+        "sentences": [
+          54,
+          291
+        ]
+      },
+      {
+        "word": "existierend",
+        "sentences": [
+          196
+        ]
+      },
+      {
+        "word": "expressiv",
+        "sentences": [
+          292
+        ]
+      },
+      {
+        "word": "formal",
+        "sentences": [
+          246,
+          254,
+          255,
+          256
+        ]
+      },
+      {
+        "word": "formale",
+        "sentences": [
+          200
+        ]
+      },
+      {
+        "word": "fragwürdig",
+        "sentences": [
+          328
+        ]
+      },
+      {
+        "word": "früh",
+        "sentences": [
+          105,
+          129
+        ]
+      },
+      {
+        "word": "ganz",
+        "sentences": [
+          44,
+          45,
+          46
+        ]
+      },
+      {
+        "word": "gegeben",
+        "sentences": [
+          77,
+          96
+        ]
+      },
+      {
+        "word": "gesamt",
+        "sentences": [
+          41,
+          86,
+          100
+        ]
+      },
+      {
+        "word": "groß",
+        "sentences": [
+          50
+        ]
+      },
+      {
+        "word": "grundlegend",
+        "sentences": [
+          126,
+          146,
+          262
+        ]
+      },
+      {
+        "word": "kausal",
+        "sentences": [
+          187
+        ]
+      },
+      {
+        "word": "klassisch",
+        "sentences": [
+          150
+        ]
+      },
+      {
+        "word": "klein",
+        "sentences": [
+          59,
+          308
+        ]
+      },
+      {
+        "word": "komisch",
+        "sentences": [
+          218,
+          219
+        ]
+      },
+      {
+        "word": "kommunikativ",
+        "sentences": [
+          292
+        ]
+      },
+      {
+        "word": "künstlich",
+        "sentences": [
+          4,
+          252
+        ]
+      },
+      {
+        "word": "künstliche",
+        "sentences": [
+          3,
+          289
+        ]
+      },
+      {
+        "word": "lang",
+        "sentences": [
+          81,
+          323,
+          325
+        ]
+      },
+      {
+        "word": "letzter",
+        "sentences": [
+          291
+        ]
+      },
+      {
+        "word": "magisch",
+        "sentences": [
+          167,
+          170,
+          186
+        ]
+      },
+      {
+        "word": "mathematisch",
+        "sentences": [
+          214,
+          230,
+          239
+        ]
+      },
+      {
+        "word": "menschlich",
+        "sentences": [
+          82,
+          86,
+          100,
+          254,
+          277
+        ]
+      },
+      {
+        "word": "mithilf",
+        "sentences": [
+          239
+        ]
+      },
+      {
+        "word": "moralisch",
+        "sentences": [
+          1
+        ]
+      },
+      {
+        "word": "möglich",
+        "sentences": [
+          71
+        ]
+      },
+      {
+        "word": "nerdig",
+        "sentences": [
+          215
+        ]
+      },
+      {
+        "word": "neuronal",
+        "sentences": [
+          146,
+          198
+        ]
+      },
+      {
+        "word": "notwendig",
+        "sentences": [
+          174
+        ]
+      },
+      {
+        "word": "nächster",
+        "sentences": [
+          190
+        ]
+      },
+      {
+        "word": "nötig",
+        "sentences": [
+          42
+        ]
+      },
+      {
+        "word": "perfekt",
+        "sentences": [
+          222,
+          223,
+          224,
+          225
+        ]
+      },
+      {
+        "word": "physikalisch",
+        "sentences": [
+          34,
+          36,
+          272,
+          281
+        ]
+      },
+      {
+        "word": "physisch",
+        "sentences": [
+          137
+        ]
+      },
+      {
+        "word": "phänomenal",
+        "sentences": [
+          103
+        ]
+      },
+      {
+        "word": "planetar",
+        "sentences": [
+          44
+        ]
+      },
+      {
+        "word": "real",
+        "sentences": [
+          272
+        ]
+      },
+      {
+        "word": "richtig",
+        "sentences": [
+          170
+        ]
+      },
+      {
+        "word": "robotisch",
+        "sentences": [
+          147
+        ]
+      },
+      {
+        "word": "schön",
+        "sentences": [
+          155,
+          163
+        ]
+      },
+      {
+        "word": "simulieren",
+        "sentences": [
+          145
+        ]
+      },
+      {
+        "word": "simuliert",
+        "sentences": [
+          72,
+          116,
+          119,
+          205,
+          207,
+          239
+        ]
+      },
+      {
+        "word": "skeptisch",
+        "sentences": [
+          202,
+          299
+        ]
+      },
+      {
+        "word": "sprachlich",
+        "sentences": [
+          168,
+          189
+        ]
+      },
+      {
+        "word": "technisch",
+        "sentences": [
+          39,
+          52,
+          59
+        ]
+      },
+      {
+        "word": "umfassend",
+        "sentences": [
+          286
+        ]
+      },
+      {
+        "word": "umgekehrt",
+        "sentences": [
+          239
+        ]
+      },
+      {
+        "word": "unumstritten",
+        "sentences": [
+          227
+        ]
+      },
+      {
+        "word": "verschieden",
+        "sentences": [
+          94
+        ]
+      },
+      {
+        "word": "virtuell",
+        "sentences": [
+          30,
+          274
+        ]
+      },
+      {
+        "word": "visuelle",
+        "sentences": [
+          12
+        ]
+      },
+      {
+        "word": "weit",
+        "sentences": [
+          3,
+          113,
+          208,
+          233
+        ]
+      },
+      {
+        "word": "wichtig",
+        "sentences": [
+          46,
+          80
+        ]
+      },
+      {
+        "word": "wirkend",
+        "sentences": [
+          3
+        ]
+      },
+      {
+        "word": "wirklich",
+        "sentences": [
+          290
+        ]
+      },
+      {
+        "word": "zentral",
+        "sentences": [
+          168
+        ]
+      },
+      {
+        "word": "zunehmend",
+        "sentences": [
+          50
+        ]
+      },
+      {
+        "word": "zweiter",
+        "sentences": [
+          52,
+          269
+        ]
+      }
+    ],
+    "adverb": [
+      {
+        "word": "aber",
+        "sentences": [
+          64,
+          132,
+          159,
+          175,
+          179,
+          211,
+          228,
+          312
+        ]
+      },
+      {
+        "word": "abhängig",
+        "sentences": [
+          283
+        ]
+      },
+      {
+        "word": "absurd",
+        "sentences": [
+          325
+        ]
+      },
+      {
+        "word": "akzeptabel",
+        "sentences": [
+          262
+        ]
+      },
+      {
+        "word": "allerdings",
+        "sentences": [
+          84,
+          227
+        ]
+      },
+      {
+        "word": "also",
+        "sentences": [
+          35,
+          38,
+          46,
+          69,
+          73,
+          74,
+          91,
+          93,
+          103,
+          138,
+          146,
+          152,
+          154,
+          171,
+          180,
+          213,
+          215,
+          244,
+          257,
+          290,
+          310,
+          315,
+          320,
+          325
+        ]
+      },
+      {
+        "word": "andersherum",
+        "sentences": [
+          17
+        ]
+      },
+      {
+        "word": "auch",
+        "sentences": [
+          1,
+          9,
+          36,
+          62,
+          65,
+          70,
+          78,
+          82,
+          83,
+          84,
+          88,
+          100,
+          105,
+          117,
+          126,
+          127,
+          136,
+          137,
+          156,
+          173,
+          175,
+          180,
+          181,
+          203,
+          205,
+          216,
+          239,
+          243,
+          256,
+          262,
+          269,
+          283,
+          286,
+          291,
+          303,
+          313,
+          321,
+          328
+        ]
+      },
+      {
+        "word": "aufwendig",
+        "sentences": [
+          114,
+          147
+        ]
+      },
+      {
+        "word": "ausgiebig",
+        "sentences": [
+          245
+        ]
+      },
+      {
+        "word": "ausreichend",
+        "sentences": [
+          77
+        ]
+      },
+      {
+        "word": "außerdem",
+        "sentences": [
+          32
+        ]
+      },
+      {
+        "word": "bekanntlich",
+        "sentences": [
+          329
+        ]
+      },
+      {
+        "word": "beweisbar",
+        "sentences": [
+          249,
+          250,
+          251,
+          254
+        ]
+      },
+      {
+        "word": "bewusst",
+        "sentences": [
+          110,
+          132,
+          149,
+          150,
+          229,
+          231
+        ]
+      },
+      {
+        "word": "bisher",
+        "sentences": [
+          320
+        ]
+      },
+      {
+        "word": "blau",
+        "sentences": [
+          102
+        ]
+      },
+      {
+        "word": "bloß",
+        "sentences": [
+          161
+        ]
+      },
+      {
+        "word": "dabei",
+        "sentences": [
+          178
+        ]
+      },
+      {
+        "word": "dafür",
+        "sentences": [
+          28,
+          59,
+          158,
+          172
+        ]
+      },
+      {
+        "word": "dagegen",
+        "sentences": [
+          52
+        ]
+      },
+      {
+        "word": "daher",
+        "sentences": [
+          140
+        ]
+      },
+      {
+        "word": "dahinter",
+        "sentences": [
+          215,
+          230,
+          328
+        ]
+      },
+      {
+        "word": "damals",
+        "sentences": [
+          130
+        ]
+      },
+      {
+        "word": "damit",
+        "sentences": [
+          109,
+          210,
+          319
+        ]
+      },
+      {
+        "word": "dann",
+        "sentences": [
+          45,
+          47,
+          61,
+          69,
+          122,
+          133,
+          142,
+          144,
+          149,
+          153,
+          161,
+          164,
+          195,
+          206,
+          214,
+          215,
+          216,
+          217,
+          218,
+          250,
+          251,
+          274,
+          275,
+          284,
+          298
+        ]
+      },
+      {
+        "word": "darauf",
+        "sentences": [
+          130,
+          306
+        ]
+      },
+      {
+        "word": "daraus",
+        "sentences": [
+          118,
+          214
+        ]
+      },
+      {
+        "word": "darin",
+        "sentences": [
+          182
+        ]
+      },
+      {
+        "word": "darüber",
+        "sentences": [
+          162,
+          224
+        ]
+      },
+      {
+        "word": "davon",
+        "sentences": [
+          157,
+          231,
+          307,
+          311
+        ]
+      },
+      {
+        "word": "dazu",
+        "sentences": [
+          255,
+          260,
+          288
+        ]
+      },
+      {
+        "word": "denkbar",
+        "sentences": [
+          79
+        ]
+      },
+      {
+        "word": "denn",
+        "sentences": [
+          114,
+          115,
+          131,
+          148,
+          215,
+          293
+        ]
+      },
+      {
+        "word": "dennoch",
+        "sentences": [
+          183
+        ]
+      },
+      {
+        "word": "deshalb",
+        "sentences": [
+          120,
+          225,
+          280
+        ]
+      },
+      {
+        "word": "desto",
+        "sentences": [
+          223
+        ]
+      },
+      {
+        "word": "deswegen",
+        "sentences": [
+          174,
+          205,
+          310
+        ]
+      },
+      {
+        "word": "direkt",
+        "sentences": [
+          83
+        ]
+      },
+      {
+        "word": "doch",
+        "sentences": [
+          83,
+          88,
+          128,
+          300,
+          301,
+          321,
+          324
+        ]
+      },
+      {
+        "word": "dort",
+        "sentences": [
+          9,
+          273,
+          290
+        ]
+      },
+      {
+        "word": "dran",
+        "sentences": [
+          139
+        ]
+      },
+      {
+        "word": "drauf",
+        "sentences": [
+          221
+        ]
+      },
+      {
+        "word": "draußen",
+        "sentences": [
+          155,
+          319
+        ]
+      },
+      {
+        "word": "durchaus",
+        "sentences": [
+          142,
+          276
+        ]
+      },
+      {
+        "word": "eben",
+        "sentences": [
+          218,
+          285,
+          292
+        ]
+      },
+      {
+        "word": "ebenfalls",
+        "sentences": [
+          205,
+          228
+        ]
+      },
+      {
+        "word": "echt",
+        "sentences": [
+          287
+        ]
+      },
+      {
+        "word": "egal",
+        "sentences": [
+          91
+        ]
+      },
+      {
+        "word": "eher",
+        "sentences": [
+          54
+        ]
+      },
+      {
+        "word": "eigentlich",
+        "sentences": [
+          21,
+          107,
+          196,
+          202,
+          210,
+          216,
+          229,
+          231,
+          296,
+          325
+        ]
+      },
+      {
+        "word": "einfach",
+        "sentences": [
+          65,
+          71,
+          94,
+          148,
+          258,
+          319,
+          320
+        ]
+      },
+      {
+        "word": "einfluss",
+        "sentences": [
+          306
+        ]
+      },
+      {
+        "word": "einleuchtend",
+        "sentences": [
+          186
+        ]
+      },
+      {
+        "word": "einmal",
+        "sentences": [
+          44,
+          65,
+          123,
+          228,
+          324
+        ]
+      },
+      {
+        "word": "einzig",
+        "sentences": [
+          116,
+          119
+        ]
+      },
+      {
+        "word": "einzigartig",
+        "sentences": [
+          308
+        ]
+      },
+      {
+        "word": "entscheidend",
+        "sentences": [
+          72,
+          203
+        ]
+      },
+      {
+        "word": "entweder",
+        "sentences": [
+          188
+        ]
+      },
+      {
+        "word": "erst",
+        "sentences": [
+          128
+        ]
+      },
+      {
+        "word": "erstens",
+        "sentences": [
+          265
+        ]
+      },
+      {
+        "word": "ethisch",
+        "sentences": [
+          53
+        ]
+      },
+      {
+        "word": "etwa",
+        "sentences": [
+          53,
+          85,
+          143
+        ]
+      },
+      {
+        "word": "etwas",
+        "sentences": [
+          159
+        ]
+      },
+      {
+        "word": "exponentiell",
+        "sentences": [
+          43
+        ]
+      },
+      {
+        "word": "extrem",
+        "sentences": [
+          147
+        ]
+      },
+      {
+        "word": "falsch",
+        "sentences": [
+          329
+        ]
+      },
+      {
+        "word": "fertig",
+        "sentences": [
+          210
+        ]
+      },
+      {
+        "word": "fest",
+        "sentences": [
+          311
+        ]
+      },
+      {
+        "word": "fraglich",
+        "sentences": [
+          286
+        ]
+      },
+      {
+        "word": "früh",
+        "sentences": [
+          85,
+          244
+        ]
+      },
+      {
+        "word": "ganz",
+        "sentences": [
+          65,
+          80,
+          94,
+          150,
+          159,
+          160,
+          214,
+          232,
+          297
+        ]
+      },
+      {
+        "word": "geben",
+        "sentences": [
+          133
+        ]
+      },
+      {
+        "word": "gelegentlich",
+        "sentences": [
+          302
+        ]
+      },
+      {
+        "word": "genau",
+        "sentences": [
+          121,
+          215,
+          305
+        ]
+      },
+      {
+        "word": "genauso",
+        "sentences": [
+          298,
+          303
+        ]
+      },
+      {
+        "word": "gerade",
+        "sentences": [
+          107,
+          128,
+          132,
+          212,
+          236,
+          285,
+          311
+        ]
+      },
+      {
+        "word": "gleich",
+        "sentences": [
+          201
+        ]
+      },
+      {
+        "word": "hervor",
+        "sentences": [
+          178
+        ]
+      },
+      {
+        "word": "heute",
+        "sentences": [
+          314
+        ]
+      },
+      {
+        "word": "heutzutage",
+        "sentences": [
+          41
+        ]
+      },
+      {
+        "word": "hier",
+        "sentences": [
+          213,
+          320
+        ]
+      },
+      {
+        "word": "hingegen",
+        "sentences": [
+          226,
+          255,
+          274,
+          282
+        ]
+      },
+      {
+        "word": "hinreichend",
+        "sentences": [
+          172,
+          175,
+          184
+        ]
+      },
+      {
+        "word": "hoch",
+        "sentences": [
+          59,
+          73,
+          77
+        ]
+      },
+      {
+        "word": "ihrerseits",
+        "sentences": [
+          188
+        ]
+      },
+      {
+        "word": "immer",
+        "sentences": [
+          3,
+          44,
+          108,
+          153,
+          212,
+          298
+        ]
+      },
+      {
+        "word": "immersiv",
+        "sentences": [
+          30,
+          36
+        ]
+      },
+      {
+        "word": "interaktiv",
+        "sentences": [
+          32,
+          36
+        ]
+      },
+      {
+        "word": "interessant",
+        "sentences": [
+          211,
+          228
+        ]
+      },
+      {
+        "word": "irgendwann",
+        "sentences": [
+          44,
+          46,
+          69,
+          70,
+          131,
+          217,
+          293
+        ]
+      },
+      {
+        "word": "irgendwie",
+        "sentences": [
+          236,
+          270,
+          283
+        ]
+      },
+      {
+        "word": "irgendwo",
+        "sentences": [
+          189
+        ]
+      },
+      {
+        "word": "jedenfalls",
+        "sentences": [
+          62
+        ]
+      },
+      {
+        "word": "jedoch",
+        "sentences": [
+          113
+        ]
+      },
+      {
+        "word": "jetzt",
+        "sentences": [
+          98,
+          127,
+          172,
+          216,
+          310
+        ]
+      },
+      {
+        "word": "kaputt",
+        "sentences": [
+          87
+        ]
+      },
+      {
+        "word": "klar",
+        "sentences": [
+          309
+        ]
+      },
+      {
+        "word": "komplex",
+        "sentences": [
+          131
+        ]
+      },
+      {
+        "word": "kurz",
+        "sentences": [
+          241
+        ]
+      },
+      {
+        "word": "lang",
+        "sentences": [
+          124
+        ]
+      },
+      {
+        "word": "lediglich",
+        "sentences": [
+          25
+        ]
+      },
+      {
+        "word": "leicht",
+        "sentences": [
+          192
+        ]
+      },
+      {
+        "word": "leider",
+        "sentences": [
+          261,
+          329
+        ]
+      },
+      {
+        "word": "letztlich",
+        "sentences": [
+          145
+        ]
+      },
+      {
+        "word": "lustig",
+        "sentences": [
+          218
+        ]
+      },
+      {
+        "word": "manchmal",
+        "sentences": [
+          295,
+          319
+        ]
+      },
+      {
+        "word": "mehr",
+        "sentences": [
+          37,
+          121,
+          195,
+          217,
+          223,
+          298
+        ]
+      },
+      {
+        "word": "meinetwegen",
+        "sentences": [
+          196
+        ]
+      },
+      {
+        "word": "menschlich",
+        "sentences": [
+          3
+        ]
+      },
+      {
+        "word": "mindestens",
+        "sentences": [
+          241
+        ]
+      },
+      {
+        "word": "miteinander",
+        "sentences": [
+          145
+        ]
+      },
+      {
+        "word": "moralisch",
+        "sentences": [
+          300
+        ]
+      },
+      {
+        "word": "muss",
+        "sentences": [
+          188,
+          269,
+          277
+        ]
+      },
+      {
+        "word": "möglich",
+        "sentences": [
+          42,
+          169,
+          225
+        ]
+      },
+      {
+        "word": "nass",
+        "sentences": [
+          106,
+          136
+        ]
+      },
+      {
+        "word": "natürlich",
+        "sentences": [
+          80,
+          256,
+          267,
+          309
+        ]
+      },
+      {
+        "word": "noch",
+        "sentences": [
+          37,
+          65,
+          108,
+          113,
+          123,
+          196,
+          211,
+          216,
+          228,
+          245,
+          268,
+          284,
+          298,
+          301,
+          307,
+          310,
+          324
+        ]
+      },
+      {
+        "word": "nochmal",
+        "sentences": [
+          315
+        ]
+      },
+      {
+        "word": "notwendig",
+        "sentences": [
+          172
+        ]
+      },
+      {
+        "word": "näher",
+        "sentences": [
+          139
+        ]
+      },
+      {
+        "word": "nämlich",
+        "sentences": [
+          202,
+          328
+        ]
+      },
+      {
+        "word": "physikalisch",
+        "sentences": [
+          146
+        ]
+      },
+      {
+        "word": "plausibel",
+        "sentences": [
+          111
+        ]
+      },
+      {
+        "word": "populär",
+        "sentences": [
+          81
+        ]
+      },
+      {
+        "word": "positiv",
+        "sentences": [
+          162
+        ]
+      },
+      {
+        "word": "prinzipiell",
+        "sentences": [
+          42
+        ]
+      },
+      {
+        "word": "real",
+        "sentences": [
+          196,
+          265,
+          269,
+          287
+        ]
+      },
+      {
+        "word": "recht",
+        "sentences": [
+          85
+        ]
+      },
+      {
+        "word": "richtig",
+        "sentences": [
+          64,
+          128
+        ]
+      },
+      {
+        "word": "roboter",
+        "sentences": [
+          147
+        ]
+      },
+      {
+        "word": "schlimm",
+        "sentences": [
+          301
+        ]
+      },
+      {
+        "word": "schnell",
+        "sentences": [
+          127
+        ]
+      },
+      {
+        "word": "schon",
+        "sentences": [
+          59,
+          61,
+          78,
+          80,
+          85,
+          114,
+          130,
+          139,
+          188
+        ]
+      },
+      {
+        "word": "sehr",
+        "sentences": [
+          28,
+          59,
+          71,
+          72,
+          77,
+          111,
+          114,
+          115,
+          120,
+          130,
+          215,
+          218,
+          268
+        ]
+      },
+      {
+        "word": "seitdem",
+        "sentences": [
+          3
+        ]
+      },
+      {
+        "word": "selbst",
+        "sentences": [
+          42,
+          59,
+          61,
+          63,
+          188
+        ]
+      },
+      {
+        "word": "sicher",
+        "sentences": [
+          239
+        ]
+      },
+      {
+        "word": "sinngemäß",
+        "sentences": [
+          298
+        ]
+      },
+      {
+        "word": "sofort",
+        "sentences": [
+          112
+        ]
+      },
+      {
+        "word": "somit",
+        "sentences": [
+          254
+        ]
+      },
+      {
+        "word": "sonst",
+        "sentences": [
+          121
+        ]
+      },
+      {
+        "word": "sprich",
+        "sentences": [
+          214
+        ]
+      },
+      {
+        "word": "ständig",
+        "sentences": [
+          218
+        ]
+      },
+      {
+        "word": "tatsächlich",
+        "sentences": [
+          115,
+          204,
+          254
+        ]
+      },
+      {
+        "word": "technisch",
+        "sentences": [
+          54,
+          73
+        ]
+      },
+      {
+        "word": "teilweise",
+        "sentences": [
+          7
+        ]
+      },
+      {
+        "word": "tief",
+        "sentences": [
+          216,
+          237
+        ]
+      },
+      {
+        "word": "treffend",
+        "sentences": [
+          297
+        ]
+      },
+      {
+        "word": "trotzdem",
+        "sentences": [
+          319
+        ]
+      },
+      {
+        "word": "umfasst",
+        "sentences": [
+          224
+        ]
+      },
+      {
+        "word": "unabhängig",
+        "sentences": [
+          277,
+          279
+        ]
+      },
+      {
+        "word": "unbedingt",
+        "sentences": [
+          76,
+          299
+        ]
+      },
+      {
+        "word": "unplausibel",
+        "sentences": [
+          166
+        ]
+      },
+      {
+        "word": "vergleichbar",
+        "sentences": [
+          62,
+          226
+        ]
+      },
+      {
+        "word": "vermutlich",
+        "sentences": [
+          26
+        ]
+      },
+      {
+        "word": "verständlich",
+        "sentences": [
+          3
+        ]
+      },
+      {
+        "word": "viel",
+        "sentences": [
+          130
+        ]
+      },
+      {
+        "word": "vielleicht",
+        "sentences": [
+          245,
+          310,
+          312,
+          313
+        ]
+      },
+      {
+        "word": "viertens",
+        "sentences": [
+          284
+        ]
+      },
+      {
+        "word": "vorhanden",
+        "sentences": [
+          237
+        ]
+      },
+      {
+        "word": "vorher",
+        "sentences": [
+          70,
+          298
+        ]
+      },
+      {
+        "word": "völlig",
+        "sentences": [
+          276,
+          325
+        ]
+      },
+      {
+        "word": "wahr",
+        "sentences": [
+          63,
+          157,
+          256
+        ]
+      },
+      {
+        "word": "wann",
+        "sentences": [
+          40
+        ]
+      },
+      {
+        "word": "warum",
+        "sentences": [
+          89,
+          165,
+          231
+        ]
+      },
+      {
+        "word": "weit",
+        "sentences": [
+          54
+        ]
+      },
+      {
+        "word": "weiter",
+        "sentences": [
+          44,
+          96,
+          155,
+          224,
+          275
+        ]
+      },
+      {
+        "word": "weiterhin",
+        "sentences": [
+          155
+        ]
+      },
+      {
+        "word": "weswegen",
+        "sentences": [
+          64
+        ]
+      },
+      {
+        "word": "wichtig",
+        "sentences": [
+          115,
+          290
+        ]
+      },
+      {
+        "word": "wieder",
+        "sentences": [
+          137,
+          177,
+          256,
+          271,
+          324
+        ]
+      },
+      {
+        "word": "wiederum",
+        "sentences": [
+          96
+        ]
+      },
+      {
+        "word": "wieso",
+        "sentences": [
+          49
+        ]
+      },
+      {
+        "word": "wild",
+        "sentences": [
+          307
+        ]
+      },
+      {
+        "word": "windig",
+        "sentences": [
+          106,
+          136
+        ]
+      },
+      {
+        "word": "wirklich",
+        "sentences": [
+          67,
+          159,
+          193,
+          287,
+          302,
+          312,
+          320
+        ]
+      },
+      {
+        "word": "womöglich",
+        "sentences": [
+          1
+        ]
+      },
+      {
+        "word": "zentral",
+        "sentences": [
+          125
+        ]
+      },
+      {
+        "word": "zugrunde",
+        "sentences": [
+          170,
+          186
+        ]
+      },
+      {
+        "word": "zuletzt",
+        "sentences": [
+          287,
+          328
+        ]
+      },
+      {
+        "word": "zunächst",
+        "sentences": [
+          29
+        ]
+      },
+      {
+        "word": "zurück",
+        "sentences": [
+          123,
+          129,
+          151
+        ]
+      },
+      {
+        "word": "zwangsläufig",
+        "sentences": [
+          50
+        ]
+      },
+      {
+        "word": "zwar",
+        "sentences": [
+          36,
+          60,
+          239,
+          276,
+          279
+        ]
+      },
+      {
+        "word": "ähnlich",
+        "sentences": [
+          116,
+          136,
+          142,
+          154,
+          292
+        ]
+      },
+      {
+        "word": "überhaupt",
+        "sentences": [
+          18,
+          29,
+          79,
+          109,
+          207
+        ]
+      },
+      {
+        "word": "übermäßig",
+        "sentences": [
+          60
+        ]
+      },
+      {
+        "word": "übrigens",
+        "sentences": [
+          117,
+          239,
+          289
+        ]
+      }
+    ]
+  }
+}

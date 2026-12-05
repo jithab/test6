@@ -1,0 +1,726 @@
+article,word,type,character_length,sentence_frequency
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Argument,noun,8,16
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Aussage,noun,7,9
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Außenwelt,noun,9,6
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Behauptung,noun,10,4
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Beispiel,noun,8,4
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Bewusstsein,noun,11,25
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Bezug,noun,5,4
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Bezugnahme,noun,10,7
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Buch,noun,4,4
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Computer,noun,8,6
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Computerprogramm,noun,16,6
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Computersimulation,noun,18,12
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Ding,noun,4,7
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Fall,noun,4,5
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Frage,noun,5,15
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Funktionalismus,noun,15,4
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Gedanke,noun,7,5
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Gedankenexperiment,noun,18,7
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Gehirn,noun,6,24
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Geist,noun,5,8
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Grund,noun,5,5
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Hexe,noun,4,4
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Idee,noun,4,6
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Intelligenz,noun,11,4
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Kunst,noun,5,4
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Leben,noun,5,4
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Leute,noun,5,4
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Maschine,noun,8,6
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Mensch,noun,6,4
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Muss,noun,4,7
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Möglichkeit,noun,11,7
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Neuron,noun,6,6
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Person,noun,6,5
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Philosophie,noun,11,9
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Punkt,noun,5,8
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Realität,noun,8,10
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Sicht,noun,5,5
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Simulation,noun,10,54
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",System,noun,6,11
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Tank,noun,4,12
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Theorie,noun,7,4
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",These,noun,5,4
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Tisch,noun,5,8
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Unterschied,noun,11,6
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Version,noun,7,4
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Voraussetzung,noun,13,6
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Wahrscheinlichkeit,noun,18,4
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Welt,noun,4,13
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Zeit,noun,4,4
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Zivilisation,noun,12,14
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",Ähnlichkeit,noun,11,6
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",bauen,verb,5,4
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",behaupten,verb,9,4
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",besagen,verb,7,5
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",beziehen,verb,8,5
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",denken,verb,6,11
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",entstehen,verb,9,4
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",entwickeln,verb,10,5
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",erkennen,verb,8,4
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",existieren,verb,10,7
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",finden,verb,6,4
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",formulieren,verb,11,5
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",funktionieren,verb,13,4
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",führen,verb,6,4
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",geben,verb,5,29
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",gehen,verb,5,8
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",handeln,verb,7,9
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",heißen,verb,6,8
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",herstellen,verb,10,4
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",kommen,verb,6,10
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",leben,verb,5,24
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",machen,verb,6,5
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",muss,verb,4,4
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",müssen,verb,6,8
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",nehmen,verb,6,8
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",realisieren,verb,11,5
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",sagen,verb,5,16
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",sehen,verb,5,7
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",simulieren,verb,10,15
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",sollen,verb,6,10
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",stellen,verb,7,5
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",werden,verb,6,23
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",zeigen,verb,6,5
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",anderer,adjective,7,11
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",echt,adjective,4,6
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",erster,adjective,6,6
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",formal,adjective,6,4
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",menschlich,adjective,10,5
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",nicht-perfekt,adjective,13,4
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",perfekt,adjective,7,4
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",philosophisch,adjective,13,5
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",physikalisch,adjective,12,4
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",simuliert,adjective,9,6
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",weit,adjective,4,4
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",aber,adverb,4,8
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",also,adverb,4,24
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",auch,adverb,4,38
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",beweisbar,adverb,9,4
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",bewusst,adverb,7,6
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",da,adverb,2,6
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",dafür,adverb,5,4
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",dann,adverb,4,25
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",davon,adverb,5,4
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",denn,adverb,4,6
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",doch,adverb,4,7
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",eigentlich,adverb,10,10
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",einfach,adverb,7,7
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",einmal,adverb,6,5
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",ganz,adverb,4,9
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",gar,adverb,3,5
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",gerade,adverb,6,7
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",gut,adverb,3,5
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",hingegen,adverb,8,4
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",immer,adverb,5,6
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",irgendwann,adverb,10,7
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",ja,adverb,2,17
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",jetzt,adverb,5,5
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",mal,adverb,3,9
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",mehr,adverb,4,6
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",natürlich,adverb,9,4
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",noch,adverb,4,17
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",nun,adverb,3,4
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",nur,adverb,3,25
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",real,adverb,4,4
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",schon,adverb,5,9
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",sehr,adverb,4,13
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",selbst,adverb,6,5
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",so,adverb,2,37
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",vielleicht,adverb,10,4
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",wahrscheinlich,adverb,14,6
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",weiter,adverb,6,5
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",wie,adverb,3,13
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",wieder,adverb,6,5
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",wirklich,adverb,8,7
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",zwar,adverb,4,5
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",ähnlich,adverb,7,5
+"Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",überhaupt,adverb,9,5
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Amygdala,noun,8,4
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Art,noun,3,4
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Beispiel,noun,8,5
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Belohnung,noun,9,8
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Besondere,noun,9,4
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Bewusstsein,noun,11,16
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Ding,noun,4,11
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Empathie,noun,8,6
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Entscheidung,noun,12,5
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Entwicklung,noun,11,4
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Folge,noun,5,4
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Frage,noun,5,17
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Garage,noun,6,4
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Gefühl,noun,6,7
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Gehirn,noun,6,17
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Gesellschaft,noun,12,4
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Gesicht,noun,7,5
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Grund,noun,5,5
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Hautfarbe,noun,9,4
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Jahr,noun,4,14
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",KI,noun,2,10
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Kind,noun,4,4
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Komplexität,noun,11,5
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Kontinuum,noun,9,5
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Kortex,noun,6,8
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Leben,noun,5,6
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Maschine,noun,8,8
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Mensch,noun,6,41
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Milliarde,noun,9,7
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Neuron,noun,6,10
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Pavian,noun,6,7
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Person,noun,6,4
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Prozent,noun,7,4
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Schimpanse,noun,10,5
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Spezies,noun,7,13
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",System,noun,6,4
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Tier,noun,4,19
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Unterschied,noun,11,4
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Verhalten,noun,9,8
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Weise,noun,5,4
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Welt,noun,4,4
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Wille,noun,5,11
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",Zeit,noun,4,4
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",arbeiten,verb,8,4
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",bekommen,verb,8,4
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",beobachten,verb,10,6
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",betrachten,verb,10,4
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",bleiben,verb,7,4
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",denken,verb,6,7
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",empfinden,verb,9,4
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",entscheiden,verb,11,5
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",entstehen,verb,9,4
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",entwickeln,verb,10,6
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",finden,verb,6,5
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",fragen,verb,6,4
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",geben,verb,5,27
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",gehen,verb,5,12
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",glauben,verb,7,14
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",kommen,verb,6,12
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",lassen,verb,6,4
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",leiden,verb,6,4
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",lernen,verb,6,5
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",machen,verb,6,9
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",manipulieren,verb,12,4
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",nachdenken,verb,10,5
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",nehmen,verb,6,5
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",nennen,verb,6,5
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",sagen,verb,5,5
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",stellen,verb,7,5
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",treffen,verb,7,5
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",tun,verb,3,17
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",verdienen,verb,9,4
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",werden,verb,6,22
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",wissen,verb,6,5
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",zeigen,verb,6,6
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",ziehen,verb,6,4
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",anderer,adjective,7,32
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",biologisch,adjective,10,5
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",frei,adjective,4,12
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",groß,adjective,4,4
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",gut,adjective,3,5
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",menschlich,adjective,10,8
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",moralisch,adjective,9,6
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",neu,adjective,3,4
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",präfrontal,adjective,10,8
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",sozial,adjective,6,9
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",aber,adverb,4,4
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",aggressiv,adverb,9,5
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",also,adverb,4,8
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",anders,adverb,6,6
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",auch,adverb,4,21
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",befreiend,adverb,9,4
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",bereits,adverb,7,4
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",da,adverb,2,4
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",dann,adverb,4,16
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",darin,adverb,5,7
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",darüber,adverb,7,4
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",einfach,adverb,7,7
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",ganz,adverb,4,5
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",genau,adverb,5,8
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",gerade,adverb,6,7
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",gut,adverb,3,6
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",hier,adverb,4,7
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",immer,adverb,5,6
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",lang,adverb,4,4
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",manchmal,adverb,8,4
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",mehr,adverb,4,7
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",noch,adverb,4,7
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",nur,adverb,3,15
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",schon,adverb,5,8
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",sehr,adverb,4,11
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",so,adverb,2,20
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",viel,adverb,4,5
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",vielleicht,adverb,10,10
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",warum,adverb,5,7
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",wie,adverb,3,9
+"»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",wirklich,adverb,8,6
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",Datum,noun,5,9
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",Einkommen,noun,9,5
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",Eltern,noun,6,5
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",Ende,noun,4,4
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",Erbe,noun,4,14
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",Erbschaft,noun,9,13
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",Erbschaftsteuer,noun,15,26
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",Euro,noun,4,8
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",Fall,noun,4,4
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",Familie,noun,7,5
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",Frage,noun,5,14
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",Frau,noun,4,4
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",Geschichte,noun,10,4
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",Gesellschaft,noun,12,7
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",Grund,noun,5,4
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",Jahr,noun,4,5
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",Kind,noun,4,8
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",Land,noun,4,5
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",Lebensfreibetrag,noun,16,4
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",Leute,noun,5,4
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",Logik,noun,5,4
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",Mann,noun,4,7
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",Meinung,noun,7,4
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",Mensch,noun,6,10
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",Möglichkeit,noun,11,4
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",Perspektive,noun,11,4
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",Problem,noun,7,5
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",Prozent,noun,7,19
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",Sicht,noun,5,10
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",Steuer,noun,6,8
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",Teil,noun,4,5
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",Thema,noun,5,4
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",Unternehmen,noun,11,26
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",Vergleich,noun,9,4
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",Vermögen,noun,8,15
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",Vermögensteuer,noun,14,5
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",Zeitpunkt,noun,9,4
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",arbeiten,verb,8,4
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",aufbauen,verb,8,4
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",bekommen,verb,8,10
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",besteuern,verb,9,4
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",brauchen,verb,8,7
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",erben,verb,5,17
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",erhalten,verb,8,5
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",finden,verb,6,6
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",geben,verb,5,20
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",gehen,verb,5,8
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",glauben,verb,7,8
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",kommen,verb,6,9
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",lassen,verb,6,4
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",leben,verb,5,4
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",liegen,verb,6,7
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",machen,verb,6,8
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",müssen,verb,6,14
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",organisieren,verb,12,4
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",sagen,verb,5,14
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",schaffen,verb,8,6
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",sollen,verb,6,15
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",sprechen,verb,8,4
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",vererben,verb,8,9
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",verteilen,verb,9,5
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",werden,verb,6,49
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",wissen,verb,6,8
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",wollen,verb,6,8
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",zahlen,verb,6,8
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",zeigen,verb,6,7
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",anderer,adjective,7,7
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",groß,adjective,4,9
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",gut,adjective,3,7
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",hoch,adjective,4,13
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",unterschiedlich,adjective,15,4
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",wirtschaftlich,adjective,14,6
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",aber,adverb,4,6
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",also,adverb,4,16
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",auch,adverb,4,30
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",da,adverb,2,11
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",dadurch,adverb,7,5
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",dafür,adverb,5,5
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",damit,adverb,5,10
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",dann,adverb,4,22
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",darauf,adverb,6,5
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",derzeit,adverb,7,5
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",deshalb,adverb,7,6
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",deutlich,adverb,8,8
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",eben,adverb,4,5
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",eher,adverb,4,5
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",einfach,adverb,7,5
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",einmal,adverb,6,6
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",etwa,adverb,4,4
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",fair,adverb,4,4
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",ganz,adverb,4,8
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",gerade,adverb,6,4
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",gerecht,adverb,7,5
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",gut,adverb,3,10
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",heute,adverb,5,5
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",hier,adverb,4,4
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",hoch,adverb,4,5
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",häufig,adverb,6,8
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",immer,adverb,5,6
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",ja,adverb,2,7
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",jetzt,adverb,5,7
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",mehr,adverb,4,8
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",natürlich,adverb,9,6
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",noch,adverb,4,15
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",nur,adverb,3,9
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",oft,adverb,3,4
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",relativ,adverb,7,4
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",richtig,adverb,7,4
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",schon,adverb,5,8
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",sehr,adverb,4,10
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",selbst,adverb,6,6
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",so,adverb,2,18
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",sogar,adverb,5,8
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",tatsächlich,adverb,11,6
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",ungefähr,adverb,8,6
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",viel,adverb,4,4
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",vielleicht,adverb,10,5
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",weit,adverb,4,5
+"»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",wie,adverb,3,10
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",Art,noun,3,5
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",Arzt,noun,4,6
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",Beispiel,noun,8,7
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",Ding,noun,4,4
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",Frage,noun,5,18
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",Gehirn,noun,6,4
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",Gesellschaft,noun,12,4
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",Gesundheitswesen,noun,16,6
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",Jahr,noun,4,9
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",KI,noun,2,11
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",Leben,noun,5,12
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",Longevity,noun,9,9
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",Medikament,noun,10,9
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",Medizin,noun,7,13
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",Mensch,noun,6,21
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",Moment,noun,6,4
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",Möglichkeit,noun,11,5
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",Risiko,noun,6,5
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",Superpille,noun,10,6
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",Sünde,noun,5,5
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",Ärztin,noun,6,7
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",bekommen,verb,8,4
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",brauchen,verb,8,6
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",denken,verb,6,4
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",dürfen,verb,6,10
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",entscheiden,verb,11,5
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",finden,verb,6,5
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",funktionieren,verb,13,7
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",geben,verb,5,27
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",gehen,verb,5,8
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",heißen,verb,6,7
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",kommen,verb,6,5
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",kosten,verb,6,4
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",leben,verb,5,6
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",machen,verb,6,25
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",müssen,verb,6,18
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",nehmen,verb,6,7
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",sagen,verb,5,19
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",sollen,verb,6,7
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",tun,verb,3,7
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",verhindern,verb,10,5
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",werden,verb,6,32
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",wissen,verb,6,6
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",wollen,verb,6,11
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",zeigen,verb,6,4
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",anderer,adjective,7,9
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",ethisch,adjective,7,6
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",ganz,adjective,4,5
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",gesund,adjective,6,4
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",individuell,adjective,11,5
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",neu,adjective,3,6
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",aber,adverb,4,7
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",also,adverb,4,5
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",auch,adverb,4,33
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",da,adverb,2,7
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",dafür,adverb,5,6
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",damit,adverb,5,5
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",dann,adverb,4,14
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",dazu,adverb,4,9
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",deswegen,adverb,8,4
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",doch,adverb,4,6
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",eigentlich,adverb,10,9
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",einfach,adverb,7,6
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",ganz,adverb,4,4
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",gar,adverb,3,4
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",gerade,adverb,6,4
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",gesund,adverb,6,4
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",gut,adverb,3,5
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",immer,adverb,5,6
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",irgendwann,adverb,10,4
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",jetzt,adverb,5,11
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",lange,adverb,5,6
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",mal,adverb,3,6
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",mehr,adverb,4,6
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",natürlich,adverb,9,4
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",noch,adverb,4,16
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",nur,adverb,3,16
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",schon,adverb,5,14
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",sehr,adverb,4,17
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",selbst,adverb,6,5
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",so,adverb,2,19
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",viel,adverb,4,7
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",vielleicht,adverb,10,5
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",wie,adverb,3,14
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",wieder,adverb,6,4
+"»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",wirklich,adverb,8,5
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Abhängigkeit,noun,12,4
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Ausdruck,noun,8,5
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Begriff,noun,7,4
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Bewegung,noun,8,7
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Beziehung,noun,9,8
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Demokratie,noun,10,14
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Ding,noun,4,4
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Dynamik,noun,7,4
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Einsiedler,noun,10,4
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Entfremdung,noun,11,23
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Entwicklung,noun,11,4
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Erfahrung,noun,9,6
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Form,noun,4,9
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Frage,noun,5,27
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Freiheit,noun,8,61
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Gefühl,noun,6,9
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Gemeinschaft,noun,12,4
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Gesellschaft,noun,12,13
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Identität,noun,9,4
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Impuls,noun,6,6
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Institution,noun,11,8
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Kapitalismus,noun,12,8
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Konvention,noun,10,4
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Krise,noun,5,8
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Leben,noun,5,9
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Lebensform,noun,10,4
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Lösung,noun,6,4
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Mensch,noun,6,29
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Moment,noun,6,4
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Möglichkeit,noun,11,7
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Norm,noun,4,4
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Ordnung,noun,7,7
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Reaktion,noun,8,4
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Reset,noun,5,5
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Selbstbestimmung,noun,16,4
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Sinn,noun,4,6
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Solidarität,noun,11,8
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",System,noun,6,5
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Ursache,noun,7,5
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Verhältnis,noun,10,11
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Voraussetzung,noun,13,5
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Vorstellung,noun,11,11
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Welt,noun,4,13
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Wunsch,noun,6,7
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Zeit,noun,4,6
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",Zwang,noun,5,8
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",aneignen,verb,8,4
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",bedeuten,verb,8,4
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",bleiben,verb,7,4
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",denken,verb,6,5
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",dürfen,verb,6,5
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",entscheiden,verb,11,8
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",entstehen,verb,9,14
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",erklären,verb,8,5
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",ermöglichen,verb,11,4
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",finden,verb,6,5
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",folgen,verb,6,4
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",fühlen,verb,6,8
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",geben,verb,5,20
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",gehen,verb,5,13
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",gelten,verb,6,5
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",geraten,verb,7,4
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",gestalten,verb,9,5
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",halten,verb,6,5
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",handeln,verb,7,5
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",heißen,verb,6,5
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",hängen,verb,6,5
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",kommen,verb,6,9
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",leben,verb,5,11
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",liegen,verb,6,7
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",machen,verb,6,13
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",möchten,verb,7,5
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",müssen,verb,6,12
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",nehmen,verb,6,6
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",sagen,verb,5,14
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",schreiben,verb,9,4
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",sollen,verb,6,7
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",stellen,verb,7,5
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",tun,verb,3,7
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",verstehen,verb,9,8
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",werden,verb,6,40
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",wollen,verb,6,8
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",zurückkehren,verb,12,6
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",demokratisch,adjective,12,10
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",eigen,adjective,5,15
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",einfach,adjective,7,5
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",gelingend,adjective,9,4
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",gemeinsam,adjective,9,5
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",gesellschaftlich,adjective,16,11
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",individuell,adjective,11,4
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",kollektiv,adjective,9,4
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",radikal,adjective,7,4
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",real,adjective,4,4
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",sozial,adjective,6,15
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",verschieden,adjective,11,5
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",zentral,adjective,7,4
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",aber,adverb,4,10
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",also,adverb,4,12
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",anders,adverb,6,4
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",auch,adverb,4,39
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",da,adverb,2,10
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",dadurch,adverb,7,5
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",dann,adverb,4,12
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",darauf,adverb,6,6
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",darin,adverb,5,4
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",deshalb,adverb,7,9
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",dort,adverb,4,5
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",eigen,adverb,5,5
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",einfach,adverb,7,13
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",erst,adverb,4,4
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",etwa,adverb,4,6
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",frei,adverb,4,17
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",gar,adverb,3,7
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",gemeinsam,adverb,9,7
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",genau,adverb,5,4
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",gut,adverb,3,7
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",heute,adverb,5,4
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",hier,adverb,4,5
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",häufig,adverb,6,5
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",immer,adverb,5,13
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",ja,adverb,2,9
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",jetzt,adverb,5,13
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",mal,adverb,3,7
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",mehr,adverb,4,8
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",natürlich,adverb,9,7
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",noch,adverb,4,11
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",nur,adverb,3,31
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",oft,adverb,3,10
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",problematisch,adverb,13,4
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",schon,adverb,5,12
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",sehr,adverb,4,5
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",selbst,adverb,6,13
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",so,adverb,2,16
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",stark,adverb,5,4
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",unfrei,adverb,6,5
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",vielleicht,adverb,10,9
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",wie,adverb,3,9
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",wieder,adverb,6,10
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",wirklich,adverb,8,7
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",zusammen,adverb,8,4
+"»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",überhaupt,adverb,9,10
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Akteur,noun,6,4
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Art,noun,3,5
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Beispiel,noun,8,5
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Bevölkerung,noun,11,9
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Buch,noun,4,6
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Demokratie,noun,10,11
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Einstellung,noun,11,4
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Entwicklung,noun,11,4
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Erfahrung,noun,9,5
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Frage,noun,5,13
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Frau,noun,4,11
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Ganze,noun,5,4
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Generation,noun,10,4
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Gesellschaft,noun,12,18
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Grenze,noun,6,6
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Jahr,noun,4,4
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Kind,noun,4,7
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Konflikt,noun,8,6
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Land,noun,4,7
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Leute,noun,5,36
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Liberalisierung,noun,15,8
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Mann,noun,4,12
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Mehrheit,noun,8,4
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Meinung,noun,7,5
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Mensch,noun,6,14
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Migration,noun,9,11
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Mittelschicht,noun,13,6
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Modell,noun,6,7
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Möglichkeit,noun,11,4
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Orientierung,noun,12,4
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Partei,noun,6,11
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Person,noun,6,4
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Platz,noun,5,4
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Polarisierung,noun,13,6
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Position,noun,8,5
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Projekt,noun,7,4
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Prozent,noun,7,21
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Staat,noun,5,9
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Studie,noun,6,4
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Teil,noun,4,6
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Thema,noun,5,8
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Trend,noun,5,6
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Umfrage,noun,7,4
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Veränderung,noun,11,7
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Welt,noun,4,9
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",Wert,noun,4,5
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",bleiben,verb,7,4
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",denken,verb,6,8
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",entwickeln,verb,10,4
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",finden,verb,6,7
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",fragen,verb,6,10
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",geben,verb,5,44
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",gehen,verb,5,13
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",glauben,verb,7,7
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",halten,verb,6,7
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",heißen,verb,6,6
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",kommen,verb,6,9
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",leben,verb,5,4
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",machen,verb,6,4
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",müssen,verb,6,8
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",nehmen,verb,6,6
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",nennen,verb,6,4
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",passieren,verb,9,4
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",sagen,verb,5,21
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",sehen,verb,5,18
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",sollen,verb,6,10
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",sprechen,verb,8,5
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",verändern,verb,9,6
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",werden,verb,6,65
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",wählen,verb,6,8
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",zeigen,verb,6,4
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",anderer,adjective,7,16
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",autoritär,adjective,9,6
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",bestimmt,adjective,8,14
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",demokratisch,adjective,12,4
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",eigen,adjective,5,4
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",gesellschaftlich,adjective,16,8
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",groß,adjective,4,9
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",jung,adjective,4,13
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",kulturell,adjective,9,9
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",liberal,adjective,7,7
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",politisch,adjective,9,20
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",rechtsextrem,adjective,12,4
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",sogenannter,adjective,11,7
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",staatlich,adjective,9,4
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",stark,adjective,5,5
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",total,adjective,5,4
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",öffentlich,adjective,10,4
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",ökonomisch,adjective,10,5
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",aber,adverb,4,10
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",also,adverb,4,8
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",auch,adverb,4,44
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",da,adverb,2,23
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",dabei,adverb,5,4
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",dann,adverb,4,19
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",dazu,adverb,4,7
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",eher,adverb,4,4
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",eigentlich,adverb,10,4
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",ganz,adverb,4,9
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",gar,adverb,3,6
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",genau,adverb,5,5
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",gerade,adverb,6,4
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",groß,adverb,4,4
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",gut,adverb,3,10
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",heute,adverb,5,9
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",immer,adverb,5,15
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",ja,adverb,2,5
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",jetzt,adverb,5,11
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",kaum,adverb,4,4
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",konservativ,adverb,11,16
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",mal,adverb,3,9
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",mehr,adverb,4,14
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",natürlich,adverb,9,8
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",noch,adverb,4,17
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",nur,adverb,3,13
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",schon,adverb,5,11
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",sehr,adverb,4,8
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",so,adverb,2,19
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",stark,adverb,5,11
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",trotzdem,adverb,8,4
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",viel,adverb,4,4
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",vielleicht,adverb,10,5
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",wie,adverb,3,7
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",wieder,adverb,6,6
+"»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",ökonomisch,adverb,10,4

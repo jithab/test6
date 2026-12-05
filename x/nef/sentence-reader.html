@@ -17,6 +17,9 @@
     .sentence-card { background:var(--card); border:1px solid var(--line); border-radius:18px; box-shadow:0 12px 36px #2936270d; }
     .sentence-card { padding:clamp(22px,5vw,38px); margin-bottom:22px; }
     .sentence { margin:0; font:clamp(1.3rem,3vw,1.75rem)/1.7 Georgia,serif; }
+    .sentence[role="link"] { cursor:pointer; }
+    .sentence[role="link"]:focus-visible { outline:3px solid #8eaa94; outline-offset:5px; border-radius:4px; }
+    .english-sentence { margin:16px 0 0; color:var(--muted); font-size:1.08rem; line-height:1.7; }
     h2 { font-size:1.15rem; margin:24px 0 12px; }
     .words { margin:0; padding:12px 18px 12px 2.2em; background:var(--card); border:1px solid var(--line); border-radius:14px; }
     .word-card { padding:4px 0; }
@@ -32,18 +35,21 @@
     .error { padding:16px; color:#8b2525; background:#fde4e1; border-radius:12px; }
     .load-data { margin-top:10px; background:var(--accent); color:white; }
   </style>
-  <script src="sentence-reader.js?v=20261205-2" defer></script>
+  <script src="sentence-reader.js?v=20261205-6" defer></script>
 </head>
 <body>
   <main>
     <p id="articleInfo" class="article-info"></p>
     <p id="position" class="position"></p>
-    <article class="sentence-card"><p id="sentence" class="sentence"></p></article>
+    <article class="sentence-card">
+      <p id="sentence" class="sentence" role="link" tabindex="0" aria-label="Open this German sentence in ChatGPT"></p>
+      <p id="englishSentence" class="english-sentence"></p>
+    </article>
     <section>
       <ul id="words" class="words"></ul>
     </section>
     <p id="error" class="error" hidden></p>
-    <button id="chooseDataFile" class="load-data" type="button" hidden>Choose vocab-quiz-data.json</button>
+    <button id="chooseDataFile" class="load-data" type="button" hidden>Choose an article JSON file</button>
     <input id="dataFile" type="file" accept=".json,application/json" hidden>
   </main>
   <nav class="controls" aria-label="Sentence navigation">

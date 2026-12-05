@@ -26,9 +26,6 @@
     .article-word-meaning { margin:5px 0 0; color:var(--muted); }
     .article-word-ipa { margin:2px 0 0; color:var(--ink); font-family:ui-monospace,monospace; font-size:.9rem; }
     .article-body { flex:none; overflow:visible; width:min(100%,880px); margin:0 auto; padding:20px clamp(18px,4vw,42px); }
-    .article-controls { flex:none; display:flex; gap:0; width:100%; padding:0 0 max(0px, env(safe-area-inset-bottom)); border-top:1px solid var(--line); background:var(--card); }
-    .article-controls button { flex:1 1 0; min-width:0; min-height:58px; border-radius:0; }
-    .article-controls button + button { border-left:1px solid var(--line); }
     .article-paragraph mark.active { background:#f8c94f; box-shadow:0 0 0 2px #d49e1d66; }
     .related-sentences { margin:0; padding:8px 0 24px 1.4em; font-family:Georgia,serif; font-size:1.08rem; line-height:1.8; }
     .related-sentences li { padding:0 0 .9em .2em; }
@@ -65,7 +62,7 @@
     [hidden] { display:none !important; }
     @media (prefers-reduced-motion:reduce) { *,*::before,*::after { transition:none !important; } }
   </style>
-  <script src="vocab-quiz.js?v=20261205-2" defer></script>
+  <script src="vocab-quiz.js?v=20261205-5" defer></script>
 </head>
 <body>
   <main>
@@ -82,7 +79,7 @@
       <h2 id="doneTitle">Quiz complete</h2>
       <p id="result"></p>
       <button id="restartButton" class="primary" type="button">Start again</button>
-      <button id="chooseDataFile" class="secondary" type="button" hidden>Choose vocab-quiz-data.json</button>
+      <button id="chooseDataFile" class="secondary" type="button" hidden>Choose an article JSON file</button>
       <input id="dataFile" type="file" accept=".json,application/json" hidden>
     </section>
   </main>
@@ -91,9 +88,6 @@
     <section class="article-sheet">
       <header class="article-head"><h2 id="articleWord" class="article-title"></h2><p id="articleWordMeaning" class="article-word-meaning"></p><p id="articleWordIpa" class="article-word-ipa"></p></header>
       <div id="articleBody" class="article-body"></div>
-      <div class="article-controls">
-        <button id="closeArticleButton" class="primary" type="button">Close</button>
-      </div>
     </section>
   </div>
 </body>

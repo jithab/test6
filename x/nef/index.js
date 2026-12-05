@@ -1,4 +1,4 @@
-const articlesUrl = new URL("articles.json?v=20261205-4", document.currentScript.src);
+const articlesUrl = new URL("json/articles.json?v=20261205-5", document.currentScript.src);
 const articleList = document.getElementById("articleList");
 const errorNode = document.getElementById("error");
 
@@ -29,7 +29,7 @@ async function loadArticles() {
     }
     if (!articleList.children.length) throw new Error("No articles are listed");
   } catch (error) {
-    errorNode.textContent = "Could not load articles.json. Check that the article catalog is served with this page.";
+    errorNode.textContent = "Could not load json/articles.json. Check that the article catalog is served with this page.";
     errorNode.hidden = false;
     console.error("Article list load failed:", articlesUrl.href, error);
   }

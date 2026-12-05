@@ -1,0 +1,28 @@
+{
+  "articles": [
+    {
+      "title": "Nur eine Frage: Leben wir in einer Simulation, Catrin Misselhorn?",
+      "data": "json/vocab-quiz-data.json"
+    },
+    {
+      "title": "»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",
+      "data": "json/sapolsky-quiz-data.json"
+    },
+    {
+      "title": "»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",
+      "data": "json/erben-quiz-data.json"
+    },
+    {
+      "title": "»Nur eine Frage«: Darf Medizin alles, was sie kann, Alena Buyx?",
+      "data": "json/medizin-quiz-data.json"
+    },
+    {
+      "title": "»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",
+      "data": "json/freiheit-quiz-data.json"
+    },
+    {
+      "title": "»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",
+      "data": "json/konservativer-quiz-data.json"
+    }
+  ]
+}

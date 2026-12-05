@@ -1,7 +1,7 @@
 let allEntries = [];
 let articleSentences = [];
 const queryParams = new URLSearchParams(window.location.search);
-const requestedDataPath = queryParams.get("data") || queryParams.get("json") || "vocab-quiz-data.json";
+const requestedDataPath = queryParams.get("data") || queryParams.get("json") || "json/vocab-quiz-data.json";
 let quizDataUrl;
 function resolveQuizDataUrl() {
   const url = new URL(requestedDataPath, window.location.href);
@@ -19,6 +19,9 @@ let locked = false;
 let timer = null;
 let correct = 0;
 let wrong = 0;
+let resumeCurrentId = null;
+let progressStorageKey = null;
+let articleHistoryStateActive = false;
 
 const $ = (id) => document.getElementById(id);
 const card = $("quizCard");
@@ -47,10 +50,53 @@ function shuffle(items) {
   return result;
 }
 
+function entryId(entry) {
+  return `${entry.group}\u0000${entry.word}`;
+}
+
+function saveProgress() {
+  if (!progressStorageKey || !allEntries.length) return;
+  try {
+    localStorage.setItem(progressStorageKey, JSON.stringify({
+      version: 1,
+      remaining: remaining.map(entryId),
+      current: current ? entryId(current) : null,
+      previous: previousWord ? entryId(previousWord) : null,
+      correct,
+      wrong,
+    }));
+  } catch (error) {
+    console.warn("Quiz progress could not be saved:", error);
+  }
+}
+
+function restoreProgress() {
+  if (!progressStorageKey) return false;
+  try {
+    const saved = JSON.parse(localStorage.getItem(progressStorageKey) || "null");
+    if (!saved || saved.version !== 1 || !Array.isArray(saved.remaining)) return false;
+    const byId = new Map(allEntries.map((entry) => [entryId(entry), entry]));
+    remaining = saved.remaining.map((id) => byId.get(id)).filter(Boolean);
+    previousWord = byId.get(saved.previous) || null;
+    resumeCurrentId = saved.current || null;
+    correct = Number.isInteger(saved.correct) && saved.correct >= 0 ? saved.correct : 0;
+    wrong = Number.isInteger(saved.wrong) && saved.wrong >= 0 ? saved.wrong : 0;
+    done.hidden = true;
+    card.hidden = false;
+    showCurrent();
+    return true;
+  } catch (error) {
+    console.warn("Saved quiz progress could not be restored:", error);
+    return false;
+  }
+}
+
 function startQuiz() {
   clearTimeout(timer);
   remaining = shuffle(allEntries);
+  current = null;
   previousWord = null;
+  resumeCurrentId = null;
   correct = 0;
   wrong = 0;
   done.hidden = true;
@@ -62,9 +108,11 @@ function showCurrent() {
   clearTimeout(timer);
   locked = false;
   if (!remaining.length) return finishQuiz();
+  const resumeCurrent = remaining.find((item) => entryId(item) === resumeCurrentId);
+  resumeCurrentId = null;
   const eligible = remaining.filter((item) => item !== previousWord);
   const pool = eligible.length ? eligible : remaining;
-  current = pool[Math.floor(Math.random() * pool.length)];
+  current = resumeCurrent || pool[Math.floor(Math.random() * pool.length)];
   wordNode.textContent = current.word;
   updateScore();
   optionsNode.hidden = false;
@@ -117,6 +165,7 @@ function choose(button, isCorrect) {
 
 function updateScore() {
   scoreNode.textContent = `Score: ${correct}. Remaining: ${remaining.length}`;
+  saveProgress();
 }
 
 function openArticle() {
@@ -133,7 +182,7 @@ function openArticle() {
     const sentence = document.createElement("span");
     sentence.className = "relevant-sentence";
     sentence.dataset.sentenceIndex = String(sentenceIndex);
-    sentence.textContent = articleSentences[sentenceIndex];
+    sentence.textContent = articleSentences[sentenceIndex].de;
     sentence.setAttribute("role", "link");
     sentence.tabIndex = 0;
     sentence.setAttribute("aria-label", "Open this sentence in ChatGPT");
@@ -142,7 +191,9 @@ function openArticle() {
   }
   articleBody.append(list);
   articleModal.hidden = false;
-  $("closeArticleButton").focus();
+  history.pushState({ ...(history.state || {}), vocabQuizArticlePopup: true }, "");
+  articleHistoryStateActive = true;
+  articleBody.querySelector(".relevant-sentence")?.focus();
 }
 
 function openChatGPTWithSentence(sentence) {
@@ -152,9 +203,12 @@ function openChatGPTWithSentence(sentence) {
   window.open(url.toString(), "_blank", "noopener,noreferrer");
 }
 
-function closeArticle() {
+function closeArticle(fromHistory = false) {
+  if (articleModal.hidden) return;
   articleModal.hidden = true;
   document.title = originalDocumentTitle;
+  if (articleHistoryStateActive && !fromHistory) history.back();
+  articleHistoryStateActive = false;
   wordNode.focus();
 }
 
@@ -168,6 +222,7 @@ function finishQuiz() {
   card.hidden = true;
   done.hidden = false;
   $("result").textContent = `Correct: ${correct} · Incorrect: ${wrong}`;
+  saveProgress();
 }
 
 $("restartButton").addEventListener("click", startQuiz);
@@ -178,7 +233,6 @@ wordNode.addEventListener("keydown", (event) => {
     openArticle();
   }
 });
-$("closeArticleButton").addEventListener("click", closeArticle);
 articleModal.addEventListener("click", (event) => {
   if (event.target === articleModal) closeArticle();
 });
@@ -196,23 +250,28 @@ articleBody.addEventListener("keydown", (event) => {
 document.addEventListener("keydown", (event) => {
   if (event.key === "Escape" && !articleModal.hidden) closeArticle();
 });
+window.addEventListener("popstate", () => {
+  if (!articleModal.hidden) closeArticle(true);
+});
 function applyQuizData(data) {
-  if (!Array.isArray(data.entries) || !Array.isArray(data.articleSentences) || typeof data.title !== "string") {
+  if (!Array.isArray(data.entries) || !Array.isArray(data.articleSentences) || !data.articleSentences.every((sentence) => sentence && typeof sentence.de === "string" && typeof sentence.en === "string") || typeof data.title !== "string") {
     throw new Error("Quiz data has an unexpected format");
   }
   articleInfoNode.textContent = data.title;
   allEntries = data.entries;
   articleSentences = data.articleSentences;
+  const dataPath = quizDataUrl?.pathname || new URL(requestedDataPath, window.location.href).pathname;
+  progressStorageKey = `german-vocab-quiz:${dataPath}`;
   $("restartButton").hidden = false;
   $("chooseDataFile").hidden = true;
-  startQuiz();
+  if (!restoreProgress()) startQuiz();
 }
 
 function showDataFilePicker() {
   card.hidden = true;
   done.hidden = false;
   $("doneTitle").textContent = "Quiz data not loaded";
-  $("result").textContent = "Choose vocab-quiz-data.json to start the quiz.";
+  $("result").textContent = "Choose a quiz data JSON file from the json folder.";
   $("restartButton").hidden = true;
   $("chooseDataFile").hidden = false;
 }
@@ -225,7 +284,7 @@ $("dataFile").addEventListener("change", async (event) => {
     applyQuizData(JSON.parse(await file.text()));
   } catch (error) {
     $("doneTitle").textContent = "Could not read quiz data";
-    $("result").textContent = "Choose the vocab-quiz-data.json file from this folder.";
+    $("result").textContent = "Choose a quiz data JSON file from the json folder.";
     $("chooseDataFile").hidden = false;
   }
 });
