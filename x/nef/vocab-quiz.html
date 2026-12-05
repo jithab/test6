@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <title>German Word Quiz</title>
+  <style>
+    :root { color-scheme: light; --ink:#20251f; --muted:#687168; --paper:#f5f4ee; --card:#fffefa; --line:#dedfd5; --green:#187a4b; --green-bg:#dff4e8; --red:#b43434; --red-bg:#fde4e1; --accent:#3a624d; }
+    * { box-sizing:border-box; }
+    body { margin:0; min-height:100vh; background:var(--paper); color:var(--ink); font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; display:grid; place-items:center; padding:28px 16px; }
+    main { width:min(100%,660px); }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:22px; padding:clamp(22px,5vw,38px); box-shadow:0 16px 48px #29362710; }
+    #quizCard { position:fixed; z-index:5; left:50%; bottom:0; transform:translateX(-50%); width:min(calc(100% - 24px),660px); max-height:calc(100dvh - 12px); overflow-y:auto; border-radius:22px 22px 0 0; padding-bottom:max(22px,env(safe-area-inset-bottom)); }
+    .meta { display:flex; align-items:center; justify-content:flex-end; gap:18px; color:var(--muted); font-size:.9rem; }
+    .article-info { margin:0 0 16px; color:var(--muted); font-size:.95rem; font-weight:400; }
+    .score { color:var(--accent); font-weight:750; }
+    .word-trigger { cursor:pointer; text-decoration:underline; text-decoration-color:#c5d0c3; text-decoration-thickness:2px; text-underline-offset:6px; }
+    .word-trigger:focus-visible { outline:3px solid #8eaa94; outline-offset:6px; border-radius:4px; }
+    .article-modal { position:absolute; top:0; left:0; right:0; z-index:10; min-height:100vh; background:#20251fd9; padding:0; }
+    .article-sheet { width:100%; min-height:100vh; background:var(--card); display:flex; flex-direction:column; overflow:visible; }
+    .article-head { flex:none; padding:18px clamp(18px,4vw,42px); border-bottom:1px solid var(--line); text-align:center; }
+    .article-title { margin:0; font-size:clamp(1.4rem,4vw,2rem); }
+    .article-word-meaning { margin:5px 0 0; color:var(--muted); }
+    .article-word-ipa { margin:2px 0 0; color:var(--ink); font-family:ui-monospace,monospace; font-size:.9rem; }
+    .article-body { flex:none; overflow:visible; width:min(100%,880px); margin:0 auto; padding:20px clamp(18px,4vw,42px); }
+    .article-controls { flex:none; display:flex; gap:0; width:100%; padding:0 0 max(0px, env(safe-area-inset-bottom)); border-top:1px solid var(--line); background:var(--card); }
+    .article-controls button { flex:1 1 0; min-width:0; min-height:58px; border-radius:0; }
+    .article-controls button + button { border-left:1px solid var(--line); }
+    .article-paragraph mark.active { background:#f8c94f; box-shadow:0 0 0 2px #d49e1d66; }
+    .related-sentences { margin:0; padding:8px 0 24px 1.4em; font-family:Georgia,serif; font-size:1.08rem; line-height:1.8; }
+    .related-sentences li { padding:0 0 .9em .2em; }
+    .related-sentences li::marker { color:var(--accent); }
+    .related-sentences .relevant-sentence { cursor:pointer; }
+    .related-sentences .relevant-sentence:focus-visible { outline:2px solid #294c39; outline-offset:2px; }
+    .article-paragraph mark { color:inherit; background:#ffe58a; border-radius:3px; padding:1px 2px; cursor:pointer; }
+    .article-paragraph mark:hover { background:#f8c94f; }
+    .article-paragraph mark:focus-visible { outline:2px solid #294c39; outline-offset:2px; }
+    .tag { border:1px solid #cfd8cc; background:#f0f5ed; color:#355a43; border-radius:99px; padding:4px 11px; font-size:.78rem; font-weight:700; }
+    h2 { font-size:clamp(2.2rem,9vw,4rem); line-height:1.05; letter-spacing:-.04em; margin:28px 0 24px; overflow-wrap:anywhere; }
+    .choices { display:grid; gap:12px; }
+    button { font:inherit; cursor:pointer; }
+    .choice { text-align:left; min-height:60px; padding:14px 17px; border-radius:13px; border:1px solid var(--line); background:#fff; color:var(--ink); transition:transform .12s ease, border-color .12s ease, background .12s ease; }
+    .quiz-drag-handle { width:48px; height:7px; margin:-8px auto 18px; border-radius:99px; background:#d3d7cc; cursor:ns-resize; touch-action:none; user-select:none; }
+    #quizCard.dragging { box-shadow:0 20px 55px #20251f33; }
+    #quizCard.align-right #word, #quizCard.align-right .choice { text-align:right; }
+    #quizCard.align-left #word, #quizCard.align-left .choice { text-align:left; }
+    .choice:hover:not(:disabled) { border-color:#8eaa94; transform:translateY(-1px); }
+    .choice:disabled { cursor:default; }
+    .choice.correct { border-color:#7fc59d; background:var(--green-bg); color:#145b39; }
+    .choice.revealed { border-color:#e0bd4d; background:#fff0ad; color:#654e00; }
+    .choice.wrong { border-color:#e4a19c; background:var(--red-bg); color:#8b2525; }
+    .primary,.secondary { border:0; border-radius:11px; padding:11px 17px; font-weight:700; }
+    .primary { background:var(--accent); color:white; }
+    .primary:hover { background:#294c39; }
+    .secondary { background:#eceee7; color:var(--ink); }
+    .secondary:hover { background:#e1e4da; }
+    .feedback { min-height:24px; margin:14px 0 0; color:var(--muted); }
+    .meaning strong { color:#294c39; }
+    .done { text-align:center; }
+    .done h2 { font-size:2rem; margin:0 0 12px; }
+    .done p { color:var(--muted); }
+    [hidden] { display:none !important; }
+    @media (prefers-reduced-motion:reduce) { *,*::before,*::after { transition:none !important; } }
+  </style>
+  <script src="vocab-quiz.js?v=20261205-2" defer></script>
+</head>
+<body>
+  <main>
+    <p id="articleInfo" class="article-info"></p>
+
+    <section id="quizCard" class="card" aria-live="polite">
+      <div id="quizDragHandle" class="quiz-drag-handle" role="separator" aria-label="Drag quiz card up or down" tabindex="0"></div>
+      <div class="meta"><span id="score" class="score">Score: 0. Remaining: 0</span></div>
+      <h2 id="word" class="word-trigger" role="button" tabindex="0" title="Click to view this word in the article"></h2>
+      <div id="options" class="choices"></div>
+    </section>
+
+    <section id="doneCard" class="card done" hidden>
+      <h2 id="doneTitle">Quiz complete</h2>
+      <p id="result"></p>
+      <button id="restartButton" class="primary" type="button">Start again</button>
+      <button id="chooseDataFile" class="secondary" type="button" hidden>Choose vocab-quiz-data.json</button>
+      <input id="dataFile" type="file" accept=".json,application/json" hidden>
+    </section>
+  </main>
+
+  <div id="articleModal" class="article-modal" role="dialog" aria-modal="true" aria-labelledby="articleWord" hidden>
+    <section class="article-sheet">
+      <header class="article-head"><h2 id="articleWord" class="article-title"></h2><p id="articleWordMeaning" class="article-word-meaning"></p><p id="articleWordIpa" class="article-word-ipa"></p></header>
+      <div id="articleBody" class="article-body"></div>
+      <div class="article-controls">
+        <button id="closeArticleButton" class="primary" type="button">Close</button>
+      </div>
+    </section>
+  </div>
+</body>
+</html>

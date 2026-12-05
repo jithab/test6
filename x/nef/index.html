@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <title>German Word Quiz</title>
+  <style>
+    :root { color-scheme:light; --ink:#20251f; --muted:#687168; --paper:#f5f4ee; --card:#fffefa; --line:#dedfd5; --accent:#3a624d; }
+    * { box-sizing:border-box; }
+    body { margin:0; min-height:100vh; background:var(--paper); color:var(--ink); font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; padding:32px 16px; }
+    main { width:min(100%,760px); margin:0 auto; }
+    h1 { margin:0 0 8px; font-size:clamp(1.8rem,5vw,2.5rem); letter-spacing:-.035em; }
+    .intro { margin:0 0 24px; color:var(--muted); }
+    .articles { margin:0; padding:0; list-style:none; display:grid; gap:12px; }
+    .articles li { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:16px 20px; border:1px solid var(--line); border-radius:15px; background:var(--card); }
+    .article-title { font-weight:600; }
+    .article-actions { display:flex; gap:8px; }
+    .article-actions a { padding:8px 12px; border-radius:9px; color:var(--accent); text-decoration:none; font-weight:700; }
+    .article-actions a:hover { background:#eef3eb; }
+    .error { padding:14px 16px; border-radius:12px; background:#fde4e1; color:#8b2525; }
+  </style>
+  <script src="index.js?v=20261205-3" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Choose an article</h1>
+    <p class="intro">Select an article to start its vocabulary quiz.</p>
+    <ul id="articleList" class="articles"></ul>
+    <p id="error" class="error" hidden></p>
+  </main>
+</body>
+</html>
