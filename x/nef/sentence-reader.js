@@ -5,18 +5,16 @@ if (quizDataUrl.origin !== window.location.origin || !quizDataUrl.pathname.toLow
   throw new Error("The data parameter must point to a same-origin JSON file");
 }
 quizDataUrl.searchParams.set("v", "20261205-5");
+const articleTitleNode = document.getElementById("articleTitle");
 const positionNode = document.getElementById("position");
-const articleInfoNode = document.getElementById("articleInfo");
 const sentenceNode = document.getElementById("sentence");
 const englishSentenceNode = document.getElementById("englishSentence");
-const wordsNode = document.getElementById("words");
 const errorNode = document.getElementById("error");
 const previousButton = document.getElementById("previousButton");
 const nextButton = document.getElementById("nextButton");
 const chooseDataFileButton = document.getElementById("chooseDataFile");
 const dataFileInput = document.getElementById("dataFile");
 let sentences = [];
-let entries = [];
 let sentenceIndex = 0;
 
 function renderSentence() {
@@ -24,30 +22,6 @@ function renderSentence() {
   positionNode.textContent = `${sentenceIndex + 1} / ${sentences.length}`;
   sentenceNode.textContent = sentence.de;
   englishSentenceNode.textContent = sentence.en;
-  wordsNode.replaceChildren();
-  const related = entries.filter((entry) => entry.sentences.includes(sentenceIndex));
-  if (!related.length) {
-    const empty = document.createElement("li");
-    empty.className = "empty";
-    empty.textContent = "No vocabulary entries for this sentence.";
-    wordsNode.append(empty);
-  } else {
-    for (const entry of related) {
-      const card = document.createElement("li");
-      card.className = "word-card";
-      const word = document.createElement("strong");
-      word.className = "word";
-      word.textContent = entry.word;
-      const ipa = document.createElement("span");
-      ipa.className = "ipa";
-      ipa.textContent = entry.ipa;
-      const meaning = document.createElement("span");
-      meaning.className = "meaning";
-      meaning.textContent = entry.meaning;
-      card.append(word, ipa, meaning);
-      wordsNode.append(card);
-    }
-  }
   previousButton.disabled = sentenceIndex === 0;
   nextButton.disabled = sentenceIndex === sentences.length - 1;
 }
@@ -88,12 +62,11 @@ document.addEventListener("keydown", (event) => {
 });
 
 function applyData(data) {
-  if (!Array.isArray(data.articleSentences) || !data.articleSentences.length || !data.articleSentences.every((sentence) => sentence && typeof sentence.de === "string" && typeof sentence.en === "string") || !Array.isArray(data.entries) || typeof data.title !== "string") {
+  if (!Array.isArray(data.articleSentences) || !data.articleSentences.length || !data.articleSentences.every((sentence) => sentence && typeof sentence.de === "string" && typeof sentence.en === "string") || typeof data.title !== "string") {
     throw new Error("Unexpected quiz data format");
   }
-  articleInfoNode.textContent = data.title;
+  articleTitleNode.textContent = data.title;
   sentences = data.articleSentences;
-  entries = data.entries;
   errorNode.hidden = true;
   chooseDataFileButton.hidden = true;
   renderSentence();
@@ -124,7 +97,6 @@ async function loadData() {
     chooseDataFileButton.hidden = false;
     sentenceNode.textContent = "";
     englishSentenceNode.textContent = "";
-    wordsNode.replaceChildren();
     previousButton.disabled = true;
     nextButton.disabled = true;
   }

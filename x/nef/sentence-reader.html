@@ -10,51 +10,41 @@
   <style>
     :root { color-scheme:light; --ink:#20251f; --muted:#687168; --paper:#f5f4ee; --card:#fffefa; --line:#dedfd5; --accent:#3a624d; }
     * { box-sizing:border-box; }
-    body { margin:0; min-height:100vh; background:var(--paper); color:var(--ink); font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; padding:28px 16px 96px; }
+    body { margin:0; min-height:100vh; background:var(--paper); color:var(--ink); font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; padding:28px 16px 140px; }
     main { width:min(100%,820px); margin:0 auto; }
-    .article-info { margin:0 0 16px; color:var(--muted); font-size:.95rem; font-weight:400; }
-    .position { color:var(--muted); font-size:.92rem; margin:0 0 10px; }
-    .sentence-card { background:var(--card); border:1px solid var(--line); border-radius:18px; box-shadow:0 12px 36px #2936270d; }
-    .sentence-card { padding:clamp(22px,5vw,38px); margin-bottom:22px; }
-    .sentence { margin:0; font:clamp(1.3rem,3vw,1.75rem)/1.7 Georgia,serif; }
+    .article-info { margin:0 0 16px; color:#660; font-size:.6rem; font-weight:400; text-align:center; }
+    .position { display:inline; margin-left:.6em; color:#660; font-size:.6rem; }
+    .sentence-card, .translation-card { background:var(--card); border:1px solid var(--line); border-radius:18px; box-shadow:0 12px 36px #2936270d; padding:clamp(22px,5vw,38px); margin-bottom:14px; }
+    .sentence { margin:0; color:#00A; font:1rem/1.7 Georgia,serif; }
     .sentence[role="link"] { cursor:pointer; }
     .sentence[role="link"]:focus-visible { outline:3px solid #8eaa94; outline-offset:5px; border-radius:4px; }
-    .english-sentence { margin:16px 0 0; color:var(--muted); font-size:1.08rem; line-height:1.7; }
-    h2 { font-size:1.15rem; margin:24px 0 12px; }
-    .words { margin:0; padding:12px 18px 12px 2.2em; background:var(--card); border:1px solid var(--line); border-radius:14px; }
-    .word-card { padding:4px 0; }
-    .word { font-size:1.05rem; }
-    .ipa { margin-left:10px; font: .9rem/1.5 ui-monospace,SFMono-Regular,Menlo,monospace; }
-    .meaning { margin-left:12px; color:var(--ink); }
-    .empty { color:var(--muted); }
-    .controls { position:fixed; z-index:2; left:0; right:0; bottom:0; display:flex; gap:12px; padding:12px max(16px, calc((100vw - 820px)/2)) max(12px, env(safe-area-inset-bottom)); background:#f5f4eef2; border-top:1px solid var(--line); backdrop-filter:blur(10px); }
-    button { flex:1; min-height:48px; border:0; border-radius:11px; padding:10px 16px; font:inherit; font-weight:700; cursor:pointer; }
-    .previous { background:#e8eae2; color:var(--ink); }
-    .next { background:var(--accent); color:white; }
+    .english-sentence { margin:0; color:var(--ink); font-size:.8rem; line-height:1.7; }
+    .controls { position:fixed; z-index:2; left:0; right:0; bottom:0; display:flex; flex-direction:column; gap:8px; padding:10px max(16px, calc((100vw - 820px)/2)) max(12px, env(safe-area-inset-bottom)); background:#f5f4eef2; backdrop-filter:blur(10px); }
+    .control-buttons { display:flex; gap:12px; }
+    button { flex:1; min-height:48px; border:1px solid var(--line); border-radius:11px; padding:10px 16px; font:inherit; font-weight:400; cursor:pointer; }
+    .previous, .next { background:#eceee7; color:var(--muted); }
     button:disabled { opacity:.45; cursor:default; }
     .error { padding:16px; color:#8b2525; background:#fde4e1; border-radius:12px; }
     .load-data { margin-top:10px; background:var(--accent); color:white; }
   </style>
-  <script src="sentence-reader.js?v=20261205-6" defer></script>
+  <script src="sentence-reader.js?v=20261206-1" defer></script>
 </head>
 <body>
   <main>
-    <p id="articleInfo" class="article-info"></p>
-    <p id="position" class="position"></p>
+    <p id="articleInfo" class="article-info"><span id="articleTitle"></span><span id="position" class="position"></span></p>
     <article class="sentence-card">
       <p id="sentence" class="sentence" role="link" tabindex="0" aria-label="Open this German sentence in ChatGPT"></p>
-      <p id="englishSentence" class="english-sentence"></p>
     </article>
-    <section>
-      <ul id="words" class="words"></ul>
-    </section>
+    <article class="translation-card"><p id="englishSentence" class="english-sentence"></p></article>
     <p id="error" class="error" hidden></p>
     <button id="chooseDataFile" class="load-data" type="button" hidden>Choose an article JSON file</button>
     <input id="dataFile" type="file" accept=".json,application/json" hidden>
   </main>
   <nav class="controls" aria-label="Sentence navigation">
-    <button id="previousButton" class="previous" type="button">Previous</button>
-    <button id="nextButton" class="next" type="button">Next</button>
+    <div class="control-buttons">
+      <button id="previousButton" class="previous" type="button">Previous</button>
+      <button id="nextButton" class="next" type="button">Next</button>
+    </div>
   </nav>
 </body>
 </html>
