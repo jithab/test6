@@ -6,9 +6,11 @@ if (quizDataUrl.origin !== window.location.origin || !quizDataUrl.pathname.toLow
 }
 quizDataUrl.searchParams.set("v", "20261205-5");
 const articleTitleNode = document.getElementById("articleTitle");
+const articleInfoNode = document.getElementById("articleInfo");
 const positionNode = document.getElementById("position");
 const sentenceNode = document.getElementById("sentence");
 const englishSentenceNode = document.getElementById("englishSentence");
+const translationRevealArea = document.getElementById("translationRevealArea");
 const errorNode = document.getElementById("error");
 const previousButton = document.getElementById("previousButton");
 const nextButton = document.getElementById("nextButton");
@@ -16,12 +18,45 @@ const chooseDataFileButton = document.getElementById("chooseDataFile");
 const dataFileInput = document.getElementById("dataFile");
 let sentences = [];
 let sentenceIndex = 0;
+let positionStorageKey = null;
+
+function saveSentenceIndex() {
+  if (!positionStorageKey) return;
+  try {
+    localStorage.setItem(positionStorageKey, String(sentenceIndex));
+  } catch (error) {
+    console.warn("Sentence reader position could not be saved:", error);
+  }
+}
+
+function toggleReveal(area, label) {
+  const concealed = area.classList.toggle("concealed");
+  area.setAttribute("aria-expanded", String(!concealed));
+  area.setAttribute("aria-label", `${concealed ? "Show" : "Hide"} ${label}`);
+}
+
+function enableReveal(area, label) {
+  area.addEventListener("click", () => toggleReveal(area, label));
+  area.addEventListener("keydown", (event) => {
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      toggleReveal(area, label);
+    }
+  });
+}
+
+enableReveal(articleInfoNode, "article title");
+enableReveal(translationRevealArea, "English translation");
 
 function renderSentence() {
   const sentence = sentences[sentenceIndex];
   positionNode.textContent = `${sentenceIndex + 1} / ${sentences.length}`;
   sentenceNode.textContent = sentence.de;
   englishSentenceNode.textContent = sentence.en;
+  translationRevealArea.classList.add("concealed");
+  translationRevealArea.setAttribute("aria-expanded", "false");
+  translationRevealArea.setAttribute("aria-label", "Show English translation");
+  saveSentenceIndex();
   previousButton.disabled = sentenceIndex === 0;
   nextButton.disabled = sentenceIndex === sentences.length - 1;
 }
@@ -67,6 +102,14 @@ function applyData(data) {
   }
   articleTitleNode.textContent = data.title;
   sentences = data.articleSentences;
+  positionStorageKey = `sentence-reader-position:${data.title}`;
+  try {
+    const savedIndex = Number.parseInt(localStorage.getItem(positionStorageKey), 10);
+    sentenceIndex = Number.isInteger(savedIndex) && savedIndex >= 0 && savedIndex < sentences.length ? savedIndex : 0;
+  } catch (error) {
+    sentenceIndex = 0;
+    console.warn("Sentence reader position could not be restored:", error);
+  }
   errorNode.hidden = true;
   chooseDataFileButton.hidden = true;
   renderSentence();
