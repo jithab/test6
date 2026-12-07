@@ -53,9 +53,6 @@ function renderSentence() {
   positionNode.textContent = `${sentenceIndex + 1} / ${sentences.length}`;
   sentenceNode.textContent = sentence.de;
   englishSentenceNode.textContent = sentence.en;
-  translationRevealArea.classList.add("concealed");
-  translationRevealArea.setAttribute("aria-expanded", "false");
-  translationRevealArea.setAttribute("aria-label", "Show English translation");
   saveSentenceIndex();
   previousButton.disabled = sentenceIndex === 0;
   nextButton.disabled = sentenceIndex === sentences.length - 1;
