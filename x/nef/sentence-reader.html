@@ -18,18 +18,18 @@
     .reveal-area:focus-visible { outline:2px solid #8eaa94; outline-offset:3px; }
     .reveal-area:focus:not(:focus-visible), .reveal-area:active { outline:none; box-shadow:none; background:#fff; }
     .article-info.concealed #articleTitle, .translation-card.concealed #englishSentence { visibility:hidden; }
-    .sentence-card, .translation-card { background:#fff; border:0; border-radius:0; box-shadow:none; padding:clamp(22px,5vw,38px); margin-bottom:14px; }
-    .sentence { margin:0; color:#252525; font:1.25rem/1.7 FranziskaWebPro,Georgia,Palatino,"Palatino Linotype",FreeSerif,serif; }
+    .sentence-card, .translation-card { background:#fff; border:0; border-radius:0; box-shadow:none; padding:8px; margin-bottom:14px; }
+    .sentence { display:none; margin:0; color:#252525; font:1.25rem/1.7 FranziskaWebPro,Georgia,Palatino,"Palatino Linotype",FreeSerif,serif; }
     .sentence[role="link"] { cursor:pointer; }
     .sentence[role="link"]:focus-visible { outline:3px solid #8eaa94; outline-offset:5px; border-radius:4px; }
     .sentence-vocabulary { margin-top:14px; }
-    .vocabulary-entry { margin:0 0 8px; color:#252525; font:1.25rem/1.7 FranziskaWebPro,Georgia,Palatino,"Palatino Linotype",FreeSerif,serif; }
-    .vocabulary-word { font-weight:600; }
-    .vocabulary-ipa { margin-left:.45em; }
-    .vocabulary-meaning { margin-left:.45em; }
-    .english-sentence { margin:0; color:var(--ink); font-size:1rem; line-height:1.7; }
+    .vocabulary-entry { margin:0px; color:#252525; font:1.1rem FranziskaWebPro,Georgia,Palatino,"Palatino Linotype",FreeSerif,serif; text-wrap: nowrap;}
+    .vocabulary-word { font-weight:bold; }
+    .vocabulary-ipa { margin-left:12px; }
+    .vocabulary-meaning { margin-left:12px; font:1rem ; color:#444}
+    .english-sentence { display:none;  margin:0; color:var(--ink); font-size:1rem; line-height:1.7; }
     .controls { position:fixed; z-index:2; left:0; right:0; bottom:0; display:flex; flex-direction:column; gap:8px; padding:10px max(16px, calc((100vw - 820px)/2)) max(12px, env(safe-area-inset-bottom)); background:#fff; }
-    .control-buttons { display:flex; gap:12px; }
+    .control-buttons { display:flex; gap:12px;}
     button { flex:1; min-height:48px; border:0; border-radius:0; padding:10px 16px; font:inherit; font-weight:400; cursor:pointer; background:#fff; }
     .control-buttons button { -webkit-tap-highlight-color:transparent; }
     .control-buttons button:focus:not(:focus-visible), .control-buttons button:active { outline:none; box-shadow:none; background:#fff; }
@@ -37,6 +37,31 @@
     button:disabled { opacity:.45; cursor:default; }
     .error { padding:16px; color:#8b2525; background:#fff; border-radius:0; }
     .load-data { margin-top:10px; background:#fff; color:var(--accent); }
+    .vocabulary-entry {
+  margin: 0px;
+  overflow-x: auto;
+  white-space: nowrap;
+  scrollbar-width: none;
+}
+html, body {
+  touch-action: manipulation; /* or 'none' */
+}
+html, body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden; /* or clip */
+}
+.vocabulary-entry::-webkit-scrollbar { display: none; }
+.vocabulary-ipa {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto,
+               "Noto Sans", "Lucida Sans Unicode", "Arial Unicode MS",
+               Arial, sans-serif;
+  font-style: normal;                     /* IPA doesn't want italics */
+  color: #AAA;
+}
+.vocabulary-entry { padding: .35rem .75rem; border-radius: 8px; }
+.vocabulary-entry:nth-child(odd) { background: #FFFFFF; }
+.vocabulary-entry:nth-child(even) { background: #FDFDFD; }
   </style>
   <script src="sentence-reader.js?v=20261210-2" defer></script>
 </head>

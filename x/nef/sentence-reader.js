@@ -175,5 +175,47 @@ async function loadData() {
     nextButton.disabled = true;
   }
 }
+(function () {
+  const stage = document.querySelector('main');
+  const nextBtn = document.getElementById('nextButton');
+  const prevBtn = document.getElementById('previousButton');
+
+  const MIN_DISTANCE = 50;    // px of horizontal travel required
+  const MAX_OFF_AXIS = 60;    // px of vertical travel allowed
+  const MAX_TIME = 800;       // ms — longer swipes get ignored (probably a drag/select)
+
+  let startX = 0, startY = 0, startT = 0, tracking = false;
+
+  stage.addEventListener('touchstart', (e) => {
+    if (e.touches.length !== 1) return;              // ignore pinch
+    if (e.target.closest('.sentence-vocabulary')) return; // let the row scroll
+
+    const t = e.touches[0];
+    startX = t.clientX;
+    startY = t.clientY;
+    startT = Date.now();
+    tracking = true;
+  }, { passive: true });
+
+  stage.addEventListener('touchend', (e) => {
+    if (!tracking) return;
+    tracking = false;
+
+    const t = e.changedTouches[0];
+    const dx = t.clientX - startX;
+    const dy = t.clientY - startY;
+    const dt = Date.now() - startT;
+
+    if (dt > MAX_TIME) return;
+    if (Math.abs(dx) < MIN_DISTANCE) return;
+    if (Math.abs(dy) > MAX_OFF_AXIS) return;
+    if (Math.abs(dx) < Math.abs(dy) * 1.5) return;   // must be clearly horizontal
+
+    if (dx < 0) nextBtn.click();   // swipe left → next
+    else prevBtn.click();          // swipe right → previous
+  }, { passive: true });
+
+  stage.addEventListener('touchcancel', () => { tracking = false; }, { passive: true });
+})();
 
 loadData();
