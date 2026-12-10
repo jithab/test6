@@ -1707,1331 +1707,6226 @@
   "articleSentences": [
     {
       "de": "»Nur eine Frage«: Ist Erben gerecht, Miriam Rehm?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Erbe",
+          "ipa": "ˈɛɾbə",
+          "meaning": "inheritance"
+        },
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "gerecht",
+          "ipa": "ɡərˈɛçt",
+          "meaning": "fairly; justly"
+        }
+      ]
     },
     {
       "de": "Miriam Rehm ist Professorin für Sozioökonomie an der Uni Duisburg-Essen und eine der profiliertesten Ungleichheitsforscherinnen im deutschsprachigen Raum.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Sie arbeitet an einem Ort, der zu ihrer Forschungsfrage vielleicht ganz gut passt:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "arbeiten",
+          "ipa": "ˈaɾbaɪtən",
+          "meaning": "to work"
+        },
+        {
+          "word": "ganz",
+          "ipa": "ɡˈants",
+          "meaning": "quite; entirely"
+        },
+        {
+          "word": "vielleicht",
+          "ipa": "fɪlˈaɪçt",
+          "meaning": "perhaps; maybe"
+        }
+      ]
     },
     {
       "de": "Ihr Büro ist in Duisburg, der Großstadt mit besonders großem Armutsrisiko in Deutschland.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "groß",
+          "ipa": "ɡɾˈoːs",
+          "meaning": "large; big"
+        }
+      ]
     },
     {
       "de": "Miriam Rehm ist Österreicherin, hat an der New School in New York promoviert und jahrelang für die Wiener Arbeiterkammer gearbeitet.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "arbeiten",
+          "ipa": "ˈaɾbaɪtən",
+          "meaning": "to work"
+        }
+      ]
     },
     {
       "de": "Heute berät sie neben ihren Forschungs- und Lehrtätigkeiten als Mitglied des österreichischen Fiskalrats die Politik.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "heute",
+          "ipa": "hˈɔøtə",
+          "meaning": "today"
+        }
+      ]
     },
     {
       "de": "Sie kennt beide Seiten der Erbschaftsdebatte: die Gefühle, die mit Erben verbunden sind, und die Daten.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Datum",
+          "ipa": "dˈɑtuːm",
+          "meaning": "data; figure"
+        },
+        {
+          "word": "Erbe",
+          "ipa": "ˈɛɾbə",
+          "meaning": "inheritance"
+        }
+      ]
     },
     {
       "de": "Und sie kann erklären, warum Erben sich so richtig anfühlt und trotzdem so ungleich wirkt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Erbe",
+          "ipa": "ˈɛɾbə",
+          "meaning": "inheritance"
+        },
+        {
+          "word": "richtig",
+          "ipa": "rˈɪçtɪç",
+          "meaning": "properly; really"
+        }
+      ]
     },
     {
       "de": "Ihr berühmtester Befund passt in einen Satz: Erbschaften werden in Deutschland effektiv mit drei Prozent besteuert, Arbeit zehnmal so hoch.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Erbschaft",
+          "ipa": "ɛɾpʃˈaft",
+          "meaning": "inheritance"
+        },
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        },
+        {
+          "word": "besteuern",
+          "ipa": "bəʃtˈɔøɜn",
+          "meaning": "to tax"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "hoch",
+          "ipa": "hˈoːx",
+          "meaning": "highly"
+        }
+      ]
     },
     {
       "de": "Dieses Interview basiert auf einem Gespräch für den ZEIT-Podcast »Nur eine Frage«.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        }
+      ]
     },
     {
       "de": "Die Auszüge wurden gekürzt, redigiert und teilweise umgestellt, um die Lesbarkeit zu verbessern.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Alle Folgen sind auf www.zeit.de/n1f zu finden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "finden",
+          "ipa": "fˈɪndən",
+          "meaning": "to find"
+        }
+      ]
     },
     {
       "de": "Dort können Sie auch den N1F-Newsletter abonnieren.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Fragen, Kritik, Anregungen?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        }
+      ]
     },
     {
       "de": "Schreiben Sie eine Mail an n1f@zeit.de.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Redaktion: Jens Lubbadeh, Tobias Oellig Visuelle Produktion: Michael Pfister",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "DIE ZEIT: Miriam Rehm, ist Erben gerecht?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Erbe",
+          "ipa": "ˈɛɾbə",
+          "meaning": "inheritance"
+        },
+        {
+          "word": "gerecht",
+          "ipa": "ɡərˈɛçt",
+          "meaning": "fairly; justly"
+        }
+      ]
     },
     {
       "de": "Miriam Rehm: Erwartungsgemäß sage ich Nein.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        }
+      ]
     },
     {
       "de": "Aber mit großem Bauchweh.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "groß",
+          "ipa": "ɡɾˈoːs",
+          "meaning": "large; big"
+        }
+      ]
     },
     {
       "de": "ZEIT: Über das Bauchweh würde ich gerne reden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Lassen Sie uns ganz einfach anfangen, mit einem nicht untypischen Beispiel:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "lassen",
+          "ipa": "lˈasən",
+          "meaning": "to let; to allow"
+        },
+        {
+          "word": "einfach",
+          "ipa": "ˈaɪnfˌax",
+          "meaning": "simply; easily"
+        },
+        {
+          "word": "ganz",
+          "ipa": "ɡˈants",
+          "meaning": "quite; entirely"
+        }
+      ]
     },
     {
       "de": "Ich habe mein Leben lang gespart, 20.000 Euro, um sie meinen Kindern zu vererben, ihnen soll es mal besser gehen als mir.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Euro",
+          "ipa": "ˈɔøroː",
+          "meaning": "euro"
+        },
+        {
+          "word": "Kind",
+          "ipa": "kˈɪnt",
+          "meaning": "child"
+        },
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        },
+        {
+          "word": "sollen",
+          "ipa": "zˈɔlən",
+          "meaning": "should; to be supposed to"
+        },
+        {
+          "word": "vererben",
+          "ipa": "fɛɾˈɛɾbən",
+          "meaning": "to bequeath; to pass on by inheritance"
+        }
+      ]
     },
     {
       "de": "Sind Sie jetzt der Meinung, das sollte nicht mehr so sein?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Meinung",
+          "ipa": "mˈaɪnʊŋ",
+          "meaning": "opinion"
+        },
+        {
+          "word": "sollen",
+          "ipa": "zˈɔlən",
+          "meaning": "should; to be supposed to"
+        },
+        {
+          "word": "jetzt",
+          "ipa": "jˈɛtst",
+          "meaning": "now"
+        },
+        {
+          "word": "mehr",
+          "ipa": "mˈeːɾ",
+          "meaning": "more"
+        }
+      ]
     },
     {
       "de": "Rehm: Nein, eben nicht.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "eben",
+          "ipa": "ˈeːbən",
+          "meaning": "just; precisely"
+        }
+      ]
     },
     {
       "de": "Deswegen auch das Bauchweh, weil in das Thema Erbschaften so viel hineinspielt: familiäre Bindungen, die Sorge um die eigenen Kinder, der Wunsch, dass es ihnen einmal besser gehen soll.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Erbschaft",
+          "ipa": "ɛɾpʃˈaft",
+          "meaning": "inheritance"
+        },
+        {
+          "word": "Kind",
+          "ipa": "kˈɪnt",
+          "meaning": "child"
+        },
+        {
+          "word": "Thema",
+          "ipa": "tˈeːmɑː",
+          "meaning": "topic"
+        },
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        },
+        {
+          "word": "sollen",
+          "ipa": "zˈɔlən",
+          "meaning": "should; to be supposed to"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "einmal",
+          "ipa": "ˈaɪnmˌɑːl",
+          "meaning": "once"
+        }
+      ]
     },
     {
       "de": "Und natürlich die Frage, ob diese Bindungen immer nur positiv sind.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "immer",
+          "ipa": "ˈɪmɜ",
+          "meaning": "always"
+        },
+        {
+          "word": "natürlich",
+          "ipa": "nɑːtˈyːɾlɪç",
+          "meaning": "naturally; of course"
+        }
+      ]
     },
     {
       "de": "Erbstreitigkeiten zeigen, dass es auch anders aussehen kann.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "zeigen",
+          "ipa": "tsˈaɪɡən",
+          "meaning": "to show"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Vor allem aber müssen wir klären, was wir meinen, wenn wir fragen:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "müssen",
+          "ipa": "mˈʏsən",
+          "meaning": "to have to; must"
+        },
+        {
+          "word": "aber",
+          "ipa": "ˈɑːbɜ",
+          "meaning": "however; but"
+        }
+      ]
     },
     {
       "de": "Ist Erben gerecht?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Erbe",
+          "ipa": "ˈɛɾbə",
+          "meaning": "inheritance"
+        },
+        {
+          "word": "gerecht",
+          "ipa": "ɡərˈɛçt",
+          "meaning": "fairly; justly"
+        }
+      ]
     },
     {
       "de": "Aus meiner Sicht geht es vor allem um die hohen Erbschaften.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Erbschaft",
+          "ipa": "ɛɾpʃˈaft",
+          "meaning": "inheritance"
+        },
+        {
+          "word": "Sicht",
+          "ipa": "zˈɪçt",
+          "meaning": "view; perspective"
+        },
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        },
+        {
+          "word": "hoch",
+          "ipa": "hˈoːx",
+          "meaning": "high"
+        }
+      ]
     },
     {
       "de": "Denn die Vermögen sind in Deutschland extrem ungleich verteilt – ungleicher, als es unserem Bauchgefühl oft entspricht.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Vermögen",
+          "ipa": "fɛɾmˈøːɡən",
+          "meaning": "wealth; assets"
+        },
+        {
+          "word": "verteilen",
+          "ipa": "fɛɾtˈaɪlən",
+          "meaning": "to distribute"
+        }
+      ]
     },
     {
       "de": "Wenn Vermögen über Generationen hinweg sehr ungleich verteilt ist, sind es auch die Erbschaften.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Erbschaft",
+          "ipa": "ɛɾpʃˈaft",
+          "meaning": "inheritance"
+        },
+        {
+          "word": "Vermögen",
+          "ipa": "fɛɾmˈøːɡən",
+          "meaning": "wealth; assets"
+        },
+        {
+          "word": "verteilen",
+          "ipa": "fɛɾtˈaɪlən",
+          "meaning": "to distribute"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "sehr",
+          "ipa": "zˈeːɾ",
+          "meaning": "very"
+        }
+      ]
     },
     {
       "de": "ZEIT: Wissen wir denn, wie viel die Leute erben?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Leute",
+          "ipa": "lˈɔøtə",
+          "meaning": "people"
+        },
+        {
+          "word": "erben",
+          "ipa": "ˈɛɾbən",
+          "meaning": "to inherit"
+        },
+        {
+          "word": "wissen",
+          "ipa": "vˈɪsən",
+          "meaning": "to know"
+        }
+      ]
     },
     {
       "de": "Rehm: Wir wissen es im Volumen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "wissen",
+          "ipa": "vˈɪsən",
+          "meaning": "to know"
+        }
+      ]
     },
     {
       "de": "Aber die genaue Verteilung zu bestimmen, ist schwierig.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Wenn alle ungefähr gleich viel erben würden, wäre Erben aus Gründen der Chancengleichheit ein viel kleineres Gerechtigkeitsthema.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Erbe",
+          "ipa": "ˈɛɾbə",
+          "meaning": "inheritance"
+        },
+        {
+          "word": "Grund",
+          "ipa": "ɡɾˈʊnt",
+          "meaning": "reason; basis"
+        },
+        {
+          "word": "erben",
+          "ipa": "ˈɛɾbən",
+          "meaning": "to inherit"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "ungefähr",
+          "ipa": "ˈʊnɡəfˌɛːɾ",
+          "meaning": "approximately"
+        },
+        {
+          "word": "viel",
+          "ipa": "fˈiːl",
+          "meaning": "much; a lot"
+        }
+      ]
     },
     {
       "de": "Aber die verfügbaren Daten zeigen:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Datum",
+          "ipa": "dˈɑtuːm",
+          "meaning": "data; figure"
+        },
+        {
+          "word": "zeigen",
+          "ipa": "tsˈaɪɡən",
+          "meaning": "to show"
+        }
+      ]
     },
     {
       "de": "Die reichsten zehn Prozent erhalten ungefähr die Hälfte des gesamten Erbschaftsvolumens.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        },
+        {
+          "word": "erhalten",
+          "ipa": "ɛɾhˈaltən",
+          "meaning": "to receive; to retain"
+        },
+        {
+          "word": "ungefähr",
+          "ipa": "ˈʊnɡəfˌɛːɾ",
+          "meaning": "approximately"
+        }
+      ]
     },
     {
       "de": "Natürlich kann man darüber unterschiedlicher Meinung sein.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Meinung",
+          "ipa": "mˈaɪnʊŋ",
+          "meaning": "opinion"
+        },
+        {
+          "word": "natürlich",
+          "ipa": "nɑːtˈyːɾlɪç",
+          "meaning": "naturally; of course"
+        }
+      ]
     },
     {
       "de": "Aber genau diese Wertentscheidung sollte man bei der Debatte über Erbschaften explizit machen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Erbschaft",
+          "ipa": "ɛɾpʃˈaft",
+          "meaning": "inheritance"
+        },
+        {
+          "word": "machen",
+          "ipa": "mˈaxən",
+          "meaning": "to make; to do"
+        },
+        {
+          "word": "sollen",
+          "ipa": "zˈɔlən",
+          "meaning": "should; to be supposed to"
+        }
+      ]
     },
     {
       "de": "Der Median liegt ungefähr bei 30.000 Euro.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Euro",
+          "ipa": "ˈɔøroː",
+          "meaning": "euro"
+        },
+        {
+          "word": "liegen",
+          "ipa": "lˈiːɡən",
+          "meaning": "to lie; to be situated"
+        },
+        {
+          "word": "ungefähr",
+          "ipa": "ˈʊnɡəfˌɛːɾ",
+          "meaning": "approximately"
+        }
+      ]
     },
     {
       "de": "Die höheren Erbschaften ziehen den Mittelwert auf etwa 90.000 Euro hoch, und beim 99. Perzentil sind wir bei ungefähr 800.000 Euro.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Erbschaft",
+          "ipa": "ɛɾpʃˈaft",
+          "meaning": "inheritance"
+        },
+        {
+          "word": "Euro",
+          "ipa": "ˈɔøroː",
+          "meaning": "euro"
+        },
+        {
+          "word": "hoch",
+          "ipa": "hˈoːx",
+          "meaning": "high"
+        },
+        {
+          "word": "etwa",
+          "ipa": "ˈɛtvɑː",
+          "meaning": "about; approximately"
+        },
+        {
+          "word": "hoch",
+          "ipa": "hˈoːx",
+          "meaning": "highly"
+        },
+        {
+          "word": "ungefähr",
+          "ipa": "ˈʊnɡəfˌɛːɾ",
+          "meaning": "approximately"
+        }
+      ]
     },
     {
       "de": "Aus den amtlichen Statistiken wissen wir, dass es bei den steuerpflichtigen Erbschaften weiter hinaufgeht: in die Millionen, zig Millionen und sogar darüber hinaus.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Erbschaft",
+          "ipa": "ɛɾpʃˈaft",
+          "meaning": "inheritance"
+        },
+        {
+          "word": "wissen",
+          "ipa": "vˈɪsən",
+          "meaning": "to know"
+        },
+        {
+          "word": "sogar",
+          "ipa": "zoːɡˈɑːɾ",
+          "meaning": "even"
+        }
+      ]
     },
     {
       "de": "ZEIT: Was wäre eine logische Grenze für das Weitergeben von Vermögen?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Vermögen",
+          "ipa": "fɛɾmˈøːɡən",
+          "meaning": "wealth; assets"
+        }
+      ]
     },
     {
       "de": "Nehmen wir an, ich hatte eine geniale Idee, habe etwas mit KI erfunden und bin plötzlich Milliardär.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Könnte man dann sagen:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "Schön, dass du Milliardär bist, Jochen, aber 90 Prozent davon musst du dem Staat zurückgeben, und zehn Prozent darfst du deinen Kindern vererben?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Kind",
+          "ipa": "kˈɪnt",
+          "meaning": "child"
+        },
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        },
+        {
+          "word": "vererben",
+          "ipa": "fɛɾˈɛɾbən",
+          "meaning": "to bequeath; to pass on by inheritance"
+        }
+      ]
     },
     {
       "de": "Rehm: Ich finde es schwierig, eine absolute Grenze zu ziehen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "finden",
+          "ipa": "fˈɪndən",
+          "meaning": "to find"
+        }
+      ]
     },
     {
       "de": "Was sich aber recht einfach beantworten lässt – aus meiner Wertehaltung und aus Erhebungen –, ist die Richtung, in die es gehen sollte.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        },
+        {
+          "word": "sollen",
+          "ipa": "zˈɔlən",
+          "meaning": "should; to be supposed to"
+        },
+        {
+          "word": "aber",
+          "ipa": "ˈɑːbɜ",
+          "meaning": "however; but"
+        },
+        {
+          "word": "einfach",
+          "ipa": "ˈaɪnfˌax",
+          "meaning": "simply; easily"
+        }
+      ]
     },
     {
       "de": "Im April 2026 gab es eine ARD-Erhebung, ob der Wohlstand in Deutschland gerecht verteilt ist.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "verteilen",
+          "ipa": "fɛɾtˈaɪlən",
+          "meaning": "to distribute"
+        },
+        {
+          "word": "gerecht",
+          "ipa": "ɡərˈɛçt",
+          "meaning": "fairly; justly"
+        }
+      ]
     },
     {
       "de": "81 Prozent haben das verneint.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        }
+      ]
     },
     {
       "de": "Das bezieht sich auch auf Erbschaften und gerade auf die Besteuerung hoher Erbschaften.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Erbschaft",
+          "ipa": "ɛɾpʃˈaft",
+          "meaning": "inheritance"
+        },
+        {
+          "word": "hoch",
+          "ipa": "hˈoːx",
+          "meaning": "high"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "gerade",
+          "ipa": "ɡərˈɑːdə",
+          "meaning": "just; right now"
+        }
+      ]
     },
     {
       "de": "Interessant ist allerdings, dass die Zustimmung bei der Erbschaftsteuer deutlich geringer ist als bei der Vermögensteuer.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "deutlich",
+          "ipa": "dˈɔøtlɪç",
+          "meaning": "clearly; markedly"
+        }
+      ]
     },
     {
       "de": "Bei einer Nettovermögensteuer gibt es teilweise Zustimmungsraten von bis zu zwei Dritteln.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        }
+      ]
     },
     {
       "de": "Bei Erbschaftsteuern liegen sie teilweise deutlich unter 50 Prozent, bis hin zu etwa 30 Prozent.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        },
+        {
+          "word": "liegen",
+          "ipa": "lˈiːɡən",
+          "meaning": "to lie; to be situated"
+        },
+        {
+          "word": "deutlich",
+          "ipa": "dˈɔøtlɪç",
+          "meaning": "clearly; markedly"
+        },
+        {
+          "word": "etwa",
+          "ipa": "ˈɛtvɑː",
+          "meaning": "about; approximately"
+        }
+      ]
     },
     {
       "de": "Das sind Meinungsumfragen, da muss man auch immer vorsichtig sein.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "müssen",
+          "ipa": "mˈʏsən",
+          "meaning": "to have to; must"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "immer",
+          "ipa": "ˈɪmɜ",
+          "meaning": "always"
+        }
+      ]
     },
     {
       "de": "Aber eigentlich würde man erwarten, dass diese beiden Steuern ähnlich beurteilt werden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Steuer",
+          "ipa": "ʃtˈɔøɜ",
+          "meaning": "tax"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Denn Vermögen, das über Generationen aufgebaut wurde, wird irgendwann als Erbschaft weitergegeben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Erbschaft",
+          "ipa": "ɛɾpʃˈaft",
+          "meaning": "inheritance"
+        },
+        {
+          "word": "Vermögen",
+          "ipa": "fɛɾmˈøːɡən",
+          "meaning": "wealth; assets"
+        },
+        {
+          "word": "aufbauen",
+          "ipa": "ˈaʊfbˌaʊən",
+          "meaning": "to build up"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Ich glaube, der Unterschied in der Wahrnehmung hat viel damit zu tun, dass bei Erbschaften eine ganz andere Emotionalität hineinspielt:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Erbschaft",
+          "ipa": "ɛɾpʃˈaft",
+          "meaning": "inheritance"
+        },
+        {
+          "word": "glauben",
+          "ipa": "ɡlˈaʊbən",
+          "meaning": "to believe"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        },
+        {
+          "word": "damit",
+          "ipa": "dɑːmˈɪt",
+          "meaning": "with it; so that"
+        },
+        {
+          "word": "ganz",
+          "ipa": "ɡˈants",
+          "meaning": "quite; entirely"
+        },
+        {
+          "word": "viel",
+          "ipa": "fˈiːl",
+          "meaning": "much; a lot"
+        }
+      ]
     },
     {
       "de": "Man denkt an die Familie, an Bindungen und an den Tod eines geliebten Menschen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Familie",
+          "ipa": "famˈiːlɪə",
+          "meaning": "family"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        }
+      ]
     },
     {
       "de": "ZEIT: Wenn ich Sie richtig verstehe, ist Erben vor allem deshalb ein Problem, weil es bestehende Ungleichheit über Generationen verstärkt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Erbe",
+          "ipa": "ˈɛɾbə",
+          "meaning": "inheritance"
+        },
+        {
+          "word": "Problem",
+          "ipa": "pɾoːblˈeːm",
+          "meaning": "problem"
+        },
+        {
+          "word": "deshalb",
+          "ipa": "dɛshˈalp",
+          "meaning": "therefore"
+        },
+        {
+          "word": "richtig",
+          "ipa": "rˈɪçtɪç",
+          "meaning": "properly; really"
+        }
+      ]
     },
     {
       "de": "Nun hat Deutschland eine besondere Geschichte:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Geschichte",
+          "ipa": "ɡəʃˈɪçtə",
+          "meaning": "story; history"
+        }
+      ]
     },
     {
       "de": "Zwei Weltkriege, Teilung und Wiedervereinigung haben Vermögen immer wieder neu verteilt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Vermögen",
+          "ipa": "fɛɾmˈøːɡən",
+          "meaning": "wealth; assets"
+        },
+        {
+          "word": "verteilen",
+          "ipa": "fɛɾtˈaɪlən",
+          "meaning": "to distribute"
+        },
+        {
+          "word": "immer",
+          "ipa": "ˈɪmɜ",
+          "meaning": "always"
+        }
+      ]
     },
     {
       "de": "Hat Deutschland trotzdem zu lange vor sich hin vererbt – und ist dadurch ein Ungleichgewicht entstanden, das größer ist als in anderen Ländern?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Land",
+          "ipa": "lˈant",
+          "meaning": "country"
+        },
+        {
+          "word": "vererben",
+          "ipa": "fɛɾˈɛɾbən",
+          "meaning": "to bequeath; to pass on by inheritance"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        },
+        {
+          "word": "dadurch",
+          "ipa": "dɑːdˈʊɐç",
+          "meaning": "thereby; as a result"
+        }
+      ]
     },
     {
       "de": "Rehm: Deutschland hat eine sehr hohe Vermögensungleichheit.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "hoch",
+          "ipa": "hˈoːx",
+          "meaning": "high"
+        },
+        {
+          "word": "sehr",
+          "ipa": "zˈeːɾ",
+          "meaning": "very"
+        }
+      ]
     },
     {
       "de": "Wir messen das mit dem sogenannten Gini-Koeffizienten.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Der liegt zwischen null und eins.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "liegen",
+          "ipa": "lˈiːɡən",
+          "meaning": "to lie; to be situated"
+        }
+      ]
     },
     {
       "de": "Eins bedeutet völlige Ungleichverteilung:",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Einer Person gehört alles, und alle anderen haben nichts.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Der theoretische Extremfall.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Null bedeutet, dass alle gleich viel haben.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Der Gini-Koeffizient liegt bei den Einkommen in Deutschland grob bei 0,2 bis 0,3.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Einkommen",
+          "ipa": "ˈaɪnkˌɔmən",
+          "meaning": "income"
+        },
+        {
+          "word": "liegen",
+          "ipa": "lˈiːɡən",
+          "meaning": "to lie; to be situated"
+        }
+      ]
     },
     {
       "de": "Bei den Vermögen sind wir dagegen bei etwa 0,75 oder 0,76. Das zeigt schon, wie viel ungleicher Vermögen verteilt sind.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Vermögen",
+          "ipa": "fɛɾmˈøːɡən",
+          "meaning": "wealth; assets"
+        },
+        {
+          "word": "verteilen",
+          "ipa": "fɛɾtˈaɪlən",
+          "meaning": "to distribute"
+        },
+        {
+          "word": "zeigen",
+          "ipa": "tsˈaɪɡən",
+          "meaning": "to show"
+        },
+        {
+          "word": "etwa",
+          "ipa": "ˈɛtvɑː",
+          "meaning": "about; approximately"
+        },
+        {
+          "word": "schon",
+          "ipa": "ʃˈoːn",
+          "meaning": "already"
+        },
+        {
+          "word": "viel",
+          "ipa": "fˈiːl",
+          "meaning": "much; a lot"
+        }
+      ]
     },
     {
       "de": "Und wahrscheinlich ist die tatsächliche Ungleichheit sogar noch größer, weil wir die Superreichen mit unseren Vermögensdaten gar nicht erfassen können.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        },
+        {
+          "word": "sogar",
+          "ipa": "zoːɡˈɑːɾ",
+          "meaning": "even"
+        }
+      ]
     },
     {
       "de": "ZEIT: Wie ist es in anderen Ländern, in den USA oder in der Schweiz und in Österreich?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Land",
+          "ipa": "lˈant",
+          "meaning": "country"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        }
+      ]
     },
     {
       "de": "Rehm:",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "In den USA und Österreich ähnlich, in der Slowakei zum Beispiel deutlich niedriger.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "deutlich",
+          "ipa": "dˈɔøtlɪç",
+          "meaning": "clearly; markedly"
+        }
+      ]
     },
     {
       "de": "Und da kommen wir schon zur Geschichte Ostdeutschlands.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Geschichte",
+          "ipa": "ɡəʃˈɪçtə",
+          "meaning": "story; history"
+        },
+        {
+          "word": "kommen",
+          "ipa": "kˈɔmən",
+          "meaning": "to come"
+        },
+        {
+          "word": "schon",
+          "ipa": "ʃˈoːn",
+          "meaning": "already"
+        }
+      ]
     },
     {
       "de": "Ein Aspekt beim Aufbau und bei der Akkumulation von Vermögen in Deutschland ist die Frage, wie mit der Wiedervereinigung umgegangen wurde.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "Vermögen",
+          "ipa": "fɛɾmˈøːɡən",
+          "meaning": "wealth; assets"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "In der Slowakei war es damals so, dass Menschen, die in Wohnungen oder Häusern des Volkseigentums lebten, die Möglichkeit bekamen, diese relativ günstig zu erwerben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "Möglichkeit",
+          "ipa": "mˈøːklɪçkˌaɪt",
+          "meaning": "possibility"
+        },
+        {
+          "word": "bekommen",
+          "ipa": "bəkˈɔmən",
+          "meaning": "to get; to receive"
+        },
+        {
+          "word": "leben",
+          "ipa": "lˈeːbən",
+          "meaning": "to live"
+        },
+        {
+          "word": "relativ",
+          "ipa": "rˌeːlatˈiːf",
+          "meaning": "relatively"
+        }
+      ]
     },
     {
       "de": "Das war Teil der Privatisierung.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Teil",
+          "ipa": "tˈaɪl",
+          "meaning": "part"
+        }
+      ]
     },
     {
       "de": "Die Slowakei hat deshalb bis heute eine der geringsten Vermögensungleichheiten im europäischen Vergleich.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Vergleich",
+          "ipa": "fɛɾɡlˈaɪç",
+          "meaning": "comparison"
+        },
+        {
+          "word": "deshalb",
+          "ipa": "dɛshˈalp",
+          "meaning": "therefore"
+        },
+        {
+          "word": "heute",
+          "ipa": "hˈɔøtə",
+          "meaning": "today"
+        }
+      ]
     },
     {
       "de": "In Ostdeutschland wurde ebenfalls privatisiert, sinnvollerweise, muss man sagen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "müssen",
+          "ipa": "mˈʏsən",
+          "meaning": "to have to; must"
+        },
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Aber vieles wurde von Westdeutschen aufgekauft.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Den Ostdeutschen wurde also weitgehend nicht ermöglicht, dieses Vermögen selbst zu erwerben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Vermögen",
+          "ipa": "fɛɾmˈøːɡən",
+          "meaning": "wealth; assets"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        },
+        {
+          "word": "selbst",
+          "ipa": "zˈɛlpst",
+          "meaning": "oneself; even"
+        }
+      ]
     },
     {
       "de": "Das hat bis heute Folgen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "heute",
+          "ipa": "hˈɔøtə",
+          "meaning": "today"
+        }
+      ]
     },
     {
       "de": "Deutschland hat im internationalen Vergleich eine hohe Vermögensungleichheit.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Vergleich",
+          "ipa": "fɛɾɡlˈaɪç",
+          "meaning": "comparison"
+        },
+        {
+          "word": "hoch",
+          "ipa": "hˈoːx",
+          "meaning": "high"
+        }
+      ]
     },
     {
       "de": "ZEIT: Wenn ich in Duisburg als Facharbeiter bei Thyssenkrupp 5.000 Euro im Monat verdiene, bin ich damit schon ziemlich weit oben in der Nahrungskette und zahle darauf vielleicht 30 Prozent Steuern plus Sozialabgaben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Euro",
+          "ipa": "ˈɔøroː",
+          "meaning": "euro"
+        },
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        },
+        {
+          "word": "Steuer",
+          "ipa": "ʃtˈɔøɜ",
+          "meaning": "tax"
+        },
+        {
+          "word": "zahlen",
+          "ipa": "tsˈɑːlən",
+          "meaning": "to pay"
+        },
+        {
+          "word": "damit",
+          "ipa": "dɑːmˈɪt",
+          "meaning": "with it; so that"
+        },
+        {
+          "word": "darauf",
+          "ipa": "dɑːrˈaʊf",
+          "meaning": "thereafter; on it"
+        },
+        {
+          "word": "schon",
+          "ipa": "ʃˈoːn",
+          "meaning": "already"
+        },
+        {
+          "word": "vielleicht",
+          "ipa": "fɪlˈaɪçt",
+          "meaning": "perhaps; maybe"
+        },
+        {
+          "word": "weit",
+          "ipa": "vˈaɪt",
+          "meaning": "far; considerably"
+        }
+      ]
     },
     {
       "de": "Wenn ich dagegen Eigentümer eines Unternehmens bin und es meinen Kindern vererbe, zahle ich unter Umständen nur wenige Prozent – vielleicht bekomme ich sogar eine Ausnahme, weil man das Unternehmen nicht zerschlagen will.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Kind",
+          "ipa": "kˈɪnt",
+          "meaning": "child"
+        },
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        },
+        {
+          "word": "Unternehmen",
+          "ipa": "ˌʊntɜnˈeːmən",
+          "meaning": "company; business"
+        },
+        {
+          "word": "bekommen",
+          "ipa": "bəkˈɔmən",
+          "meaning": "to get; to receive"
+        },
+        {
+          "word": "vererben",
+          "ipa": "fɛɾˈɛɾbən",
+          "meaning": "to bequeath; to pass on by inheritance"
+        },
+        {
+          "word": "wollen",
+          "ipa": "vˈɔlən",
+          "meaning": "to want"
+        },
+        {
+          "word": "zahlen",
+          "ipa": "tsˈɑːlən",
+          "meaning": "to pay"
+        },
+        {
+          "word": "sogar",
+          "ipa": "zoːɡˈɑːɾ",
+          "meaning": "even"
+        },
+        {
+          "word": "vielleicht",
+          "ipa": "fɪlˈaɪçt",
+          "meaning": "perhaps; maybe"
+        }
+      ]
     },
     {
       "de": "Aber ist das nicht auch eine rationale Überlegung?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Wäre es nicht verrückt, wenn ein Unternehmen nur deshalb zerschlagen oder verkauft werden müsste, weil sein Eigentümer stirbt?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Unternehmen",
+          "ipa": "ˌʊntɜnˈeːmən",
+          "meaning": "company; business"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "deshalb",
+          "ipa": "dɛshˈalp",
+          "meaning": "therefore"
+        }
+      ]
     },
     {
       "de": "Wenn jemand ein Unternehmen aufgebaut hat und es anschließend vererbt, möchte man doch nicht, dass dadurch Arbeitsplätze oder das Unternehmen selbst gefährdet werden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Unternehmen",
+          "ipa": "ˌʊntɜnˈeːmən",
+          "meaning": "company; business"
+        },
+        {
+          "word": "aufbauen",
+          "ipa": "ˈaʊfbˌaʊən",
+          "meaning": "to build up"
+        },
+        {
+          "word": "vererben",
+          "ipa": "fɛɾˈɛɾbən",
+          "meaning": "to bequeath; to pass on by inheritance"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "dadurch",
+          "ipa": "dɑːdˈʊɐç",
+          "meaning": "thereby; as a result"
+        },
+        {
+          "word": "selbst",
+          "ipa": "zˈɛlpst",
+          "meaning": "oneself; even"
+        }
+      ]
     },
     {
       "de": "Ist es also nicht sinnvoll, Unternehmensvermögen bei der Erbschaftsteuer besonders zu behandeln?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        }
+      ]
     },
     {
       "de": "Rehm: Woher der Schritt von »Unternehmen übergeben« zu »Unternehmen zerschlagen« kommt, ist mir gerade überhaupt nicht klar.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Unternehmen",
+          "ipa": "ˌʊntɜnˈeːmən",
+          "meaning": "company; business"
+        },
+        {
+          "word": "kommen",
+          "ipa": "kˈɔmən",
+          "meaning": "to come"
+        },
+        {
+          "word": "gerade",
+          "ipa": "ɡərˈɑːdə",
+          "meaning": "just; right now"
+        }
+      ]
     },
     {
       "de": "ZEIT: Wenn ich 90 Prozent Erbschaftsteuer auf alles zahle, was über eine Milliarde Euro hinausgeht, dann sind das ja keine normalen Vermögen mehr, sondern häufig Unternehmen, die vererbt werden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Euro",
+          "ipa": "ˈɔøroː",
+          "meaning": "euro"
+        },
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        },
+        {
+          "word": "Unternehmen",
+          "ipa": "ˌʊntɜnˈeːmən",
+          "meaning": "company; business"
+        },
+        {
+          "word": "Vermögen",
+          "ipa": "fɛɾmˈøːɡən",
+          "meaning": "wealth; assets"
+        },
+        {
+          "word": "vererben",
+          "ipa": "fɛɾˈɛɾbən",
+          "meaning": "to bequeath; to pass on by inheritance"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "zahlen",
+          "ipa": "tsˈɑːlən",
+          "meaning": "to pay"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        },
+        {
+          "word": "häufig",
+          "ipa": "hˈɔøfɪç",
+          "meaning": "frequently; often"
+        },
+        {
+          "word": "mehr",
+          "ipa": "mˈeːɾ",
+          "meaning": "more"
+        }
+      ]
     },
     {
       "de": "Wenn ich das Unternehmen an meine Kinder oder Enkel weitergebe, müssen die Erben einen Großteil des Vermögens aufwenden, um das zu behalten, was sie geerbt haben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Erbe",
+          "ipa": "ˈɛɾbə",
+          "meaning": "inheritance"
+        },
+        {
+          "word": "Kind",
+          "ipa": "kˈɪnt",
+          "meaning": "child"
+        },
+        {
+          "word": "Unternehmen",
+          "ipa": "ˌʊntɜnˈeːmən",
+          "meaning": "company; business"
+        },
+        {
+          "word": "Vermögen",
+          "ipa": "fɛɾmˈøːɡən",
+          "meaning": "wealth; assets"
+        },
+        {
+          "word": "erben",
+          "ipa": "ˈɛɾbən",
+          "meaning": "to inherit"
+        },
+        {
+          "word": "müssen",
+          "ipa": "mˈʏsən",
+          "meaning": "to have to; must"
+        }
+      ]
     },
     {
       "de": "Das kann ab einem bestimmten Punkt irrational werden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Erben kann einen ja auch ruinieren.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Es gibt Menschen, die ein Haus erben und dann eher Probleme damit haben, es finanziell zu halten.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "Problem",
+          "ipa": "pɾoːblˈeːm",
+          "meaning": "problem"
+        },
+        {
+          "word": "erben",
+          "ipa": "ˈɛɾbən",
+          "meaning": "to inherit"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "damit",
+          "ipa": "dɑːmˈɪt",
+          "meaning": "with it; so that"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        },
+        {
+          "word": "eher",
+          "ipa": "ˈeːɜ",
+          "meaning": "rather; more likely"
+        }
+      ]
     },
     {
       "de": "Was wäre also ein sinnvoller Umgang damit?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        },
+        {
+          "word": "damit",
+          "ipa": "dɑːmˈɪt",
+          "meaning": "with it; so that"
+        }
+      ]
     },
     {
       "de": "Rehm: Natürlich kommt Erben eben nicht ohne Verpflichtungen und Schwierigkeiten.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Erbe",
+          "ipa": "ˈɛɾbə",
+          "meaning": "inheritance"
+        },
+        {
+          "word": "kommen",
+          "ipa": "kˈɔmən",
+          "meaning": "to come"
+        },
+        {
+          "word": "eben",
+          "ipa": "ˈeːbən",
+          "meaning": "just; precisely"
+        },
+        {
+          "word": "natürlich",
+          "ipa": "nɑːtˈyːɾlɪç",
+          "meaning": "naturally; of course"
+        }
+      ]
     },
     {
       "de": "Und ich glaube, das ist ein Teil des Problems, das hier hineinspielt – gerade bei Unternehmen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Problem",
+          "ipa": "pɾoːblˈeːm",
+          "meaning": "problem"
+        },
+        {
+          "word": "Teil",
+          "ipa": "tˈaɪl",
+          "meaning": "part"
+        },
+        {
+          "word": "Unternehmen",
+          "ipa": "ˌʊntɜnˈeːmən",
+          "meaning": "company; business"
+        },
+        {
+          "word": "glauben",
+          "ipa": "ɡlˈaʊbən",
+          "meaning": "to believe"
+        },
+        {
+          "word": "gerade",
+          "ipa": "ɡərˈɑːdə",
+          "meaning": "just; right now"
+        },
+        {
+          "word": "hier",
+          "ipa": "hˈiːɾ",
+          "meaning": "here"
+        }
+      ]
     },
     {
       "de": "Wir vermischen gerade ein bisschen das Häuschen mit den Superreichen und vor allem mit den Unternehmen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Unternehmen",
+          "ipa": "ˌʊntɜnˈeːmən",
+          "meaning": "company; business"
+        },
+        {
+          "word": "gerade",
+          "ipa": "ɡərˈɑːdə",
+          "meaning": "just; right now"
+        }
+      ]
     },
     {
       "de": "Dabei sollten wir diese Fälle auseinanderhalten.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Fall",
+          "ipa": "fˈal",
+          "meaning": "case"
+        },
+        {
+          "word": "sollen",
+          "ipa": "zˈɔlən",
+          "meaning": "should; to be supposed to"
+        }
+      ]
     },
     {
       "de": "»Erbengeführte Unternehmen sind weniger ertragreich«",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Unternehmen",
+          "ipa": "ˌʊntɜnˈeːmən",
+          "meaning": "company; business"
+        }
+      ]
     },
     {
       "de": "ZEIT: Ein ganz normales Unternehmen kann ja ein paar Milliarden wert sein.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Unternehmen",
+          "ipa": "ˌʊntɜnˈeːmən",
+          "meaning": "company; business"
+        },
+        {
+          "word": "ganz",
+          "ipa": "ɡˈants",
+          "meaning": "quite; entirely"
+        }
+      ]
     },
     {
       "de": "Das kommt häufiger vor.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "kommen",
+          "ipa": "kˈɔmən",
+          "meaning": "to come"
+        },
+        {
+          "word": "häufig",
+          "ipa": "hˈɔøfɪç",
+          "meaning": "frequently; often"
+        }
+      ]
     },
     {
       "de": "Rehm: Genau, diese klassischen Familienunternehmen, die oft tatsächlich bei den reichsten fünf Prozent der Vermögensverteilung angesiedelt sind.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        },
+        {
+          "word": "tatsächlich",
+          "ipa": "tˈatzɛçlˌɪç",
+          "meaning": "actually; in fact"
+        }
+      ]
     },
     {
       "de": "ZEIT: Und angenommen, ich will das vererben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "vererben",
+          "ipa": "fɛɾˈɛɾbən",
+          "meaning": "to bequeath; to pass on by inheritance"
+        },
+        {
+          "word": "wollen",
+          "ipa": "vˈɔlən",
+          "meaning": "to want"
+        }
+      ]
     },
     {
       "de": "Dann muss ich viele Hundert Millionen Steuern zahlen, damit ich es weiterreichen kann.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Steuer",
+          "ipa": "ʃtˈɔøɜ",
+          "meaning": "tax"
+        },
+        {
+          "word": "müssen",
+          "ipa": "mˈʏsən",
+          "meaning": "to have to; must"
+        },
+        {
+          "word": "zahlen",
+          "ipa": "tsˈɑːlən",
+          "meaning": "to pay"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "Rehm: Was wir bei Unternehmen sehen, die sich vor allem eben bei den reichsten fünf Prozent finden, ist zunächst einmal die Frage, wie dieses Unternehmen bewertet wird.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        },
+        {
+          "word": "Unternehmen",
+          "ipa": "ˌʊntɜnˈeːmən",
+          "meaning": "company; business"
+        },
+        {
+          "word": "finden",
+          "ipa": "fˈɪndən",
+          "meaning": "to find"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "eben",
+          "ipa": "ˈeːbən",
+          "meaning": "just; precisely"
+        },
+        {
+          "word": "einmal",
+          "ipa": "ˈaɪnmˌɑːl",
+          "meaning": "once"
+        }
+      ]
     },
     {
       "de": "Grundlage ist ein Gutachten, das den Verkehrswert beziehungsweise Ertragswert bestimmt.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Also: Wie viel wird das Unternehmen in Zukunft voraussichtlich abwerfen?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Unternehmen",
+          "ipa": "ˌʊntɜnˈeːmən",
+          "meaning": "company; business"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        }
+      ]
     },
     {
       "de": "Auf dieser Basis wird zunächst berechnet, wie hoch die Erbschaftsteuer überhaupt wäre – noch bevor die ganzen Ausnahmen und Verschonungsregelungen greifen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "hoch",
+          "ipa": "hˈoːx",
+          "meaning": "highly"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        }
+      ]
     },
     {
       "de": "Das heißt: Es gibt schon in der Definition der Erbschaftsteuer einen direkten Zusammenhang damit, wie aus den Erträgen eines Unternehmens die Steuer bezahlt werden kann.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Steuer",
+          "ipa": "ʃtˈɔøɜ",
+          "meaning": "tax"
+        },
+        {
+          "word": "Unternehmen",
+          "ipa": "ˌʊntɜnˈeːmən",
+          "meaning": "company; business"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "damit",
+          "ipa": "dɑːmˈɪt",
+          "meaning": "with it; so that"
+        },
+        {
+          "word": "schon",
+          "ipa": "ʃˈoːn",
+          "meaning": "already"
+        }
+      ]
     },
     {
       "de": "Wenn Sie ein Unternehmen übernehmen wollen und nicht das Glück haben, dass Ihr Großvater oder Ihr Vater es gegründet hat, müssen Sie es kaufen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Unternehmen",
+          "ipa": "ˌʊntɜnˈeːmən",
+          "meaning": "company; business"
+        },
+        {
+          "word": "müssen",
+          "ipa": "mˈʏsən",
+          "meaning": "to have to; must"
+        },
+        {
+          "word": "wollen",
+          "ipa": "vˈɔlən",
+          "meaning": "to want"
+        }
+      ]
     },
     {
       "de": "Dann zahlen Sie den vollen Preis und nehmen dafür wahrscheinlich einen Kredit auf, den Sie anschließend aus den Erträgen des Unternehmens abbezahlen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Unternehmen",
+          "ipa": "ˌʊntɜnˈeːmən",
+          "meaning": "company; business"
+        },
+        {
+          "word": "zahlen",
+          "ipa": "tsˈɑːlən",
+          "meaning": "to pay"
+        },
+        {
+          "word": "dafür",
+          "ipa": "dɑːfˈyːɾ",
+          "meaning": "for it; in favor of it"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "So funktioniert es für Menschen, die sich nicht ins gemachte Nest setzen können, sondern sich durch Innovation, Tatkraft und Arbeit ein Unternehmen aufbauen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "Unternehmen",
+          "ipa": "ˌʊntɜnˈeːmən",
+          "meaning": "company; business"
+        },
+        {
+          "word": "aufbauen",
+          "ipa": "ˈaʊfbˌaʊən",
+          "meaning": "to build up"
+        }
+      ]
     },
     {
       "de": "Und was die Forschung ziemlich deutlich zeigt: Wir bekommen nicht unbedingt die besten Leute an die Spitze von Unternehmen, wenn wir sie erben lassen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Leute",
+          "ipa": "lˈɔøtə",
+          "meaning": "people"
+        },
+        {
+          "word": "Unternehmen",
+          "ipa": "ˌʊntɜnˈeːmən",
+          "meaning": "company; business"
+        },
+        {
+          "word": "bekommen",
+          "ipa": "bəkˈɔmən",
+          "meaning": "to get; to receive"
+        },
+        {
+          "word": "erben",
+          "ipa": "ˈɛɾbən",
+          "meaning": "to inherit"
+        },
+        {
+          "word": "lassen",
+          "ipa": "lˈasən",
+          "meaning": "to let; to allow"
+        },
+        {
+          "word": "zeigen",
+          "ipa": "tsˈaɪɡən",
+          "meaning": "to show"
+        },
+        {
+          "word": "deutlich",
+          "ipa": "dˈɔøtlɪç",
+          "meaning": "clearly; markedly"
+        }
+      ]
     },
     {
       "de": "Erbengeführte Unternehmen sind weniger ertragreich, häufiger insolvent und investieren weniger.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Unternehmen",
+          "ipa": "ˌʊntɜnˈeːmən",
+          "meaning": "company; business"
+        },
+        {
+          "word": "häufig",
+          "ipa": "hˈɔøfɪç",
+          "meaning": "frequently; often"
+        }
+      ]
     },
     {
       "de": "Aus wirtschaftlicher Sicht, aus der Perspektive von Innovation und Wachstum, verlieren wir als Gesellschaft also, wenn wir Söhnen und Töchtern erlauben, Unternehmen weitgehend steuerfrei zu übernehmen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        },
+        {
+          "word": "Perspektive",
+          "ipa": "pˌɛɾspɛktˈiːvə",
+          "meaning": "perspective"
+        },
+        {
+          "word": "Sicht",
+          "ipa": "zˈɪçt",
+          "meaning": "view; perspective"
+        },
+        {
+          "word": "Unternehmen",
+          "ipa": "ˌʊntɜnˈeːmən",
+          "meaning": "company; business"
+        },
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        }
+      ]
     },
     {
       "de": "Denn diese Unternehmen haben sie ja nicht selbst aufgebaut.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Unternehmen",
+          "ipa": "ˌʊntɜnˈeːmən",
+          "meaning": "company; business"
+        },
+        {
+          "word": "aufbauen",
+          "ipa": "ˈaʊfbˌaʊən",
+          "meaning": "to build up"
+        },
+        {
+          "word": "selbst",
+          "ipa": "zˈɛlpst",
+          "meaning": "oneself; even"
+        }
+      ]
     },
     {
       "de": "Und es handelt sich um ein massives Einkommen, das sie erhalten, ohne dafür in gleicher Weise leisten zu müssen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Einkommen",
+          "ipa": "ˈaɪnkˌɔmən",
+          "meaning": "income"
+        },
+        {
+          "word": "erhalten",
+          "ipa": "ɛɾhˈaltən",
+          "meaning": "to receive; to retain"
+        },
+        {
+          "word": "müssen",
+          "ipa": "mˈʏsən",
+          "meaning": "to have to; must"
+        },
+        {
+          "word": "dafür",
+          "ipa": "dɑːfˈyːɾ",
+          "meaning": "for it; in favor of it"
+        }
+      ]
     },
     {
       "de": "Das ist deshalb nicht nur aus fiskalischer Sicht ein Problem – also für die Finanzierung des Sozialstaats und des Gemeinwohls –, sondern sogar aus einer rein wirtschaftlichen Perspektive.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Perspektive",
+          "ipa": "pˌɛɾspɛktˈiːvə",
+          "meaning": "perspective"
+        },
+        {
+          "word": "Problem",
+          "ipa": "pɾoːblˈeːm",
+          "meaning": "problem"
+        },
+        {
+          "word": "Sicht",
+          "ipa": "zˈɪçt",
+          "meaning": "view; perspective"
+        },
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        },
+        {
+          "word": "deshalb",
+          "ipa": "dɛshˈalp",
+          "meaning": "therefore"
+        },
+        {
+          "word": "sogar",
+          "ipa": "zoːɡˈɑːɾ",
+          "meaning": "even"
+        }
+      ]
     },
     {
       "de": "ZEIT: Letztlich ist die Geschichte doch dieselbe:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Geschichte",
+          "ipa": "ɡəʃˈɪçtə",
+          "meaning": "story; history"
+        }
+      ]
     },
     {
       "de": "Ich habe mir ein Vermögen geschaffen, und es ist meins.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Vermögen",
+          "ipa": "fɛɾmˈøːɡən",
+          "meaning": "wealth; assets"
+        },
+        {
+          "word": "schaffen",
+          "ipa": "ʃˈafən",
+          "meaning": "to manage; to create"
+        }
+      ]
     },
     {
       "de": "Und dann kommt die philosophische Frage:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "kommen",
+          "ipa": "kˈɔmən",
+          "meaning": "to come"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "Ist es immer noch meins, wenn ich tot bin?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "immer",
+          "ipa": "ˈɪmɜ",
+          "meaning": "always"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        }
+      ]
     },
     {
       "de": "Ab welchem Zeitpunkt ist es nicht mehr meins?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Zeitpunkt",
+          "ipa": "tsˈaɪtpˌʊŋkt",
+          "meaning": "point in time"
+        },
+        {
+          "word": "mehr",
+          "ipa": "mˈeːɾ",
+          "meaning": "more"
+        }
+      ]
     },
     {
       "de": "Rehm: Wenn wir auf der philosophischen Seite sind, würde ich über verschiedene Gerechtigkeitsperspektiven ansetzen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Im Grunde gibt es vier Konzeptionen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Grund",
+          "ipa": "ɡɾˈʊnt",
+          "meaning": "reason; basis"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        }
+      ]
     },
     {
       "de": "Die erste ist die Leistungsgerechtigkeit.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Wenn ich etwas leiste, habe ich Anspruch darauf, einen höheren Status zu haben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "hoch",
+          "ipa": "hˈoːx",
+          "meaning": "high"
+        },
+        {
+          "word": "darauf",
+          "ipa": "dɑːrˈaʊf",
+          "meaning": "thereafter; on it"
+        }
+      ]
     },
     {
       "de": "Die zweite ist die Chancengerechtigkeit – alle sollen die gleichen Möglichkeiten haben, einen hohen Status zu erreichen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Möglichkeit",
+          "ipa": "mˈøːklɪçkˌaɪt",
+          "meaning": "possibility"
+        },
+        {
+          "word": "sollen",
+          "ipa": "zˈɔlən",
+          "meaning": "should; to be supposed to"
+        },
+        {
+          "word": "hoch",
+          "ipa": "hˈoːx",
+          "meaning": "high"
+        }
+      ]
     },
     {
       "de": "Diese beiden Prinzipien sind in Deutschland vorherrschend.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Repräsentative wissenschaftliche Erhebungen zeigen, dass ungefähr 80 Prozent der Bevölkerung diesen beiden Gerechtigkeitsprinzipien zustimmen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        },
+        {
+          "word": "zeigen",
+          "ipa": "tsˈaɪɡən",
+          "meaning": "to show"
+        },
+        {
+          "word": "ungefähr",
+          "ipa": "ˈʊnɡəfˌɛːɾ",
+          "meaning": "approximately"
+        }
+      ]
     },
     {
       "de": "Die dritte Perspektive ist die Bedarfsgerechtigkeit:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Perspektive",
+          "ipa": "pˌɛɾspɛktˈiːvə",
+          "meaning": "perspective"
+        }
+      ]
     },
     {
       "de": "Alle sollen das bekommen, was sie brauchen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "bekommen",
+          "ipa": "bəkˈɔmən",
+          "meaning": "to get; to receive"
+        },
+        {
+          "word": "brauchen",
+          "ipa": "bɾˈaʊxən",
+          "meaning": "to need"
+        },
+        {
+          "word": "sollen",
+          "ipa": "zˈɔlən",
+          "meaning": "should; to be supposed to"
+        }
+      ]
     },
     {
       "de": "Dafür gibt es deutlich geringere Zustimmungsraten, ungefähr 30 Prozent.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "dafür",
+          "ipa": "dɑːfˈyːɾ",
+          "meaning": "for it; in favor of it"
+        },
+        {
+          "word": "deutlich",
+          "ipa": "dˈɔøtlɪç",
+          "meaning": "clearly; markedly"
+        },
+        {
+          "word": "ungefähr",
+          "ipa": "ˈʊnɡəfˌɛːɾ",
+          "meaning": "approximately"
+        }
+      ]
     },
     {
       "de": "Und dann gibt es die Anrechtsgerechtigkeit.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "Da ist die Logik:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Logik",
+          "ipa": "lˈoːɡɪk",
+          "meaning": "logic"
+        }
+      ]
     },
     {
       "de": "Wenn meine Familie einen hohen Status hat, ist es auch richtig, dass ich diese Privilegien genieße.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Familie",
+          "ipa": "famˈiːlɪə",
+          "meaning": "family"
+        },
+        {
+          "word": "hoch",
+          "ipa": "hˈoːx",
+          "meaning": "high"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "richtig",
+          "ipa": "rˈɪçtɪç",
+          "meaning": "properly; really"
+        }
+      ]
     },
     {
       "de": "Das ist ein Stück weit die Logik des Erbens.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Logik",
+          "ipa": "lˈoːɡɪk",
+          "meaning": "logic"
+        },
+        {
+          "word": "weit",
+          "ipa": "vˈaɪt",
+          "meaning": "far; considerably"
+        }
+      ]
     },
     {
       "de": "In der Erbaristokratie und in feudalen Gesellschaften war dieses Prinzip vorherrschend und wurde zum Teil auch religiös legitimiert.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        },
+        {
+          "word": "Teil",
+          "ipa": "tˈaɪl",
+          "meaning": "part"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Ganz verschwunden ist diese Vorstellung aber nicht.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "aber",
+          "ipa": "ˈɑːbɜ",
+          "meaning": "however; but"
+        },
+        {
+          "word": "ganz",
+          "ipa": "ɡˈants",
+          "meaning": "quite; entirely"
+        }
+      ]
     },
     {
       "de": "Etwa zehn Prozent der Menschen in Deutschland stimmen ihr noch zu.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        },
+        {
+          "word": "etwa",
+          "ipa": "ˈɛtvɑː",
+          "meaning": "about; approximately"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        }
+      ]
     },
     {
       "de": "Wobei die verschiedenen Prinzipien in den Umfragen miteinander kombiniert werden können – es geht also um einen Gerechtigkeitsmix.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        }
+      ]
     },
     {
       "de": "Die Anrechtsgerechtigkeit wäre die Logik:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Logik",
+          "ipa": "lˈoːɡɪk",
+          "meaning": "logic"
+        }
+      ]
     },
     {
       "de": "Wenn das Vermögen meiner Familie gehört, wenn es unser dynastisches Vermögen ist, dann soll ich es auch behalten und an meine Kinder und Enkel weitergeben dürfen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Familie",
+          "ipa": "famˈiːlɪə",
+          "meaning": "family"
+        },
+        {
+          "word": "Kind",
+          "ipa": "kˈɪnt",
+          "meaning": "child"
+        },
+        {
+          "word": "Vermögen",
+          "ipa": "fɛɾmˈøːɡən",
+          "meaning": "wealth; assets"
+        },
+        {
+          "word": "sollen",
+          "ipa": "zˈɔlən",
+          "meaning": "should; to be supposed to"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "Das ist eine absolut legitime Wertehaltung.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Man kann sagen:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        }
+      ]
     },
     {
       "de": "So wollen wir unsere Gesellschaft organisieren.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        },
+        {
+          "word": "organisieren",
+          "ipa": "ˌɔɾɡaniːzˈiːrən",
+          "meaning": "to organize"
+        },
+        {
+          "word": "wollen",
+          "ipa": "vˈɔlən",
+          "meaning": "to want"
+        }
+      ]
     },
     {
       "de": "Die Mehrheit der Menschen in Deutschland möchte unsere Gesellschaft aber eher über Chancen- und Leistungsgerechtigkeit organisieren.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "organisieren",
+          "ipa": "ˌɔɾɡaniːzˈiːrən",
+          "meaning": "to organize"
+        },
+        {
+          "word": "aber",
+          "ipa": "ˈɑːbɜ",
+          "meaning": "however; but"
+        },
+        {
+          "word": "eher",
+          "ipa": "ˈeːɜ",
+          "meaning": "rather; more likely"
+        }
+      ]
     },
     {
       "de": "Das heißt nicht, dass die Möglichkeit, innerhalb der Familie etwas weiterzugeben, völlig ausgeschlossen werden soll.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Familie",
+          "ipa": "famˈiːlɪə",
+          "meaning": "family"
+        },
+        {
+          "word": "Möglichkeit",
+          "ipa": "mˈøːklɪçkˌaɪt",
+          "meaning": "possibility"
+        },
+        {
+          "word": "sollen",
+          "ipa": "zˈɔlən",
+          "meaning": "should; to be supposed to"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Aber eben nicht in dem Ausmaß, wie es derzeit der Fall ist.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Fall",
+          "ipa": "fˈal",
+          "meaning": "case"
+        },
+        {
+          "word": "derzeit",
+          "ipa": "dˈɛɾtsaɪt",
+          "meaning": "currently"
+        },
+        {
+          "word": "eben",
+          "ipa": "ˈeːbən",
+          "meaning": "just; precisely"
+        }
+      ]
     },
     {
       "de": "ZEIT: In Österreich gibt es derzeit keine Erbschaftsteuer.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "derzeit",
+          "ipa": "dˈɛɾtsaɪt",
+          "meaning": "currently"
+        }
+      ]
     },
     {
       "de": "Wenn ich das richtig verstehe, ist Österreich da ein Stück weit durch politische Untätigkeit hineingestolpert:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "richtig",
+          "ipa": "rˈɪçtɪç",
+          "meaning": "properly; really"
+        },
+        {
+          "word": "weit",
+          "ipa": "vˈaɪt",
+          "meaning": "far; considerably"
+        }
+      ]
     },
     {
       "de": "Nach einem Verfassungsgerichtsurteil wurde die Erbschaftsteuer abgeschafft, und die Politik hat keine neue Regelung geschaffen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "schaffen",
+          "ipa": "ʃˈafən",
+          "meaning": "to manage; to create"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Auch das deutsche Erbschaftsteuerrecht wurde mehrfach vom Bundesverfassungsgericht beanstandet.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Könnte es theoretisch passieren, dass wir irgendwann keine Erbschaftsteuer mehr haben?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "mehr",
+          "ipa": "mˈeːɾ",
+          "meaning": "more"
+        }
+      ]
     },
     {
       "de": "Das müsste Sie ja in den Wahnsinn treiben als Vertreterin einer anderen Schule.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        }
+      ]
     },
     {
       "de": "Rehm: Wenn ich so sensibel wäre, würde ich hier nicht sitzen und mit Ihnen über Vermögensverteilung sprechen können.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "sprechen",
+          "ipa": "ʃpɾˈɛçən",
+          "meaning": "to speak"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "hier",
+          "ipa": "hˈiːɾ",
+          "meaning": "here"
+        }
+      ]
     },
     {
       "de": "Aber ja, Sie legen den Finger auf einen extrem wunden Punkt.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Und die Frage ist immer:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "immer",
+          "ipa": "ˈɪmɜ",
+          "meaning": "always"
+        }
+      ]
     },
     {
       "de": "Aus wessen Sicht ist das ein Wahnsinn?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Sicht",
+          "ipa": "zˈɪçt",
+          "meaning": "view; perspective"
+        }
+      ]
     },
     {
       "de": "Aufgehoben wurde die Erbschaftsteuer in Österreich wie auch in Deutschland aus Gleichbehandlungsgründen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "ZEIT: Man sagt also:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        }
+      ]
     },
     {
       "de": "Das, was derzeit gilt, ist nicht fair genug.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "derzeit",
+          "ipa": "dˈɛɾtsaɪt",
+          "meaning": "currently"
+        },
+        {
+          "word": "fair",
+          "ipa": "fˈɛːɾ",
+          "meaning": "fairly; justly"
+        }
+      ]
     },
     {
       "de": "Also muss man es ändern.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "müssen",
+          "ipa": "mˈʏsən",
+          "meaning": "to have to; must"
+        },
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        }
+      ]
     },
     {
       "de": "Man hat es aber nicht geändert.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "aber",
+          "ipa": "ˈɑːbɜ",
+          "meaning": "however; but"
+        }
+      ]
     },
     {
       "de": "Und dann gibt es eine Frist:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "Wenn die verstreicht, ist die Regelung halt ungültig.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Rehm: Diese Dinge, die ich hier anprangere, sind nicht nur auf meinem Mist und aus meiner Gerechtigkeitsperspektive heraus gewachsen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "hier",
+          "ipa": "hˈiːɾ",
+          "meaning": "here"
+        }
+      ]
     },
     {
       "de": "Ich befinde mich hier nicht in einer progressiven Ecke, sondern das ist juristischer Konsens.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "hier",
+          "ipa": "hˈiːɾ",
+          "meaning": "here"
+        }
+      ]
     },
     {
       "de": "Bestimmte Regelungen des Erbschaftsteuerrechts wurden wiederholt als verfassungswidrig beanstandet.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Und jetzt ist halt die Frage: Was machen wir damit?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "machen",
+          "ipa": "mˈaxən",
+          "meaning": "to make; to do"
+        },
+        {
+          "word": "damit",
+          "ipa": "dɑːmˈɪt",
+          "meaning": "with it; so that"
+        },
+        {
+          "word": "jetzt",
+          "ipa": "jˈɛtst",
+          "meaning": "now"
+        }
+      ]
     },
     {
       "de": "Wenn ich Politikerin wäre, wäre es mir fürchterlich unangenehm, wenn ich beim Nachbessern des Gesetzes wiederholt so eine wirtschaftliche und juristische Inkompetenz an den Tag lege, dass ich nicht in der Lage bin, ein Gesetz zu schreiben, das unterschiedliche Vermögensarten grundgesetzkonform gleichbehandelt.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "ZEIT: Glauben Sie, dass das allein aus dem Dilettantismus der Beteiligten resultiert ist, oder war da vielleicht auch ein bisschen Absicht im Spiel?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "glauben",
+          "ipa": "ɡlˈaʊbən",
+          "meaning": "to believe"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "vielleicht",
+          "ipa": "fɪlˈaɪçt",
+          "meaning": "perhaps; maybe"
+        }
+      ]
     },
     {
       "de": "Rehm: Ich befürchte, dass es nicht am Dilettantismus liegt, sondern dass es politisch gewollt ist.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "liegen",
+          "ipa": "lˈiːɡən",
+          "meaning": "to lie; to be situated"
+        },
+        {
+          "word": "wollen",
+          "ipa": "vˈɔlən",
+          "meaning": "to want"
+        }
+      ]
     },
     {
       "de": "Was man da an den Tag legt, ist wirtschaftliche und juristische Inkompetenz.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Wenn wir die Vermögensverteilung ansehen, wissen wir, welche Interessengruppen davon profitieren, dass Unternehmensvermögen so unterschiedlich behandelt wird im Vergleich zu anderen Vermögensarten.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Vergleich",
+          "ipa": "fɛɾɡlˈaɪç",
+          "meaning": "comparison"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "wissen",
+          "ipa": "vˈɪsən",
+          "meaning": "to know"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        }
+      ]
     },
     {
       "de": "Diese Interessenpolitik führt dazu, dass objektiv wiederholt vom Bundesverfassungsgericht beanstandete, schlechte Gesetze gemacht werden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "machen",
+          "ipa": "mˈaxən",
+          "meaning": "to make; to do"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Natürlich kommen dann immer die Politikwissenschaftler:innen an meinem Institut und sagen: Es geht um die Salienz, also darum, wie wichtig das Thema für die Menschen ist.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "Thema",
+          "ipa": "tˈeːmɑː",
+          "meaning": "topic"
+        },
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        },
+        {
+          "word": "kommen",
+          "ipa": "kˈɔmən",
+          "meaning": "to come"
+        },
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        },
+        {
+          "word": "immer",
+          "ipa": "ˈɪmɜ",
+          "meaning": "always"
+        },
+        {
+          "word": "natürlich",
+          "ipa": "nɑːtˈyːɾlɪç",
+          "meaning": "naturally; of course"
+        }
+      ]
     },
     {
       "de": "Es wird nicht nur danach gewählt, wer eine hohe Erbschaftsteuer oder eine Vermögensteuer fordert, sondern auch nach anderen Themen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Thema",
+          "ipa": "tˈeːmɑː",
+          "meaning": "topic"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        },
+        {
+          "word": "hoch",
+          "ipa": "hˈoːx",
+          "meaning": "high"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Da bin ich froh, nicht in den Schuhen von Politiker:innen zu stecken, die diese unterschiedlichen Themen unter einen Hut bringen müssen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Thema",
+          "ipa": "tˈeːmɑː",
+          "meaning": "topic"
+        },
+        {
+          "word": "müssen",
+          "ipa": "mˈʏsən",
+          "meaning": "to have to; must"
+        }
+      ]
     },
     {
       "de": "Aber ja, bei dieser Frage besteht das Risiko, dass sich eine Partei möglicherweise auf eine Blockadeposition stellt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        }
+      ]
     },
     {
       "de": "Das ist das, was in Österreich passiert ist.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Und dann kann es tatsächlich passieren, dass wir in eine Situation hineinlaufen, in der eine Erbschaftsteuer möglicherweise als grundgesetzwidrig aufgehoben wird.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        },
+        {
+          "word": "tatsächlich",
+          "ipa": "tˈatzɛçlˌɪç",
+          "meaning": "actually; in fact"
+        }
+      ]
     },
     {
       "de": "Aber ich vertraue sehr auf die wirtschaftliche Vernunft, auf die fiskalische Vernunft.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "sehr",
+          "ipa": "zˈeːɾ",
+          "meaning": "very"
+        }
+      ]
     },
     {
       "de": "ZEIT: Wenn wir in die Geschichte schauen: In der Weimarer Republik lag der Spitzensteuersatz bei der Erbschaftsteuer unter bestimmten Umständen bei bis zu 90 Prozent.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Geschichte",
+          "ipa": "ɡəʃˈɪçtə",
+          "meaning": "story; history"
+        },
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        },
+        {
+          "word": "liegen",
+          "ipa": "lˈiːɡən",
+          "meaning": "to lie; to be situated"
+        }
+      ]
     },
     {
       "de": "Was wäre heute ein gutes Steuersystem fürs Erben?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "heute",
+          "ipa": "hˈɔøtə",
+          "meaning": "today"
+        }
+      ]
     },
     {
       "de": "Gibt es ein Land oder ein historisches Modell, bei dem Sie sagen würden:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Land",
+          "ipa": "lˈant",
+          "meaning": "country"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Die machen es ganz gut?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "machen",
+          "ipa": "mˈaxən",
+          "meaning": "to make; to do"
+        },
+        {
+          "word": "ganz",
+          "ipa": "ɡˈants",
+          "meaning": "quite; entirely"
+        }
+      ]
     },
     {
       "de": "Rehm: Grundsätzlich haben liberale Länder tatsächlich bessere Erbschaftsteuersysteme als wir.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Land",
+          "ipa": "lˈant",
+          "meaning": "country"
+        },
+        {
+          "word": "tatsächlich",
+          "ipa": "tˈatzɛçlˌɪç",
+          "meaning": "actually; in fact"
+        }
+      ]
     },
     {
       "de": "Die USA und Großbritannien haben Systeme, die besser funktionieren – auch dort gibt es allerdings große Probleme.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Problem",
+          "ipa": "pɾoːblˈeːm",
+          "meaning": "problem"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "groß",
+          "ipa": "ɡɾˈoːs",
+          "meaning": "large; big"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Der Grundgedanke der Erbschaftsteuer ist urdemokratisch.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Die ersten Steuern waren vermögensbezogene Steuern, weil Vermögen einfach zu erfassen war: Land und Immobilien sind einfach zu messen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Land",
+          "ipa": "lˈant",
+          "meaning": "country"
+        },
+        {
+          "word": "Steuer",
+          "ipa": "ʃtˈɔøɜ",
+          "meaning": "tax"
+        },
+        {
+          "word": "Vermögen",
+          "ipa": "fɛɾmˈøːɡən",
+          "meaning": "wealth; assets"
+        },
+        {
+          "word": "einfach",
+          "ipa": "ˈaɪnfˌax",
+          "meaning": "simply; easily"
+        }
+      ]
     },
     {
       "de": "Mit der klaren Definition des Privateigentums war auch eindeutig, wem was gehört.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Das machte die Besteuerung administrativ relativ einfach.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "machen",
+          "ipa": "mˈaxən",
+          "meaning": "to make; to do"
+        },
+        {
+          "word": "einfach",
+          "ipa": "ˈaɪnfˌax",
+          "meaning": "simply; easily"
+        },
+        {
+          "word": "relativ",
+          "ipa": "rˌeːlatˈiːf",
+          "meaning": "relatively"
+        }
+      ]
     },
     {
       "de": "Und das gilt bis heute:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "heute",
+          "ipa": "hˈɔøtə",
+          "meaning": "today"
+        }
+      ]
     },
     {
       "de": "Bei einer Erbschaft gibt es einen Zeitpunkt, an dem das Vermögen geschätzt und dann besteuert wird.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Erbschaft",
+          "ipa": "ɛɾpʃˈaft",
+          "meaning": "inheritance"
+        },
+        {
+          "word": "Vermögen",
+          "ipa": "fɛɾmˈøːɡən",
+          "meaning": "wealth; assets"
+        },
+        {
+          "word": "Zeitpunkt",
+          "ipa": "tsˈaɪtpˌʊŋkt",
+          "meaning": "point in time"
+        },
+        {
+          "word": "besteuern",
+          "ipa": "bəʃtˈɔøɜn",
+          "meaning": "to tax"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "Deutschland hatte unmittelbar nach dem Zweiten Weltkrieg zeitweise Erbschaftsteuersätze von 50 bis 60 Prozent.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        }
+      ]
     },
     {
       "de": "Alexander Rüstow, einer der Gründerväter des Ordoliberalismus, war sogar für eine Erbschaftsteuer von 100 Prozent.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        },
+        {
+          "word": "sogar",
+          "ipa": "zoːɡˈɑːɾ",
+          "meaning": "even"
+        }
+      ]
     },
     {
       "de": "Ich unterscheide",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Konservative und Liberale deshalb gern danach, wie sie zur Erbschaftsteuer stehen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "deshalb",
+          "ipa": "dɛshˈalp",
+          "meaning": "therefore"
+        }
+      ]
     },
     {
       "de": "Konservative wünschen – und das ist in ihrem kohärenten Weltbild durchaus folgerichtig – die Erhaltung des Bestehenden und damit eher keine Erbschaftsteuer.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "damit",
+          "ipa": "dɑːmˈɪt",
+          "meaning": "with it; so that"
+        },
+        {
+          "word": "eher",
+          "ipa": "ˈeːɜ",
+          "meaning": "rather; more likely"
+        }
+      ]
     },
     {
       "de": "Liberale wollen Chancengleichheit und die Durchsetzung der Besten und Leistungsfähigsten.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "wollen",
+          "ipa": "vˈɔlən",
+          "meaning": "to want"
+        }
+      ]
     },
     {
       "de": "Wenn man das konsequent zu Ende denkt, landet man bei einer 100-prozentigen Erbschaftsteuer:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Ende",
+          "ipa": "ˈɛndə",
+          "meaning": "end"
+        }
+      ]
     },
     {
       "de": "Alle sollten bei null starten und nicht durch das Glück der Geburt einen Vorsprung haben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "sollen",
+          "ipa": "zˈɔlən",
+          "meaning": "should; to be supposed to"
+        }
+      ]
     },
     {
       "de": "»Es wäre wichtig, einen lebenslangen Freibetrag zu haben«",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "ZEIT: Jetzt einmal in eine positive Richtung gedacht: Ich folge Ihnen, dass große Vermögen nicht völlig unangetastet bleiben sollten.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Vermögen",
+          "ipa": "fɛɾmˈøːɡən",
+          "meaning": "wealth; assets"
+        },
+        {
+          "word": "sollen",
+          "ipa": "zˈɔlən",
+          "meaning": "should; to be supposed to"
+        },
+        {
+          "word": "groß",
+          "ipa": "ɡɾˈoːs",
+          "meaning": "large; big"
+        },
+        {
+          "word": "einmal",
+          "ipa": "ˈaɪnmˌɑːl",
+          "meaning": "once"
+        },
+        {
+          "word": "jetzt",
+          "ipa": "jˈɛtst",
+          "meaning": "now"
+        }
+      ]
     },
     {
       "de": "Aber brauchen wir vielleicht eine politische Kultur, in der man stolz darauf ist, etwas für die Allgemeinheit zu geben – ähnlich wie man stolz darauf ist, eine Stiftung zu gründen?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "brauchen",
+          "ipa": "bɾˈaʊxən",
+          "meaning": "to need"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "darauf",
+          "ipa": "dɑːrˈaʊf",
+          "meaning": "thereafter; on it"
+        },
+        {
+          "word": "vielleicht",
+          "ipa": "fɪlˈaɪçt",
+          "meaning": "perhaps; maybe"
+        }
+      ]
     },
     {
       "de": "Rehm: Es gibt Bewegungen von Millionenerben, die sagen, besteuert uns mehr.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "besteuern",
+          "ipa": "bəʃtˈɔøɜn",
+          "meaning": "to tax"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "mehr",
+          "ipa": "mˈeːɾ",
+          "meaning": "more"
+        }
+      ]
     },
     {
       "de": "In Südkorea hatten wir vor nicht so langer Zeit einen Fall von Millionenerben, die gesagt haben, wir zahlen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Fall",
+          "ipa": "fˈal",
+          "meaning": "case"
+        },
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "zahlen",
+          "ipa": "tsˈɑːlən",
+          "meaning": "to pay"
+        }
+      ]
     },
     {
       "de": "Haben Sie noch im Kopf, welches Unternehmen das war?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Unternehmen",
+          "ipa": "ˌʊntɜnˈeːmən",
+          "meaning": "company; business"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        }
+      ]
     },
     {
       "de": "ZEIT: Die Samsung-Erben haben gesagt, wir sind stolz darauf, Milliarden zahlen zu müssen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "müssen",
+          "ipa": "mˈʏsən",
+          "meaning": "to have to; must"
+        },
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "zahlen",
+          "ipa": "tsˈɑːlən",
+          "meaning": "to pay"
+        },
+        {
+          "word": "darauf",
+          "ipa": "dɑːrˈaʊf",
+          "meaning": "thereafter; on it"
+        }
+      ]
     },
     {
       "de": "Wie haben die das denn finanziert?",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Rehm:",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Aus den Erträgen, aus den zukünftigen Gewinnen.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Die Steuer ist ja nicht zum Zeitpunkt des Erbes fällig, sonst droht die Verstaatlichung.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Erbe",
+          "ipa": "ˈɛɾbə",
+          "meaning": "inheritance"
+        },
+        {
+          "word": "Steuer",
+          "ipa": "ʃtˈɔøɜ",
+          "meaning": "tax"
+        },
+        {
+          "word": "Zeitpunkt",
+          "ipa": "tsˈaɪtpˌʊŋkt",
+          "meaning": "point in time"
+        }
+      ]
     },
     {
       "de": "Sie wird bei Bedarf gestundet.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Das Steuersystem hat Möglichkeiten, die sofortige Fälligkeit auszusetzen, sodass man später in Teilbeträgen aus den Erträgen profitabler Unternehmen diese Steuerlast bezahlen kann.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Möglichkeit",
+          "ipa": "mˈøːklɪçkˌaɪt",
+          "meaning": "possibility"
+        },
+        {
+          "word": "Unternehmen",
+          "ipa": "ˌʊntɜnˈeːmən",
+          "meaning": "company; business"
+        }
+      ]
     },
     {
       "de": "Und das ist genau so, wie es laufen soll.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "sollen",
+          "ipa": "zˈɔlən",
+          "meaning": "should; to be supposed to"
+        }
+      ]
     },
     {
       "de": "Wenn ich ein Einkommen habe, das mir zufällt – sei es eine Villa oder ein großes Unternehmen –, dann ziehe ich daraus einen Nutzen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Einkommen",
+          "ipa": "ˈaɪnkˌɔmən",
+          "meaning": "income"
+        },
+        {
+          "word": "Unternehmen",
+          "ipa": "ˌʊntɜnˈeːmən",
+          "meaning": "company; business"
+        },
+        {
+          "word": "groß",
+          "ipa": "ɡɾˈoːs",
+          "meaning": "large; big"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "Ein Teil davon soll mir auch zufallen, weil ich das von meinen Eltern bekommen habe.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Eltern",
+          "ipa": "ˈɛltɜn",
+          "meaning": "parents"
+        },
+        {
+          "word": "Teil",
+          "ipa": "tˈaɪl",
+          "meaning": "part"
+        },
+        {
+          "word": "bekommen",
+          "ipa": "bəkˈɔmən",
+          "meaning": "to get; to receive"
+        },
+        {
+          "word": "sollen",
+          "ipa": "zˈɔlən",
+          "meaning": "should; to be supposed to"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Aber einen Teil kann ich der Gemeinschaft zurückgeben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Teil",
+          "ipa": "tˈaɪl",
+          "meaning": "part"
+        }
+      ]
     },
     {
       "de": "ZEIT: Was wäre Ihr Ratschlag an die deutsche Regierung:",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Wie müsste man das deutsche Erbrecht sanft reformieren, damit Sie sagen, das war jetzt ganz schlau?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "ganz",
+          "ipa": "ɡˈants",
+          "meaning": "quite; entirely"
+        },
+        {
+          "word": "jetzt",
+          "ipa": "jˈɛtst",
+          "meaning": "now"
+        }
+      ]
     },
     {
       "de": "Rehm: Ich glaube, vorher müssen wir noch ganz kurz über das Geschlecht sprechen, weil Frauen und Männer sehr unterschiedlich erben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frau",
+          "ipa": "frˈaʊ",
+          "meaning": "woman"
+        },
+        {
+          "word": "Mann",
+          "ipa": "mˈan",
+          "meaning": "man"
+        },
+        {
+          "word": "erben",
+          "ipa": "ˈɛɾbən",
+          "meaning": "to inherit"
+        },
+        {
+          "word": "glauben",
+          "ipa": "ɡlˈaʊbən",
+          "meaning": "to believe"
+        },
+        {
+          "word": "müssen",
+          "ipa": "mˈʏsən",
+          "meaning": "to have to; must"
+        },
+        {
+          "word": "sprechen",
+          "ipa": "ʃpɾˈɛçən",
+          "meaning": "to speak"
+        },
+        {
+          "word": "ganz",
+          "ipa": "ɡˈants",
+          "meaning": "quite; entirely"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        },
+        {
+          "word": "sehr",
+          "ipa": "zˈeːɾ",
+          "meaning": "very"
+        }
+      ]
     },
     {
       "de": "Was wir aus den Daten wissen, ist, dass Frauen häufiger erben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Datum",
+          "ipa": "dˈɑtuːm",
+          "meaning": "data; figure"
+        },
+        {
+          "word": "Frau",
+          "ipa": "frˈaʊ",
+          "meaning": "woman"
+        },
+        {
+          "word": "erben",
+          "ipa": "ˈɛɾbən",
+          "meaning": "to inherit"
+        },
+        {
+          "word": "wissen",
+          "ipa": "vˈɪsən",
+          "meaning": "to know"
+        },
+        {
+          "word": "häufig",
+          "ipa": "hˈɔøfɪç",
+          "meaning": "frequently; often"
+        }
+      ]
     },
     {
       "de": "Das hängt vermutlich damit zusammen, dass sie häufig ihre Ehemänner überleben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "damit",
+          "ipa": "dɑːmˈɪt",
+          "meaning": "with it; so that"
+        },
+        {
+          "word": "häufig",
+          "ipa": "hˈɔøfɪç",
+          "meaning": "frequently; often"
+        }
+      ]
     },
     {
       "de": "Sie erben dann quasi einmal vom Mann und einmal von den Eltern, und dadurch wird es in der Summe mehr.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Eltern",
+          "ipa": "ˈɛltɜn",
+          "meaning": "parents"
+        },
+        {
+          "word": "Mann",
+          "ipa": "mˈan",
+          "meaning": "man"
+        },
+        {
+          "word": "erben",
+          "ipa": "ˈɛɾbən",
+          "meaning": "to inherit"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "dadurch",
+          "ipa": "dɑːdˈʊɐç",
+          "meaning": "thereby; as a result"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        },
+        {
+          "word": "einmal",
+          "ipa": "ˈaɪnmˌɑːl",
+          "meaning": "once"
+        },
+        {
+          "word": "mehr",
+          "ipa": "mˈeːɾ",
+          "meaning": "more"
+        }
+      ]
     },
     {
       "de": "Aber tatsächlich sehen wir recht deutlich, dass Männer größere Summen erben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mann",
+          "ipa": "mˈan",
+          "meaning": "man"
+        },
+        {
+          "word": "erben",
+          "ipa": "ˈɛɾbən",
+          "meaning": "to inherit"
+        },
+        {
+          "word": "groß",
+          "ipa": "ɡɾˈoːs",
+          "meaning": "large; big"
+        },
+        {
+          "word": "deutlich",
+          "ipa": "dˈɔøtlɪç",
+          "meaning": "clearly; markedly"
+        },
+        {
+          "word": "tatsächlich",
+          "ipa": "tˈatzɛçlˌɪç",
+          "meaning": "actually; in fact"
+        }
+      ]
     },
     {
       "de": "Und das sehen wir sogar in den administrativen Daten, die wir von der Erbschaftsteuer haben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Datum",
+          "ipa": "dˈɑtuːm",
+          "meaning": "data; figure"
+        },
+        {
+          "word": "sogar",
+          "ipa": "zoːɡˈɑːɾ",
+          "meaning": "even"
+        }
+      ]
     },
     {
       "de": "Das heißt: Männer erben größere Summen und häufiger Betriebsvermögen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mann",
+          "ipa": "mˈan",
+          "meaning": "man"
+        },
+        {
+          "word": "erben",
+          "ipa": "ˈɛɾbən",
+          "meaning": "to inherit"
+        },
+        {
+          "word": "groß",
+          "ipa": "ɡɾˈoːs",
+          "meaning": "large; big"
+        },
+        {
+          "word": "häufig",
+          "ipa": "hˈɔøfɪç",
+          "meaning": "frequently; often"
+        }
+      ]
     },
     {
       "de": "Dazu gibt es spannende Forschungen aus dem Max-Planck-Institut für Gesellschaftsforschung, die zeigen, dass durch die ungleiche Vererbung und Schenkung von Betriebsvermögen an Männer eine geschlechtsspezifische Steuerlücke entsteht, weil Männer häufiger größere Volumina und Betriebsvermögen erben und darauf weniger Steuern zahlen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mann",
+          "ipa": "mˈan",
+          "meaning": "man"
+        },
+        {
+          "word": "Steuer",
+          "ipa": "ʃtˈɔøɜ",
+          "meaning": "tax"
+        },
+        {
+          "word": "erben",
+          "ipa": "ˈɛɾbən",
+          "meaning": "to inherit"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "zahlen",
+          "ipa": "tsˈɑːlən",
+          "meaning": "to pay"
+        },
+        {
+          "word": "zeigen",
+          "ipa": "tsˈaɪɡən",
+          "meaning": "to show"
+        },
+        {
+          "word": "groß",
+          "ipa": "ɡɾˈoːs",
+          "meaning": "large; big"
+        },
+        {
+          "word": "darauf",
+          "ipa": "dɑːrˈaʊf",
+          "meaning": "thereafter; on it"
+        },
+        {
+          "word": "häufig",
+          "ipa": "hˈɔøfɪç",
+          "meaning": "frequently; often"
+        }
+      ]
     },
     {
       "de": "ZEIT: Also: Männer erben öfter Unternehmen als Frauen, Frauen sind aber häufiger als Erbinnen eingesetzt als Männer, weil sie ihre Ehemänner überleben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frau",
+          "ipa": "frˈaʊ",
+          "meaning": "woman"
+        },
+        {
+          "word": "Mann",
+          "ipa": "mˈan",
+          "meaning": "man"
+        },
+        {
+          "word": "Unternehmen",
+          "ipa": "ˌʊntɜnˈeːmən",
+          "meaning": "company; business"
+        },
+        {
+          "word": "erben",
+          "ipa": "ˈɛɾbən",
+          "meaning": "to inherit"
+        },
+        {
+          "word": "aber",
+          "ipa": "ˈɑːbɜ",
+          "meaning": "however; but"
+        },
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        },
+        {
+          "word": "häufig",
+          "ipa": "hˈɔøfɪç",
+          "meaning": "frequently; often"
+        }
+      ]
     },
     {
       "de": "Aber was folgt daraus?",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Rehm: Was daraus folgt, ist eben die Antwort auf Ihre Frage:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "eben",
+          "ipa": "ˈeːbən",
+          "meaning": "just; precisely"
+        }
+      ]
     },
     {
       "de": "Wie kann man das Steuersystem reformieren, damit es fairer wird?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "fair",
+          "ipa": "fˈɛːɾ",
+          "meaning": "fairly; justly"
+        }
+      ]
     },
     {
       "de": "Was wir sicher nicht machen werden, ist, den Unternehmen vorzuschreiben, wem sie was zu vererben haben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Unternehmen",
+          "ipa": "ˌʊntɜnˈeːmən",
+          "meaning": "company; business"
+        },
+        {
+          "word": "machen",
+          "ipa": "mˈaxən",
+          "meaning": "to make; to do"
+        },
+        {
+          "word": "vererben",
+          "ipa": "fɛɾˈɛɾbən",
+          "meaning": "to bequeath; to pass on by inheritance"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Aber aus staatlicher Sicht können wir das Erbschaftsteuerrecht so gestalten, dass nicht ausgerechnet die Reichen, die dann auch noch Männer sind, bevorzugt werden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mann",
+          "ipa": "mˈan",
+          "meaning": "man"
+        },
+        {
+          "word": "Sicht",
+          "ipa": "zˈɪçt",
+          "meaning": "view; perspective"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        }
+      ]
     },
     {
       "de": "Insofern wäre aus meiner Sicht einer der zentralen Schritte, dass man einen Lebensfreibetrag erhält, dass also nicht diejenigen, die gut planen, alle zehn Jahre steuerfrei schenken können.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Jahr",
+          "ipa": "jˈɑːɾ",
+          "meaning": "year"
+        },
+        {
+          "word": "Sicht",
+          "ipa": "zˈɪçt",
+          "meaning": "view; perspective"
+        },
+        {
+          "word": "erhalten",
+          "ipa": "ɛɾhˈaltən",
+          "meaning": "to receive; to retain"
+        },
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        }
+      ]
     },
     {
       "de": "Derzeit können Kinder alle zehn Jahre 400.000 Euro steuerfrei bekommen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Euro",
+          "ipa": "ˈɔøroː",
+          "meaning": "euro"
+        },
+        {
+          "word": "Jahr",
+          "ipa": "jˈɑːɾ",
+          "meaning": "year"
+        },
+        {
+          "word": "Kind",
+          "ipa": "kˈɪnt",
+          "meaning": "child"
+        },
+        {
+          "word": "bekommen",
+          "ipa": "bəkˈɔmən",
+          "meaning": "to get; to receive"
+        },
+        {
+          "word": "derzeit",
+          "ipa": "dˈɛɾtsaɪt",
+          "meaning": "currently"
+        }
+      ]
     },
     {
       "de": "Aber kein Mensch braucht alle zehn Jahre 400.000 Euro, um über die Runden zu kommen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Euro",
+          "ipa": "ˈɔøroː",
+          "meaning": "euro"
+        },
+        {
+          "word": "Jahr",
+          "ipa": "jˈɑːɾ",
+          "meaning": "year"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "brauchen",
+          "ipa": "bɾˈaʊxən",
+          "meaning": "to need"
+        },
+        {
+          "word": "kommen",
+          "ipa": "kˈɔmən",
+          "meaning": "to come"
+        }
+      ]
     },
     {
       "de": "ZEIT: Sie hatten vorhin im Vorgespräch gesagt – das fand ich sehr lustig –, draußen vor der Tür hätten Sie diskutiert mit den Kollegen, die auch nicht so sicher sind, ob sie mal was erben werden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "erben",
+          "ipa": "ˈɛɾbən",
+          "meaning": "to inherit"
+        },
+        {
+          "word": "finden",
+          "ipa": "fˈɪndən",
+          "meaning": "to find"
+        },
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "sehr",
+          "ipa": "zˈeːɾ",
+          "meaning": "very"
+        }
+      ]
     },
     {
       "de": "Dann meinten Sie, wenn sie es jetzt noch nicht wissen, kann es nicht viel sein.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "wissen",
+          "ipa": "vˈɪsən",
+          "meaning": "to know"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        },
+        {
+          "word": "jetzt",
+          "ipa": "jˈɛtst",
+          "meaning": "now"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        }
+      ]
     },
     {
       "de": "Sonst hätte man schon diese Überschreibungskaskade wahrgenommen in den letzten Jahren.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Jahr",
+          "ipa": "jˈɑːɾ",
+          "meaning": "year"
+        },
+        {
+          "word": "schon",
+          "ipa": "ʃˈoːn",
+          "meaning": "already"
+        }
+      ]
     },
     {
       "de": "Rehm: Sie hätten schon deutliche Geschenke bekommen, wenn sie am obersten Ende landen würden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Ende",
+          "ipa": "ˈɛndə",
+          "meaning": "end"
+        },
+        {
+          "word": "bekommen",
+          "ipa": "bəkˈɔmən",
+          "meaning": "to get; to receive"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "schon",
+          "ipa": "ʃˈoːn",
+          "meaning": "already"
+        }
+      ]
     },
     {
       "de": "ZEIT: Tipp:",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Leute, wenn ihr über 30 seid und euch noch niemand 400.000 Euro überschrieben hat – dann ist da nicht viel.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Euro",
+          "ipa": "ˈɔøroː",
+          "meaning": "euro"
+        },
+        {
+          "word": "Leute",
+          "ipa": "lˈɔøtə",
+          "meaning": "people"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        }
+      ]
     },
     {
       "de": "Rehm: Dann könnt ihr ruhig für eine hohe Erbschaftsteuer sein, denn sie wird euch nicht treffen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "hoch",
+          "ipa": "hˈoːx",
+          "meaning": "high"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "Das Buch von Julia Friedrichs, Wir Erben, fand ich übrigens auch sehr gut.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Erbe",
+          "ipa": "ˈɛɾbə",
+          "meaning": "inheritance"
+        },
+        {
+          "word": "finden",
+          "ipa": "fˈɪndən",
+          "meaning": "to find"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "sehr",
+          "ipa": "zˈeːɾ",
+          "meaning": "very"
+        }
+      ]
     },
     {
       "de": "Sie beschreibt, wie sie Anfang, Mitte 30 beobachtet, dass Kolleginnen oder Bekannte plötzlich in Eigentumswohnungen leben, obwohl offensichtlich noch keine hohen Einkommen dahinterstehen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Einkommen",
+          "ipa": "ˈaɪnkˌɔmən",
+          "meaning": "income"
+        },
+        {
+          "word": "leben",
+          "ipa": "lˈeːbən",
+          "meaning": "to live"
+        },
+        {
+          "word": "hoch",
+          "ipa": "hˈoːx",
+          "meaning": "high"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        }
+      ]
     },
     {
       "de": "Man merkt:",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Da hat jemand angefangen, zu erben oder Schenkungen zu erhalten.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "erben",
+          "ipa": "ˈɛɾbən",
+          "meaning": "to inherit"
+        },
+        {
+          "word": "erhalten",
+          "ipa": "ɛɾhˈaltən",
+          "meaning": "to receive; to retain"
+        }
+      ]
     },
     {
       "de": "Ich glaube, dass die Mehrheit der Menschen diese Ungleichheit wahrnimmt und merkt, dass sich dadurch Unterschiede auftun, die nicht mehr mit unserem Gerechtigkeitsempfinden zusammenpassen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "glauben",
+          "ipa": "ɡlˈaʊbən",
+          "meaning": "to believe"
+        },
+        {
+          "word": "dadurch",
+          "ipa": "dɑːdˈʊɐç",
+          "meaning": "thereby; as a result"
+        },
+        {
+          "word": "mehr",
+          "ipa": "mˈeːɾ",
+          "meaning": "more"
+        }
+      ]
     },
     {
       "de": "Und sehr viele dieser Erbinnen und Erben können auch nichts dafür.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Erbe",
+          "ipa": "ˈɛɾbə",
+          "meaning": "inheritance"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "dafür",
+          "ipa": "dɑːfˈyːɾ",
+          "meaning": "for it; in favor of it"
+        },
+        {
+          "word": "sehr",
+          "ipa": "zˈeːɾ",
+          "meaning": "very"
+        }
+      ]
     },
     {
       "de": "Sie haben sich ihre Eltern nicht ausgesucht, und ihnen ist das oft sogar unangenehm.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Eltern",
+          "ipa": "ˈɛltɜn",
+          "meaning": "parents"
+        },
+        {
+          "word": "sogar",
+          "ipa": "zoːɡˈɑːɾ",
+          "meaning": "even"
+        }
+      ]
     },
     {
       "de": "Da kommen Scham und Dankbarkeit zusammen – diese Verquickung von Emotionen, über die wir am Anfang gesprochen haben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "kommen",
+          "ipa": "kˈɔmən",
+          "meaning": "to come"
+        },
+        {
+          "word": "sprechen",
+          "ipa": "ʃpɾˈɛçən",
+          "meaning": "to speak"
+        }
+      ]
     },
     {
       "de": "Ich glaube, dass ein faires System diese Emotionen deutlich verbessern könnte.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "glauben",
+          "ipa": "ɡlˈaʊbən",
+          "meaning": "to believe"
+        },
+        {
+          "word": "deutlich",
+          "ipa": "dˈɔøtlɪç",
+          "meaning": "clearly; markedly"
+        }
+      ]
     },
     {
       "de": "Wenn das System als fair wahrgenommen wird, würde das schon sehr viel helfen bei der wahrgenommenen Ungerechtigkeit.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "fair",
+          "ipa": "fˈɛːɾ",
+          "meaning": "fairly; justly"
+        },
+        {
+          "word": "schon",
+          "ipa": "ʃˈoːn",
+          "meaning": "already"
+        },
+        {
+          "word": "sehr",
+          "ipa": "zˈeːɾ",
+          "meaning": "very"
+        },
+        {
+          "word": "viel",
+          "ipa": "fˈiːl",
+          "meaning": "much; a lot"
+        }
+      ]
     },
     {
       "de": "Deswegen wäre es aus meiner Sicht wichtig, einen lebenslangen Freibetrag zu haben und nicht auch noch Steuerplanung und -vermeidung zu belohnen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Sicht",
+          "ipa": "zˈɪçt",
+          "meaning": "view; perspective"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        }
+      ]
     },
     {
       "de": "ZEIT: Wie hoch wäre ein Lebensfreibetrag?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "hoch",
+          "ipa": "hˈoːx",
+          "meaning": "highly"
+        }
+      ]
     },
     {
       "de": "Rehm: Ja, das ist eine demokratische Frage.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        }
+      ]
     },
     {
       "de": "Ich würde mich ungern festlegen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "ZEIT: 100.000 oder eine Million?",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Rehm:",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Man müsste demokratisch entscheiden, was braucht man als Startkapital?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "brauchen",
+          "ipa": "bɾˈaʊxən",
+          "meaning": "to need"
+        }
+      ]
     },
     {
       "de": "Womit kann ein Mensch gut leben?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "leben",
+          "ipa": "lˈeːbən",
+          "meaning": "to live"
+        }
+      ]
     },
     {
       "de": "Das wäre meine Logik.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Logik",
+          "ipa": "lˈoːɡɪk",
+          "meaning": "logic"
+        }
+      ]
     },
     {
       "de": "ZEIT: Das Leben lang gut leben oder ein Startkapital, um seine Eisdiele zu gründen?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "leben",
+          "ipa": "lˈeːbən",
+          "meaning": "to live"
+        }
+      ]
     },
     {
       "de": "Rehm: Den Zeitpunkt würde ich nicht festlegen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Zeitpunkt",
+          "ipa": "tsˈaɪtpˌʊŋkt",
+          "meaning": "point in time"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Das ist selbstverständlich den Erblasserinnen und Erblassern überlassen, wann sie das machen wollen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "machen",
+          "ipa": "mˈaxən",
+          "meaning": "to make; to do"
+        },
+        {
+          "word": "wollen",
+          "ipa": "vˈɔlən",
+          "meaning": "to want"
+        }
+      ]
     },
     {
       "de": "Aber das wäre die Frage, die man sich als Gesellschaft stellen müsste: Was braucht man, wenn man das Glück hat, solche Eltern zu haben, um einen guten Start zu bekommen?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Eltern",
+          "ipa": "ˈɛltɜn",
+          "meaning": "parents"
+        },
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        },
+        {
+          "word": "bekommen",
+          "ipa": "bəkˈɔmən",
+          "meaning": "to get; to receive"
+        },
+        {
+          "word": "brauchen",
+          "ipa": "bɾˈaʊxən",
+          "meaning": "to need"
+        }
+      ]
     },
     {
       "de": "Fair ist es natürlich nicht im Vergleich zu denen, die nichts bekommen, aber was ist ein angemessener Betrag für einen guten Start?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Vergleich",
+          "ipa": "fɛɾɡlˈaɪç",
+          "meaning": "comparison"
+        },
+        {
+          "word": "bekommen",
+          "ipa": "bəkˈɔmən",
+          "meaning": "to get; to receive"
+        },
+        {
+          "word": "fair",
+          "ipa": "fˈɛːɾ",
+          "meaning": "fairly; justly"
+        },
+        {
+          "word": "natürlich",
+          "ipa": "nɑːtˈyːɾlɪç",
+          "meaning": "naturally; of course"
+        }
+      ]
     },
     {
       "de": "Das kann jeder und jede für sich beantworten.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Wenn Sie mich festnageln: Ich bin da ziemlich sicher am unteren Ende mit dem, was ich für angemessen halte – auch, weil ich nicht erbe oder jedenfalls nicht groß erbe.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Ende",
+          "ipa": "ˈɛndə",
+          "meaning": "end"
+        },
+        {
+          "word": "erben",
+          "ipa": "ˈɛɾbən",
+          "meaning": "to inherit"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "ZEIT: Ist das nicht auch eine Identitätsfrage, zu welchem Standpunkt",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "man kommt in dieser ganzen Debatte?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "kommen",
+          "ipa": "kˈɔmən",
+          "meaning": "to come"
+        }
+      ]
     },
     {
       "de": "Sie sind Wissenschaftlerin, Sie abstrahieren natürlich von Ihren privaten Verhältnissen, aber spielt das eine Rolle?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "natürlich",
+          "ipa": "nɑːtˈyːɾlɪç",
+          "meaning": "naturally; of course"
+        }
+      ]
     },
     {
       "de": "Wenn man selber nichts erbt, ist man dann eher revolutionärer Stimmung, als wenn man etwas erbt?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "erben",
+          "ipa": "ˈɛɾbən",
+          "meaning": "to inherit"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        },
+        {
+          "word": "eher",
+          "ipa": "ˈeːɜ",
+          "meaning": "rather; more likely"
+        }
+      ]
     },
     {
       "de": "Rehm: Das ist möglich.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Ich kann es nicht bestätigen, weil wir durchaus auch große Erbinnenkoalitionen haben, die sagen:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "groß",
+          "ipa": "ɡɾˈoːs",
+          "meaning": "large; big"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Besteuert uns.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "besteuern",
+          "ipa": "bəʃtˈɔøɜn",
+          "meaning": "to tax"
+        }
+      ]
     },
     {
       "de": "Ich glaube, es gibt die ganze Bandbreite durch die gesamte Gesellschaft, am unteren wie am oberen Ende.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Ende",
+          "ipa": "ˈɛndə",
+          "meaning": "end"
+        },
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "glauben",
+          "ipa": "ɡlˈaʊbən",
+          "meaning": "to believe"
+        }
+      ]
     },
     {
       "de": "Die Kollegin von Ihnen hat mir erzählt, dass sie nichts erbt und froh darüber ist, weil sie sich alles selbst erarbeitet hat.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "erben",
+          "ipa": "ˈɛɾbən",
+          "meaning": "to inherit"
+        },
+        {
+          "word": "selbst",
+          "ipa": "zˈɛlpst",
+          "meaning": "oneself; even"
+        }
+      ]
     },
     {
       "de": "Sie ist nach Paris gegangen, hat dort 20 Jahre gearbeitet und etwas geschaffen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Jahr",
+          "ipa": "jˈɑːɾ",
+          "meaning": "year"
+        },
+        {
+          "word": "arbeiten",
+          "ipa": "ˈaɾbaɪtən",
+          "meaning": "to work"
+        },
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        },
+        {
+          "word": "schaffen",
+          "ipa": "ʃˈafən",
+          "meaning": "to manage; to create"
+        }
+      ]
     },
     {
       "de": "Dieses Erleben, es selbst zu schaffen und sich selbst etwas zu erarbeiten, eine Position zu erarbeiten, kann einem auch niemand nehmen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "schaffen",
+          "ipa": "ʃˈafən",
+          "meaning": "to manage; to create"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "selbst",
+          "ipa": "zˈɛlpst",
+          "meaning": "oneself; even"
+        }
+      ]
     },
     {
       "de": "Als Gesellschaft müssen wir, glaube ich, diesen Spagat hinbekommen:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        },
+        {
+          "word": "glauben",
+          "ipa": "ɡlˈaʊbən",
+          "meaning": "to believe"
+        },
+        {
+          "word": "müssen",
+          "ipa": "mˈʏsən",
+          "meaning": "to have to; must"
+        }
+      ]
     },
     {
       "de": "Wie viel Sicherheit wollen wir Kindern von reicheren Eltern geben, und wie viele Chancen wollen wir ihnen lassen, sich selbst zu beweisen und etwas zu schaffen?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Eltern",
+          "ipa": "ˈɛltɜn",
+          "meaning": "parents"
+        },
+        {
+          "word": "Kind",
+          "ipa": "kˈɪnt",
+          "meaning": "child"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "lassen",
+          "ipa": "lˈasən",
+          "meaning": "to let; to allow"
+        },
+        {
+          "word": "schaffen",
+          "ipa": "ʃˈafən",
+          "meaning": "to manage; to create"
+        },
+        {
+          "word": "wollen",
+          "ipa": "vˈɔlən",
+          "meaning": "to want"
+        },
+        {
+          "word": "selbst",
+          "ipa": "zˈɛlpst",
+          "meaning": "oneself; even"
+        }
+      ]
     },
     {
       "de": "Deshalb würde ich bei diesem Lebensfreibetrag, also wenn wir diese Zehnjahresregel abschaffen, eher niedrig ansetzen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        },
+        {
+          "word": "deshalb",
+          "ipa": "dɛshˈalp",
+          "meaning": "therefore"
+        },
+        {
+          "word": "eher",
+          "ipa": "ˈeːɜ",
+          "meaning": "rather; more likely"
+        }
+      ]
     },
     {
       "de": "Ein anderer Grund dafür ist – jetzt aus einer rein egoistischen Perspektive als Wissenschaftlerin –, dass ich so gerne die Daten hätte.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Datum",
+          "ipa": "dˈɑtuːm",
+          "meaning": "data; figure"
+        },
+        {
+          "word": "Grund",
+          "ipa": "ɡɾˈʊnt",
+          "meaning": "reason; basis"
+        },
+        {
+          "word": "Perspektive",
+          "ipa": "pˌɛɾspɛktˈiːvə",
+          "meaning": "perspective"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        },
+        {
+          "word": "dafür",
+          "ipa": "dɑːfˈyːɾ",
+          "meaning": "for it; in favor of it"
+        },
+        {
+          "word": "jetzt",
+          "ipa": "jˈɛtst",
+          "meaning": "now"
+        }
+      ]
     },
     {
       "de": "Je weiter wir mit dem Freibetrag nach unten gehen, desto besser könnten wir wenigstens über die Erbschaftsteuer Daten erhalten.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Datum",
+          "ipa": "dˈɑtuːm",
+          "meaning": "data; figure"
+        },
+        {
+          "word": "erhalten",
+          "ipa": "ɛɾhˈaltən",
+          "meaning": "to receive; to retain"
+        },
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        },
+        {
+          "word": "weit",
+          "ipa": "vˈaɪt",
+          "meaning": "far; considerably"
+        }
+      ]
     },
     {
       "de": "Wenn wir schon über die Vermögensteuer fast nichts bekommen, könnten wir zumindest über die Erbschaftsteuer Daten gewinnen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Datum",
+          "ipa": "dˈɑtuːm",
+          "meaning": "data; figure"
+        },
+        {
+          "word": "bekommen",
+          "ipa": "bəkˈɔmən",
+          "meaning": "to get; to receive"
+        },
+        {
+          "word": "schon",
+          "ipa": "ʃˈoːn",
+          "meaning": "already"
+        }
+      ]
     },
     {
       "de": "Von mir aus kann der Steuersatz dann bei null Prozent liegen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        },
+        {
+          "word": "liegen",
+          "ipa": "lˈiːɡən",
+          "meaning": "to lie; to be situated"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "Oder bei 0,0001 Prozent, sodass man es kaum merkt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        }
+      ]
     },
     {
       "de": "Aber ich hätte so gerne diese administrativen Daten.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Datum",
+          "ipa": "dˈɑtuːm",
+          "meaning": "data; figure"
+        }
+      ]
     },
     {
       "de": "Das wäre tatsächlich ein wichtiger Schritt, dass die Politik es schafft, die bestehenden Daten zumindest mit anonymisierten IDs zu verknüpfen, dann könnten wir die Daten auswerten und dadurch überzeugendere Aussagen treffen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Datum",
+          "ipa": "dˈɑtuːm",
+          "meaning": "data; figure"
+        },
+        {
+          "word": "schaffen",
+          "ipa": "ʃˈafən",
+          "meaning": "to manage; to create"
+        },
+        {
+          "word": "dadurch",
+          "ipa": "dɑːdˈʊɐç",
+          "meaning": "thereby; as a result"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        },
+        {
+          "word": "tatsächlich",
+          "ipa": "tˈatzɛçlˌɪç",
+          "meaning": "actually; in fact"
+        }
+      ]
     },
     {
       "de": "ZEIT: Es braucht also einen Lebensfreibetrag – was noch?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "brauchen",
+          "ipa": "bɾˈaʊxən",
+          "meaning": "to need"
+        },
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        }
+      ]
     },
     {
       "de": "Rehm: Aus meiner Sicht braucht es höhere Steuersätze.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Sicht",
+          "ipa": "zˈɪçt",
+          "meaning": "view; perspective"
+        },
+        {
+          "word": "brauchen",
+          "ipa": "bɾˈaʊxən",
+          "meaning": "to need"
+        },
+        {
+          "word": "hoch",
+          "ipa": "hˈoːx",
+          "meaning": "high"
+        }
+      ]
     },
     {
       "de": "ZEIT: Wir sind jetzt irgendwo zwischen 40 und 50 Prozent Maximalsteuersatz.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        },
+        {
+          "word": "jetzt",
+          "ipa": "jˈɛtst",
+          "meaning": "now"
+        }
+      ]
     },
     {
       "de": "Ist das zu wenig?",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Rehm: Ich bin aus guten Gründen nicht Politikerin, sondern Wissenschaftlerin, weil ich mich mit diesen Fragen nicht vor die Leute stellen muss und dann vor den Wählerinnen verteidigen und mir die Watschen abholen muss.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "Grund",
+          "ipa": "ɡɾˈʊnt",
+          "meaning": "reason; basis"
+        },
+        {
+          "word": "Leute",
+          "ipa": "lˈɔøtə",
+          "meaning": "people"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "Ich finde es nicht gerechtfertigt – das ist meine normative Position, und da kann man wirklich sehr unterschiedlicher Meinung sein –, dass leistungsloses Einkommen, was Erbschaften sind, weniger stark belastet wird als Leistungs- oder Arbeitseinkommen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Einkommen",
+          "ipa": "ˈaɪnkˌɔmən",
+          "meaning": "income"
+        },
+        {
+          "word": "Erbschaft",
+          "ipa": "ɛɾpʃˈaft",
+          "meaning": "inheritance"
+        },
+        {
+          "word": "Meinung",
+          "ipa": "mˈaɪnʊŋ",
+          "meaning": "opinion"
+        },
+        {
+          "word": "finden",
+          "ipa": "fˈɪndən",
+          "meaning": "to find"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "sehr",
+          "ipa": "zˈeːɾ",
+          "meaning": "very"
+        }
+      ]
     },
     {
       "de": "Aber ich verstehe, dass das nicht die Mehrheitsmeinung ist und man damit politisch nicht gewinnt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "damit",
+          "ipa": "dɑːmˈɪt",
+          "meaning": "with it; so that"
+        }
+      ]
     },
     {
       "de": "Das ist meine persönliche Position, und man kann durchaus der Meinung sein, dass man die Familie und diese Bande deutlich stärker gewichtet.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Familie",
+          "ipa": "famˈiːlɪə",
+          "meaning": "family"
+        },
+        {
+          "word": "Meinung",
+          "ipa": "mˈaɪnʊŋ",
+          "meaning": "opinion"
+        },
+        {
+          "word": "deutlich",
+          "ipa": "dˈɔøtlɪç",
+          "meaning": "clearly; markedly"
+        }
+      ]
     },
     {
       "de": "ZEIT: Haben wir etwas vergessen?",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Gibt es noch irgendeinen Punkt, bei dem Sie sagen würden:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        }
+      ]
     },
     {
       "de": "Das müsstet ihr auch beachten?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Ich hätte noch einen: Verfassungsgericht, lasst die Frist lange sein, damit nicht plötzlich gar kein Erbrecht gilt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "lassen",
+          "ipa": "lˈasən",
+          "meaning": "to let; to allow"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        }
+      ]
     },
     {
       "de": "Tipp aus Österreich.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Rehm:",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Auf jeden Fall sollte man die Bevorzugung von Unternehmen abschaffen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Fall",
+          "ipa": "fˈal",
+          "meaning": "case"
+        },
+        {
+          "word": "Unternehmen",
+          "ipa": "ˌʊntɜnˈeːmən",
+          "meaning": "company; business"
+        },
+        {
+          "word": "sollen",
+          "ipa": "zˈɔlən",
+          "meaning": "should; to be supposed to"
+        }
+      ]
     },
     {
       "de": "Das ist aus meiner Sicht wissenschaftlich nicht begründbar.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Sicht",
+          "ipa": "zˈɪçt",
+          "meaning": "view; perspective"
+        }
+      ]
     },
     {
       "de": "Ich bin sehr froh, dass wir nicht über Doppelbesteuerung oder solche vorgeschobenen Scheinargumente reden müssen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "müssen",
+          "ipa": "mˈʏsən",
+          "meaning": "to have to; must"
+        },
+        {
+          "word": "sehr",
+          "ipa": "zˈeːɾ",
+          "meaning": "very"
+        }
+      ]
     },
     {
       "de": "Denn es gibt aus meiner Sicht kein wirtschaftliches Argument, das gegen Erbschaftsteuer spricht.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Sicht",
+          "ipa": "zˈɪçt",
+          "meaning": "view; perspective"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "sprechen",
+          "ipa": "ʃpɾˈɛçən",
+          "meaning": "to speak"
+        }
+      ]
     },
     {
       "de": "Die OECD fordert regelmäßig, dass die Besteuerung von hohen Erbschaften erhöht wird.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Erbschaft",
+          "ipa": "ɛɾpʃˈaft",
+          "meaning": "inheritance"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "hoch",
+          "ipa": "hˈoːx",
+          "meaning": "high"
+        }
+      ]
     },
     {
       "de": "Also eine Organisation, die nun wirklich nicht im Verdacht steht, weit links außen zu stehen oder irgendwelche Verstaatlichungsabsichten zu haben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        },
+        {
+          "word": "weit",
+          "ipa": "vˈaɪt",
+          "meaning": "far; considerably"
+        }
+      ]
     },
     {
       "de": "Erbschaftsteuern sind extrem effiziente Steuern.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Steuer",
+          "ipa": "ʃtˈɔøɜ",
+          "meaning": "tax"
+        }
+      ]
     },
     {
       "de": "Auch Vermögensteuern sind tatsächlich effizient, das ist in der Debatte oft nicht so bekannt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "tatsächlich",
+          "ipa": "tˈatzɛçlˌɪç",
+          "meaning": "actually; in fact"
+        }
+      ]
     },
     {
       "de": "Sie sind relativ einfach zu erheben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "einfach",
+          "ipa": "ˈaɪnfˌax",
+          "meaning": "simply; easily"
+        },
+        {
+          "word": "relativ",
+          "ipa": "rˌeːlatˈiːf",
+          "meaning": "relatively"
+        }
+      ]
     },
     {
       "de": "Erbschaftsteuern sind von den Vermögensteuern noch einmal die einfachsten, weil sie nur einmal erhoben werden müssen und damit relativ leicht zu organisieren sind.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "müssen",
+          "ipa": "mˈʏsən",
+          "meaning": "to have to; must"
+        },
+        {
+          "word": "organisieren",
+          "ipa": "ˌɔɾɡaniːzˈiːrən",
+          "meaning": "to organize"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "damit",
+          "ipa": "dɑːmˈɪt",
+          "meaning": "with it; so that"
+        },
+        {
+          "word": "einmal",
+          "ipa": "ˈaɪnmˌɑːl",
+          "meaning": "once"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        },
+        {
+          "word": "relativ",
+          "ipa": "rˌeːlatˈiːf",
+          "meaning": "relatively"
+        }
+      ]
     },
     {
       "de": "Die Studien, die wir kennen, zeigen auch, dass die Erhebungskosten von Erbschaftsteuern nicht höher sind als bei der Einkommensteuer.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "zeigen",
+          "ipa": "tsˈaɪɡən",
+          "meaning": "to show"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "hoch",
+          "ipa": "hˈoːx",
+          "meaning": "highly"
+        }
+      ]
     },
     {
       "de": "In Schleswig-Holstein gab es dazu einmal eine gute Erhebung.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "einmal",
+          "ipa": "ˈaɪnmˌɑːl",
+          "meaning": "once"
+        }
+      ]
     },
     {
       "de": "Sie sind also effizient.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        }
+      ]
     },
     {
       "de": "Und wir wissen, dass sie für diejenigen, die vererben, wenig verzerrend wirken, weil die tot sind und überhaupt nichts mehr machen können.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "machen",
+          "ipa": "mˈaxən",
+          "meaning": "to make; to do"
+        },
+        {
+          "word": "vererben",
+          "ipa": "fɛɾˈɛɾbən",
+          "meaning": "to bequeath; to pass on by inheritance"
+        },
+        {
+          "word": "wissen",
+          "ipa": "vˈɪsən",
+          "meaning": "to know"
+        },
+        {
+          "word": "mehr",
+          "ipa": "mˈeːɾ",
+          "meaning": "more"
+        }
+      ]
     },
     {
       "de": "Für diejenigen, die arbeiten, können sie sogar negativ verzerrend wirken, weil sie negative Arbeitsanreize haben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "arbeiten",
+          "ipa": "ˈaɾbaɪtən",
+          "meaning": "to work"
+        },
+        {
+          "word": "sogar",
+          "ipa": "zoːɡˈɑːɾ",
+          "meaning": "even"
+        }
+      ]
     },
     {
       "de": "Wir wissen, dass das Arbeitsangebot von Erbinnen und Erben sinkt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Erbe",
+          "ipa": "ˈɛɾbə",
+          "meaning": "inheritance"
+        },
+        {
+          "word": "wissen",
+          "ipa": "vˈɪsən",
+          "meaning": "to know"
+        }
+      ]
     },
     {
       "de": "ZEIT: Frau Rehm, ist Erben eigentlich gerecht?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Erbe",
+          "ipa": "ˈɛɾbə",
+          "meaning": "inheritance"
+        },
+        {
+          "word": "Frau",
+          "ipa": "frˈaʊ",
+          "meaning": "woman"
+        },
+        {
+          "word": "gerecht",
+          "ipa": "ɡərˈɛçt",
+          "meaning": "fairly; justly"
+        }
+      ]
     },
     {
       "de": "Rehm: Nein.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Nicht so, wie es derzeit organisiert ist.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "organisieren",
+          "ipa": "ˌɔɾɡaniːzˈiːrən",
+          "meaning": "to organize"
+        },
+        {
+          "word": "derzeit",
+          "ipa": "dˈɛɾtsaɪt",
+          "meaning": "currently"
+        }
+      ]
     }
   ]
 }

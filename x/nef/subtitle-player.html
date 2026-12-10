@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audio subtitle player</title>
+  <style>
+    :root { color-scheme: light dark; font: 16px/1.5 system-ui, sans-serif; }
+    body { max-width: 900px; margin: 0 auto; padding: 28px 18px 48px; }
+    h1 { margin: 0 0 4px; font-size: 1.6rem; }
+    .intro, .hint { color: CanvasText; opacity: .72; }
+    .pickers { display: flex; flex-wrap: wrap; gap: 14px; margin: 22px 0 14px; }
+    label { display: grid; gap: 5px; font-weight: 600; }
+    input[type=file] { max-width: 100%; font: inherit; font-weight: 400; }
+    audio { display: block; width: 100%; margin: 14px 0 22px; }
+    #status { min-height: 1.5em; color: CanvasText; opacity: .72; }
+    #subtitles { display: grid; gap: 8px; }
+    .cue { display: grid; grid-template-columns: 5.5rem 1fr; gap: 12px; align-items: start; width: 100%; padding: 11px 13px; border: 1px solid color-mix(in srgb, CanvasText 20%, transparent); border-radius: 9px; background: Canvas; color: CanvasText; text-align: left; font: inherit; cursor: pointer; }
+    .cue:hover { background: color-mix(in srgb, CanvasText 7%, Canvas); }
+    .cue.active { border-color: #4387f5; background: color-mix(in srgb, #4387f5 15%, Canvas); }
+    .time { font-variant-numeric: tabular-nums; opacity: .65; font-size: .9em; }
+    .empty { padding: 18px; border: 1px dashed color-mix(in srgb, CanvasText 30%, transparent); border-radius: 9px; opacity: .7; }
+    @media (max-width: 520px) { body { padding: 20px 13px 36px; } .cue { grid-template-columns: 1fr; gap: 2px; } }
+  </style>
+</head>
+<body>
+  <h1>Audio subtitle player</h1>
+  <div class="intro">Choose an audio file and its WebVTT (.vtt) subtitles. Click a subtitle to play from that point.</div>
+
+  <div class="pickers">
+    <label>Audio file
+      <input id="audioFile" type="file" accept="audio/*,.mp3,.m4a,.wav,.ogg">
+    </label>
+    <label>Subtitle file
+      <input id="vttFile" type="file" accept=".vtt,text/vtt">
+    </label>
+  </div>
+  <div id="status" role="status" aria-live="polite">Choose both files to get started.</div>
+  <audio id="player" controls preload="metadata"></audio>
+  <div id="subtitles"><div class="empty">Your subtitles will appear here.</div></div>
+
+  <script>
+    const audioInput = document.querySelector('#audioFile');
+    const vttInput = document.querySelector('#vttFile');
+    const player = document.querySelector('#player');
+    const status = document.querySelector('#status');
+    const list = document.querySelector('#subtitles');
+    let audioUrl = null;
+    let cues = [];
+    let activeCueIndex = -1;
+    let singleCueMode = false;
+    let gapResumeTimer = null;
+    let screenWakeLock = null;
+
+    function cancelGapResume() {
+      if (gapResumeTimer !== null) clearTimeout(gapResumeTimer);
+      gapResumeTimer = null;
+    }
+
+    async function setScreenAwake(awake) {
+      if (!('wakeLock' in navigator)) return;
+      try {
+        if (awake && !screenWakeLock) {
+          screenWakeLock = await navigator.wakeLock.request('screen');
+          screenWakeLock.addEventListener('release', () => { screenWakeLock = null; }, { once: true });
+        } else if (!awake && screenWakeLock) {
+          const lock = screenWakeLock;
+          screenWakeLock = null;
+          await lock.release();
+        }
+      } catch { }
+    }
+
+    function parseTime(value) {
+      const parts = value.trim().replace(',', '.').split(':');
+      if (parts.length < 2 || parts.length > 3) return NaN;
+      const seconds = Number(parts.pop());
+      const minutes = Number(parts.pop());
+      const hours = parts.length ? Number(parts.pop()) : 0;
+      return hours * 3600 + minutes * 60 + seconds;
+    }
+
+    function parseVtt(source) {
+      const blocks = source.replace(/^\uFEFF/, '').replace(/\r/g, '').split(/\n{2,}/);
+      const parsed = [];
+      for (const block of blocks) {
+        const lines = block.split('\n');
+        const timingIndex = lines.findIndex(line => line.includes('-->'));
+        if (timingIndex < 0) continue;
+        const match = lines[timingIndex].match(/(\d{2}:)?\d{2}:\d{2}[.,]\d{3}\s+-->\s+(\d{2}:)?\d{2}:\d{2}[.,]\d{3}/);
+        if (!match) continue;
+        const [startText, endText] = match[0].split(/\s+-->\s+/);
+        const start = parseTime(startText);
+        const end = parseTime(endText);
+        const text = lines.slice(timingIndex + 1).join('\n').trim();
+        if (Number.isFinite(start) && Number.isFinite(end) && text) parsed.push({ start, end, text });
+      }
+      return parsed;
+    }
+
+    function formatTime(seconds) {
+      const whole = Math.floor(seconds);
+      const hours = Math.floor(whole / 3600);
+      const minutes = Math.floor((whole % 3600) / 60);
+      const secs = whole % 60;
+      return hours ? `${hours}:${String(minutes).padStart(2, '0')}:${String(secs).padStart(2, '0')}` : `${minutes}:${String(secs).padStart(2, '0')}`;
+    }
+
+    function renderCues(index = activeCueIndex) {
+      list.replaceChildren();
+      if (!cues.length) {
+        list.innerHTML = '<div class="empty">No subtitle cues found. Please choose a valid .vtt file.</div>';
+        return;
+      }
+      if (index < 0 || index >= cues.length) {
+        return;
+      }
+      const cue = cues[index];
+      const button = document.createElement('button');
+      button.className = 'cue active';
+      button.type = 'button';
+      button.dataset.index = index;
+      const time = document.createElement('span');
+      time.className = 'time';
+      time.textContent = formatTime(cue.start);
+      const text = document.createElement('span');
+      text.textContent = cue.text.replace(/<[^>]*>/g, '').replace(/&nbsp;/gi, ' ');
+      button.append(time, text);
+      button.addEventListener('click', () => {
+        cancelGapResume();
+        player.pause();
+        singleCueMode = false;
+        setScreenAwake(false);
+        const prompt = `Show the german text in bold and then next line english meaning. After that show each word in bold, IPA and meaning one at a line.\n\n${text.textContent}`;
+        const url = new URL('https://chatgpt.com/');
+        url.searchParams.set('q', prompt);
+        window.open(url.toString(), '_blank', 'noopener,noreferrer');
+      });
+      list.append(button);
+    }
+
+    function setActive(index) {
+      const old = list.querySelector('.active');
+      if (old) old.classList.remove('active');
+      const current = list.querySelector(`[data-index="${index}"]`);
+      if (current) {
+        current.classList.add('active');
+        current.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+      }
+    }
+
+    function syncFiles() {
+      const audio = audioInput.files[0];
+      const vtt = vttInput.files[0];
+      if (audio) {
+        cancelGapResume();
+        setScreenAwake(false);
+        if (audioUrl) URL.revokeObjectURL(audioUrl);
+        audioUrl = URL.createObjectURL(audio);
+        player.src = audioUrl;
+        activeCueIndex = -1;
+        singleCueMode = false;
+      }
+      if (vtt) {
+        const reader = new FileReader();
+        reader.onload = () => {
+          cancelGapResume();
+          activeCueIndex = -1;
+          singleCueMode = false;
+          cues = parseVtt(String(reader.result));
+          activeCueIndex = cues.findIndex(cue => player.currentTime >= cue.start && player.currentTime < cue.end);
+          renderCues(activeCueIndex);
+          status.textContent = `${cues.length} subtitles loaded${audio ? ` · ${audio.name}` : ''}.`;
+        };
+        reader.onerror = () => { status.textContent = 'Could not read the subtitle file.'; };
+        reader.readAsText(vtt);
+      } else if (audio) {
+        status.textContent = `Audio loaded: ${audio.name}. Choose its .vtt subtitle file.`;
+      }
+    }
+
+    audioInput.addEventListener('change', syncFiles);
+    vttInput.addEventListener('change', syncFiles);
+    player.addEventListener('play', cancelGapResume);
+    player.addEventListener('play', () => setScreenAwake(true));
+    player.addEventListener('pause', () => { if (gapResumeTimer === null) setScreenAwake(false); });
+    player.addEventListener('ended', () => setScreenAwake(false));
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden && !player.paused) setScreenAwake(true);
+    });
+    player.addEventListener('seeking', () => {
+      cancelGapResume();
+      const index = cues.findIndex(cue => player.currentTime >= cue.start && player.currentTime < cue.end);
+      if (index >= 0) {
+        activeCueIndex = index;
+        renderCues(index);
+      }
+    });
+    player.addEventListener('timeupdate', () => {
+      if (singleCueMode && activeCueIndex >= 0 && player.currentTime >= cues[activeCueIndex].end) {
+        player.pause();
+        player.currentTime = cues[activeCueIndex].end;
+        singleCueMode = false;
+      }
+      const index = cues.findIndex(cue => player.currentTime >= cue.start && player.currentTime < cue.end);
+      if (!player.paused && !singleCueMode && gapResumeTimer === null && activeCueIndex >= 0) {
+        const currentCue = cues[activeCueIndex];
+        const nextIndex = activeCueIndex + 1;
+        const nextCue = cues[nextIndex];
+        if (nextCue && nextCue.start - currentCue.end > 0.2 && player.currentTime >= currentCue.end) {
+          const source = player.src;
+          gapResumeTimer = setTimeout(() => {
+            gapResumeTimer = null;
+            if (player.src !== source || player.ended) return;
+            player.currentTime = nextCue.start;
+            activeCueIndex = nextIndex;
+            renderCues(nextIndex);
+            player.play().catch(() => {});
+          }, 1000);
+          player.pause();
+          return;
+        }
+      }
+      if (index >= 0 && index !== activeCueIndex) {
+        activeCueIndex = index;
+        renderCues(index);
+      }
+    });
+  </script>
+</body>
+</html>

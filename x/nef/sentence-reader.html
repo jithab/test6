@@ -22,6 +22,11 @@
     .sentence { margin:0; color:#252525; font:1.25rem/1.7 FranziskaWebPro,Georgia,Palatino,"Palatino Linotype",FreeSerif,serif; }
     .sentence[role="link"] { cursor:pointer; }
     .sentence[role="link"]:focus-visible { outline:3px solid #8eaa94; outline-offset:5px; border-radius:4px; }
+    .sentence-vocabulary { margin-top:14px; }
+    .vocabulary-entry { margin:0 0 8px; color:#252525; font:1.25rem/1.7 FranziskaWebPro,Georgia,Palatino,"Palatino Linotype",FreeSerif,serif; }
+    .vocabulary-word { font-weight:600; }
+    .vocabulary-ipa { margin-left:.45em; }
+    .vocabulary-meaning { margin-left:.45em; }
     .english-sentence { margin:0; color:var(--ink); font-size:1rem; line-height:1.7; }
     .controls { position:fixed; z-index:2; left:0; right:0; bottom:0; display:flex; flex-direction:column; gap:8px; padding:10px max(16px, calc((100vw - 820px)/2)) max(12px, env(safe-area-inset-bottom)); background:#fff; }
     .control-buttons { display:flex; gap:12px; }
@@ -33,13 +38,14 @@
     .error { padding:16px; color:#8b2525; background:#fff; border-radius:0; }
     .load-data { margin-top:10px; background:#fff; color:var(--accent); }
   </style>
-  <script src="sentence-reader.js?v=20261207-1" defer></script>
+  <script src="sentence-reader.js?v=20261210-2" defer></script>
 </head>
 <body>
   <main>
     <p id="articleInfo" class="article-info reveal-area concealed" role="button" tabindex="0" aria-label="Show article title" aria-expanded="false"><span id="articleTitle"></span><span id="position" class="position"></span></p>
     <article class="sentence-card">
       <p id="sentence" class="sentence" role="link" tabindex="0" aria-label="Open this German sentence in ChatGPT"></p>
+      <div id="sentenceVocabulary" class="sentence-vocabulary" aria-label="Vocabulary in this sentence" hidden></div>
     </article>
     <article id="translationRevealArea" class="translation-card reveal-area concealed" role="button" tabindex="0" aria-label="Show English translation" aria-expanded="false"><p id="englishSentence" class="english-sentence"></p></article>
     <p id="error" class="error" hidden></p>

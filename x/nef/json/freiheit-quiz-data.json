@@ -2104,1355 +2104,7417 @@
   "articleSentences": [
     {
       "de": "»Nur eine Frage«: Sind wir frei, Rahel Jaeggi?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "frei",
+          "ipa": "frˈaɪ",
+          "meaning": "freely"
+        }
+      ]
     },
     {
       "de": "Rahel Jaeggi ist Professorin an der Humboldt-Universität zu Berlin.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Sie zählt zu den wichtigsten Vertreterinnen der zeitgenössischen Kritischen Theorie und forscht zu Freiheit, Entfremdung und der Frage, wie gesellschaftliche Verhältnisse unser Leben prägen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Entfremdung",
+          "ipa": "ɛntfrˈɛmdʊŋ",
+          "meaning": "alienation"
+        },
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "Leben",
+          "ipa": "lˈeːbən",
+          "meaning": "life"
+        },
+        {
+          "word": "Verhältnis",
+          "ipa": "fɛɾhˈɛltnɪs",
+          "meaning": "relationship; relation"
+        }
+      ]
     },
     {
       "de": "Sie beteiligt sich regelmäßig an Debatten über Demokratie, Kapitalismus und soziale Gerechtigkeit.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Demokratie",
+          "ipa": "dˌeːmoːkɾatˈiː",
+          "meaning": "democracy"
+        },
+        {
+          "word": "Kapitalismus",
+          "ipa": "kˌɑpiːtalˈɪsmʊs",
+          "meaning": "capitalism"
+        },
+        {
+          "word": "sozial",
+          "ipa": "zˌoːtsiːˈɑːl",
+          "meaning": "social"
+        }
+      ]
     },
     {
       "de": "Im Gespräch erklärt sie, warum Freiheit für sie nicht nur eine individuelle, sondern vor allem eine soziale Frage ist.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "erklären",
+          "ipa": "ɛɾklˈɛːrən",
+          "meaning": "to explain"
+        },
+        {
+          "word": "individuell",
+          "ipa": "ˌɪndiːvˌiːduːˈɛl",
+          "meaning": "individual"
+        },
+        {
+          "word": "sozial",
+          "ipa": "zˌoːtsiːˈɑːl",
+          "meaning": "social"
+        }
+      ]
     },
     {
       "de": "Dieses Interview basiert auf einem Gespräch für den ZEIT-Podcast »Nur eine Frage«.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        }
+      ]
     },
     {
       "de": "Die Auszüge wurden gekürzt, redigiert und teilweise umgestellt, um die Lesbarkeit zu verbessern.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Alle Folgen sind auf www.zeit.de/n1f zu finden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "finden",
+          "ipa": "fˈɪndən",
+          "meaning": "to find"
+        }
+      ]
     },
     {
       "de": "Dort können Sie auch den N1F-Newsletter abonnieren.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "dort",
+          "ipa": "dˈɔɾt",
+          "meaning": "there"
+        }
+      ]
     },
     {
       "de": "Fragen, Kritik, Anregungen?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        }
+      ]
     },
     {
       "de": "Schreiben Sie eine Mail an n1f@zeit.de.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "schreiben",
+          "ipa": "ʃrˈaɪbən",
+          "meaning": "to write"
+        }
+      ]
     },
     {
       "de": "Redaktion: Sophie Hübner, Jens Lubbadeh, Tobias Oellig Visuelle Produktion: Michael Pfister",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "DIE ZEIT: Rahel Jaeggi, sind wir frei?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "frei",
+          "ipa": "frˈaɪ",
+          "meaning": "freely"
+        }
+      ]
     },
     {
       "de": "Rahel Jaeggi: Ja, nein, vielleicht ein bisschen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "vielleicht",
+          "ipa": "fɪlˈaɪçt",
+          "meaning": "perhaps; maybe"
+        }
+      ]
     },
     {
       "de": "Das kommt natürlich darauf an, was man unter Freiheit versteht.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "kommen",
+          "ipa": "kˈɔmən",
+          "meaning": "to come"
+        },
+        {
+          "word": "verstehen",
+          "ipa": "fɛɾʃtˈeːən",
+          "meaning": "to understand"
+        },
+        {
+          "word": "darauf",
+          "ipa": "dɑːrˈaʊf",
+          "meaning": "thereafter; on it"
+        },
+        {
+          "word": "natürlich",
+          "ipa": "nɑːtˈyːɾlɪç",
+          "meaning": "naturally; of course"
+        }
+      ]
     },
     {
       "de": "ZEIT: Was versteht man denn unter Freiheit?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "verstehen",
+          "ipa": "fɛɾʃtˈeːən",
+          "meaning": "to understand"
+        }
+      ]
     },
     {
       "de": "Jaeggi: Wenn man ein sehr dürres, negatives Freiheitsverständnis zugrunde legt – also sagt:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        },
+        {
+          "word": "sehr",
+          "ipa": "zˈeːɾ",
+          "meaning": "very"
+        }
+      ]
     },
     {
       "de": "Freiheit bedeutet die Abwesenheit von Zwang – dann könnte man sagen:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "Zwang",
+          "ipa": "tsvˈaŋ",
+          "meaning": "coercion; compulsion"
+        },
+        {
+          "word": "bedeuten",
+          "ipa": "bədˈɔøtən",
+          "meaning": "to mean; to signify"
+        },
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "Für viele von uns gilt das.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "gelten",
+          "ipa": "ɡˈɛltən",
+          "meaning": "to apply; to be considered"
+        }
+      ]
     },
     {
       "de": "Wenn ich jetzt plötzlich dem Impuls folgen würde, aufzustehen und zur Tür hinauszugehen, werden Sie mich nicht aufhalten oder fesseln.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Impuls",
+          "ipa": "ˈɪmpuːls",
+          "meaning": "impulse"
+        },
+        {
+          "word": "folgen",
+          "ipa": "fˈɔlɡən",
+          "meaning": "to follow"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "jetzt",
+          "ipa": "jˈɛtst",
+          "meaning": "now"
+        }
+      ]
     },
     {
       "de": "Ich sage allerdings »für viele«, weil das nicht für alle gilt:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "gelten",
+          "ipa": "ɡˈɛltən",
+          "meaning": "to apply; to be considered"
+        },
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        }
+      ]
     },
     {
       "de": "Für Menschen in den neuen EU-Auffanglagern etwa gilt selbst diese einfache Form von Freiheit nicht.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Form",
+          "ipa": "fˈɔɾm",
+          "meaning": "form; shape"
+        },
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "gelten",
+          "ipa": "ɡˈɛltən",
+          "meaning": "to apply; to be considered"
+        },
+        {
+          "word": "einfach",
+          "ipa": "ˈaɪnfˌax",
+          "meaning": "simple"
+        },
+        {
+          "word": "etwa",
+          "ipa": "ˈɛtvɑː",
+          "meaning": "about; approximately"
+        },
+        {
+          "word": "selbst",
+          "ipa": "zˈɛlpst",
+          "meaning": "oneself; even"
+        }
+      ]
     },
     {
       "de": "Wer eingesperrt ist, unterliegt einem Zwang und ist auch in diesem basalen Sinne nicht frei.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Sinn",
+          "ipa": "zˈɪn",
+          "meaning": "meaning; sense"
+        },
+        {
+          "word": "Zwang",
+          "ipa": "tsvˈaŋ",
+          "meaning": "coercion; compulsion"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "frei",
+          "ipa": "frˈaɪ",
+          "meaning": "freely"
+        }
+      ]
     },
     {
       "de": "Aber selbst dieser einfache Möglichkeitsbegriff von Freiheit wird schnell komplizierter.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "einfach",
+          "ipa": "ˈaɪnfˌax",
+          "meaning": "simple"
+        },
+        {
+          "word": "selbst",
+          "ipa": "zˈɛlpst",
+          "meaning": "oneself; even"
+        }
+      ]
     },
     {
       "de": "Was ist, wenn ich mich nicht traue, diesen Raum zu verlassen?",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Tut man schließlich nicht, mitten in einem Interview aufzustehen und rauszurennen.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Ich bin also in Konventionen gefangen, könnte man sagen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Konvention",
+          "ipa": "kɔnvɛntsjˈoːn",
+          "meaning": "convention"
+        },
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        }
+      ]
     },
     {
       "de": "ZEIT: Viele Menschen haben trotz enormer Freiheiten häufig das Gefühl, nicht wirklich das tun zu können, was sie wollen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "Gefühl",
+          "ipa": "ɡəfˈyːl",
+          "meaning": "feeling"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "wollen",
+          "ipa": "vˈɔlən",
+          "meaning": "to want"
+        },
+        {
+          "word": "häufig",
+          "ipa": "hˈɔøfɪç",
+          "meaning": "frequently; often"
+        },
+        {
+          "word": "wirklich",
+          "ipa": "vˈɪɾklɪç",
+          "meaning": "really; truly"
+        }
+      ]
     },
     {
       "de": "Wie erklären Sie dieses Paradox?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "erklären",
+          "ipa": "ɛɾklˈɛːrən",
+          "meaning": "to explain"
+        }
+      ]
     },
     {
       "de": "Jaeggi: In der Philosophie unterscheidet man zwischen einem negativen Freiheitsbegriff – der Freiheit von Zwang – und einem positiven Freiheitsbegriff, der nach den Bedingungen fragt, unter denen Freiheit überhaupt verwirklicht werden kann.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "Zwang",
+          "ipa": "tsvˈaŋ",
+          "meaning": "coercion; compulsion"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "überhaupt",
+          "ipa": "ˌyːbɜhˈaʊpt",
+          "meaning": "at all; generally"
+        }
+      ]
     },
     {
       "de": "Es geht dann nicht nur darum, frei von etwas zu sein, sondern frei zu etwas.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        },
+        {
+          "word": "frei",
+          "ipa": "frˈaɪ",
+          "meaning": "freely"
+        }
+      ]
     },
     {
       "de": "Etwa zu einem selbstbestimmten Leben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Leben",
+          "ipa": "lˈeːbən",
+          "meaning": "life"
+        },
+        {
+          "word": "etwa",
+          "ipa": "ˈɛtvɑː",
+          "meaning": "about; approximately"
+        }
+      ]
     },
     {
       "de": "ZEIT: Was braucht es für ein selbstbestimmtes Leben?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Leben",
+          "ipa": "lˈeːbən",
+          "meaning": "life"
+        }
+      ]
     },
     {
       "de": "Jaeggi: Die Möglichkeiten, eigene Entscheidungen umzusetzen, die Bedingungen, unter denen diese Entscheidungen entstehen, aber auch Ressourcen, soziale Institutionen und die jeweiligen Sozialisationsumstände.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Institution",
+          "ipa": "ˌɪnstiːtuːtsjˈoːn",
+          "meaning": "institution"
+        },
+        {
+          "word": "Möglichkeit",
+          "ipa": "mˈøːklɪçkˌaɪt",
+          "meaning": "possibility"
+        },
+        {
+          "word": "entstehen",
+          "ipa": "ɛntʃtˈeːən",
+          "meaning": "to arise; to come into being"
+        },
+        {
+          "word": "eigen",
+          "ipa": "ˈaɪɡən",
+          "meaning": "one’s own; individual"
+        },
+        {
+          "word": "sozial",
+          "ipa": "zˌoːtsiːˈɑːl",
+          "meaning": "social"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Freiheit hängt also immer auch von den Voraussetzungen ab, unter denen Menschen ihr Leben gestalten können.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "Leben",
+          "ipa": "lˈeːbən",
+          "meaning": "life"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "gestalten",
+          "ipa": "ɡəʃtˈaltən",
+          "meaning": "to shape; to design"
+        },
+        {
+          "word": "hängen",
+          "ipa": "hˈɛŋən",
+          "meaning": "to hang; to depend"
+        },
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "immer",
+          "ipa": "ˈɪmɜ",
+          "meaning": "always"
+        }
+      ]
     },
     {
       "de": "ZEIT: Sind Konventionen und soziale Regeln, an die wir uns halten, eine Form von selbstgewähltem Zwang?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Form",
+          "ipa": "fˈɔɾm",
+          "meaning": "form; shape"
+        },
+        {
+          "word": "Konvention",
+          "ipa": "kɔnvɛntsjˈoːn",
+          "meaning": "convention"
+        },
+        {
+          "word": "Zwang",
+          "ipa": "tsvˈaŋ",
+          "meaning": "coercion; compulsion"
+        },
+        {
+          "word": "halten",
+          "ipa": "hˈaltən",
+          "meaning": "to hold; to consider"
+        },
+        {
+          "word": "sozial",
+          "ipa": "zˌoːtsiːˈɑːl",
+          "meaning": "social"
+        }
+      ]
     },
     {
       "de": "Wenn ich mich entscheide, sie zu befolgen, schränken sie meine Freiheit ein.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "entscheiden",
+          "ipa": "ɛntʃˈaɪdən",
+          "meaning": "to decide"
+        }
+      ]
     },
     {
       "de": "Bin ich schlussendlich unfrei?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "unfrei",
+          "ipa": "ˈʊnfrˌaɪ",
+          "meaning": "unfreely; without freedom"
+        }
+      ]
     },
     {
       "de": "Jaeggi: Nein.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Einerseits gilt im ganz klassisch liberalen Sinne:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Sinn",
+          "ipa": "zˈɪn",
+          "meaning": "meaning; sense"
+        },
+        {
+          "word": "gelten",
+          "ipa": "ɡˈɛltən",
+          "meaning": "to apply; to be considered"
+        }
+      ]
     },
     {
       "de": "Die Freiheit des Einzelnen findet zunächst dort ihre Grenze, wo die Freiheit anderer beeinträchtigt wird.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "finden",
+          "ipa": "fˈɪndən",
+          "meaning": "to find"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "dort",
+          "ipa": "dˈɔɾt",
+          "meaning": "there"
+        }
+      ]
     },
     {
       "de": "Aber soziale Normen und Konventionen sind nicht einfach nur Zwang.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Konvention",
+          "ipa": "kɔnvɛntsjˈoːn",
+          "meaning": "convention"
+        },
+        {
+          "word": "Norm",
+          "ipa": "nˈɔɾm",
+          "meaning": "norm; standard"
+        },
+        {
+          "word": "Zwang",
+          "ipa": "tsvˈaŋ",
+          "meaning": "coercion; compulsion"
+        },
+        {
+          "word": "sozial",
+          "ipa": "zˌoːtsiːˈɑːl",
+          "meaning": "social"
+        },
+        {
+          "word": "einfach",
+          "ipa": "ˈaɪnfˌax",
+          "meaning": "simply; easily"
+        }
+      ]
     },
     {
       "de": "Sie ermöglichen überhaupt erst, mit anderen zu interagieren und eine bestimmte Person zu sein.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "ermöglichen",
+          "ipa": "ɛɾmˈøːklɪçən",
+          "meaning": "to make possible"
+        },
+        {
+          "word": "erst",
+          "ipa": "ˈeːɾst",
+          "meaning": "only then; first"
+        },
+        {
+          "word": "überhaupt",
+          "ipa": "ˌyːbɜhˈaʊpt",
+          "meaning": "at all; generally"
+        }
+      ]
     },
     {
       "de": "Unfrei wird man nicht dadurch, dass man sich auf soziale Rollen und Erwartungen einlässt, sondern wenn diese einem aufgezwungen werden, starr sind und man sich nicht zu ihnen verhalten oder sie sich nicht aneignen kann.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "aneignen",
+          "ipa": "ˈanˌaɪɡnən",
+          "meaning": "to appropriate; to make one’s own"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "sozial",
+          "ipa": "zˌoːtsiːˈɑːl",
+          "meaning": "social"
+        },
+        {
+          "word": "dadurch",
+          "ipa": "dɑːdˈʊɐç",
+          "meaning": "thereby; as a result"
+        },
+        {
+          "word": "unfrei",
+          "ipa": "ˈʊnfrˌaɪ",
+          "meaning": "unfreely; without freedom"
+        }
+      ]
     },
     {
       "de": "In unserem konkreten Fall: Wenn ich dem spontanen Impuls folge, jetzt einfach wegzurennen, könnte es ja sein, dass ich mich nachher darüber ärgere – weil das gar nicht der Person entspricht, die ich sein möchte.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Impuls",
+          "ipa": "ˈɪmpuːls",
+          "meaning": "impulse"
+        },
+        {
+          "word": "möchten",
+          "ipa": "mˈœçtən",
+          "meaning": "would like to"
+        },
+        {
+          "word": "einfach",
+          "ipa": "ˈaɪnfˌax",
+          "meaning": "simply; easily"
+        },
+        {
+          "word": "jetzt",
+          "ipa": "jˈɛtst",
+          "meaning": "now"
+        }
+      ]
     },
     {
       "de": "Ich möchte eigentlich jemand sein, mit dem man solche öffentlichen Unterhaltungen führen kann.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "möchten",
+          "ipa": "mˈœçtən",
+          "meaning": "would like to"
+        }
+      ]
     },
     {
       "de": "ZEIT: Freiheit bedeutet also nicht, jedem spontanen Impuls zu folgen?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "Impuls",
+          "ipa": "ˈɪmpuːls",
+          "meaning": "impulse"
+        },
+        {
+          "word": "bedeuten",
+          "ipa": "bədˈɔøtən",
+          "meaning": "to mean; to signify"
+        },
+        {
+          "word": "folgen",
+          "ipa": "fˈɔlɡən",
+          "meaning": "to follow"
+        },
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        }
+      ]
     },
     {
       "de": "Jaeggi:",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Im Gegenteil: Wer seine Impulse ordnen und darüber entscheiden kann, welchen er folgen möchte, gewinnt ja an Freiheit.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "Impuls",
+          "ipa": "ˈɪmpuːls",
+          "meaning": "impulse"
+        },
+        {
+          "word": "entscheiden",
+          "ipa": "ɛntʃˈaɪdən",
+          "meaning": "to decide"
+        },
+        {
+          "word": "folgen",
+          "ipa": "fˈɔlɡən",
+          "meaning": "to follow"
+        },
+        {
+          "word": "möchten",
+          "ipa": "mˈœçtən",
+          "meaning": "would like to"
+        }
+      ]
     },
     {
       "de": "Schon Kinder lernen, zwischen unmittelbaren Wünschen, die plötzlich in ihnen auftauchen und dem, was ihnen langfristig wichtig ist, zu unterscheiden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Wunsch",
+          "ipa": "vˈʊnʃ",
+          "meaning": "wish; desire"
+        },
+        {
+          "word": "schon",
+          "ipa": "ʃˈoːn",
+          "meaning": "already"
+        }
+      ]
     },
     {
       "de": "»Also, ich will jetzt unbedingt ein Eis, aber ich will auch ins Schwimmbad – dann guck ich lieber, dass ich jetzt hier noch durch die Tür komme und mir dann dahinten etwas kaufe.«",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "kommen",
+          "ipa": "kˈɔmən",
+          "meaning": "to come"
+        },
+        {
+          "word": "wollen",
+          "ipa": "vˈɔlən",
+          "meaning": "to want"
+        },
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        },
+        {
+          "word": "hier",
+          "ipa": "hˈiːɾ",
+          "meaning": "here"
+        },
+        {
+          "word": "jetzt",
+          "ipa": "jˈɛtst",
+          "meaning": "now"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        }
+      ]
     },
     {
       "de": "Das allein hegt ja den unmittelbaren Impuls gewissermaßen ein.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Impuls",
+          "ipa": "ˈɪmpuːls",
+          "meaning": "impulse"
+        }
+      ]
     },
     {
       "de": "Diese Fähigkeit, sich zu den eigenen Wünschen zu verhalten und zu entscheiden, wer man sein möchte, ist ein zentraler Aspekt von Freiheit.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "Wunsch",
+          "ipa": "vˈʊnʃ",
+          "meaning": "wish; desire"
+        },
+        {
+          "word": "entscheiden",
+          "ipa": "ɛntʃˈaɪdən",
+          "meaning": "to decide"
+        },
+        {
+          "word": "möchten",
+          "ipa": "mˈœçtən",
+          "meaning": "would like to"
+        },
+        {
+          "word": "eigen",
+          "ipa": "ˈaɪɡən",
+          "meaning": "one’s own; individual"
+        },
+        {
+          "word": "zentral",
+          "ipa": "tsɛntɾˈɑːl",
+          "meaning": "central"
+        }
+      ]
     },
     {
       "de": "Was wir frei tun und damit wir es frei tun, muss in irgendeiner Weise damit übereinstimmen, wer wir eigentlich sein wollen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "wollen",
+          "ipa": "vˈɔlən",
+          "meaning": "to want"
+        },
+        {
+          "word": "frei",
+          "ipa": "frˈaɪ",
+          "meaning": "freely"
+        }
+      ]
     },
     {
       "de": "ZEIT: Kann man verschiedene Ordnungen von Freiheit unterscheiden?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "Ordnung",
+          "ipa": "ˈɔɾdnʊŋ",
+          "meaning": "order"
+        },
+        {
+          "word": "verschieden",
+          "ipa": "fɛɾʃˈiːdən",
+          "meaning": "different; various"
+        }
+      ]
     },
     {
       "de": "Eine erste Ordnung wäre die Freiheit, überhaupt handeln zu können – etwa den Raum verlassen zu dürfen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "Ordnung",
+          "ipa": "ˈɔɾdnʊŋ",
+          "meaning": "order"
+        },
+        {
+          "word": "dürfen",
+          "ipa": "dˈʏɾfən",
+          "meaning": "may; to be allowed to"
+        },
+        {
+          "word": "handeln",
+          "ipa": "hˈandəln",
+          "meaning": "to act; to deal"
+        },
+        {
+          "word": "etwa",
+          "ipa": "ˈɛtvɑː",
+          "meaning": "about; approximately"
+        },
+        {
+          "word": "überhaupt",
+          "ipa": "ˌyːbɜhˈaʊpt",
+          "meaning": "at all; generally"
+        }
+      ]
     },
     {
       "de": "Eine zweite Ordnung die Frage, ob ich wirklich will, was ich tue, oder ob ich inneren und äußeren Zwängen folge.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "Ordnung",
+          "ipa": "ˈɔɾdnʊŋ",
+          "meaning": "order"
+        },
+        {
+          "word": "wollen",
+          "ipa": "vˈɔlən",
+          "meaning": "to want"
+        },
+        {
+          "word": "wirklich",
+          "ipa": "vˈɪɾklɪç",
+          "meaning": "really; truly"
+        }
+      ]
     },
     {
       "de": "Und eine Freiheit dritter Ordnung wäre noch grundlegender:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "Ordnung",
+          "ipa": "ˈɔɾdnʊŋ",
+          "meaning": "order"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        }
+      ]
     },
     {
       "de": "Bin ich frei darin, zu bestimmen, was ich überhaupt wollen will?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "wollen",
+          "ipa": "vˈɔlən",
+          "meaning": "to want"
+        },
+        {
+          "word": "darin",
+          "ipa": "dɑːrˈɪn",
+          "meaning": "in it; therein"
+        },
+        {
+          "word": "frei",
+          "ipa": "frˈaɪ",
+          "meaning": "freely"
+        },
+        {
+          "word": "überhaupt",
+          "ipa": "ˌyːbɜhˈaʊpt",
+          "meaning": "at all; generally"
+        }
+      ]
     },
     {
       "de": "Gibt es solche Layer, also Schichten von Freiheit?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        }
+      ]
     },
     {
       "de": "Jaeggi: Das mit den Layern finde ich gut.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "finden",
+          "ipa": "fˈɪndən",
+          "meaning": "to find"
+        }
+      ]
     },
     {
       "de": "Weil es darauf verweist, dass verschiedene Dimensionen von Freiheit miteinander verwoben sind.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "verschieden",
+          "ipa": "fɛɾʃˈiːdən",
+          "meaning": "different; various"
+        },
+        {
+          "word": "darauf",
+          "ipa": "dɑːrˈaʊf",
+          "meaning": "thereafter; on it"
+        }
+      ]
     },
     {
       "de": "Da zeigt sich, dass Freiheit ein komplexer Begriff ist.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Begriff",
+          "ipa": "bəɡɾˈɪf",
+          "meaning": "concept; term"
+        },
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        }
+      ]
     },
     {
       "de": "Man sollte diese Dimensionen deshalb nicht gegeneinander ausspielen, sondern zusammendenken.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "sollen",
+          "ipa": "zˈɔlən",
+          "meaning": "should; to be supposed to"
+        },
+        {
+          "word": "deshalb",
+          "ipa": "dɛshˈalp",
+          "meaning": "therefore"
+        }
+      ]
     },
     {
       "de": "ZEIT: Wir beide sind luxusverwöhnte Berliner und leben in einem Staat, der bestimmte Freiheitsrechte garantiert.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "leben",
+          "ipa": "lˈeːbən",
+          "meaning": "to live"
+        }
+      ]
     },
     {
       "de": "Vielleicht mangelt es an nichts und dennoch kann man sich gefangen fühlen in seinem Leben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Leben",
+          "ipa": "lˈeːbən",
+          "meaning": "life"
+        },
+        {
+          "word": "fühlen",
+          "ipa": "fˈyːlən",
+          "meaning": "to feel"
+        },
+        {
+          "word": "vielleicht",
+          "ipa": "fɪlˈaɪçt",
+          "meaning": "perhaps; maybe"
+        }
+      ]
     },
     {
       "de": "Wenn ich jetzt unglücklich bin, weil ich mich nicht frei fühle, um welche Ebene von Freiheit geht es da?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "fühlen",
+          "ipa": "fˈyːlən",
+          "meaning": "to feel"
+        },
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        },
+        {
+          "word": "frei",
+          "ipa": "frˈaɪ",
+          "meaning": "freely"
+        },
+        {
+          "word": "jetzt",
+          "ipa": "jˈɛtst",
+          "meaning": "now"
+        }
+      ]
     },
     {
       "de": "Jaeggi: Dann fühlen Sie sich möglicherweise entfremdet.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "fühlen",
+          "ipa": "fˈyːlən",
+          "meaning": "to feel"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "Das ist tatsächlich für mich einer der Gegenbegriffe zur Freiheit: Entfremdung.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Entfremdung",
+          "ipa": "ɛntfrˈɛmdʊŋ",
+          "meaning": "alienation"
+        },
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        }
+      ]
     },
     {
       "de": "ZEIT: Der Begriff der Entfremdung hat eine lange Geschichte.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Begriff",
+          "ipa": "bəɡɾˈɪf",
+          "meaning": "concept; term"
+        },
+        {
+          "word": "Entfremdung",
+          "ipa": "ɛntfrˈɛmdʊŋ",
+          "meaning": "alienation"
+        }
+      ]
     },
     {
       "de": "Können Sie mal erklären, woher er kommt und wie Sie ihn verstehen?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "erklären",
+          "ipa": "ɛɾklˈɛːrən",
+          "meaning": "to explain"
+        },
+        {
+          "word": "kommen",
+          "ipa": "kˈɔmən",
+          "meaning": "to come"
+        },
+        {
+          "word": "verstehen",
+          "ipa": "fɛɾʃtˈeːən",
+          "meaning": "to understand"
+        }
+      ]
     },
     {
       "de": "Jaeggi: Im modernen Sinn bezeichnet Entfremdung ein Gefühl, so etwas wie: Es ist zwar mein Leben, aber es fühlt sich gar nicht wirklich wie mein eigenes an.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Entfremdung",
+          "ipa": "ɛntfrˈɛmdʊŋ",
+          "meaning": "alienation"
+        },
+        {
+          "word": "Gefühl",
+          "ipa": "ɡəfˈyːl",
+          "meaning": "feeling"
+        },
+        {
+          "word": "Leben",
+          "ipa": "lˈeːbən",
+          "meaning": "life"
+        },
+        {
+          "word": "Sinn",
+          "ipa": "zˈɪn",
+          "meaning": "meaning; sense"
+        },
+        {
+          "word": "fühlen",
+          "ipa": "fˈyːlən",
+          "meaning": "to feel"
+        },
+        {
+          "word": "eigen",
+          "ipa": "ˈaɪɡən",
+          "meaning": "one’s own; individual"
+        },
+        {
+          "word": "wirklich",
+          "ipa": "vˈɪɾklɪç",
+          "meaning": "really; truly"
+        }
+      ]
     },
     {
       "de": "Oder: Wir haben gesellschaftliche Verhältnisse selbst hervorgebracht, können sie uns aber nicht mehr aneignen oder gestalten.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Verhältnis",
+          "ipa": "fɛɾhˈɛltnɪs",
+          "meaning": "relationship; relation"
+        },
+        {
+          "word": "aneignen",
+          "ipa": "ˈanˌaɪɡnən",
+          "meaning": "to appropriate; to make one’s own"
+        },
+        {
+          "word": "gestalten",
+          "ipa": "ɡəʃtˈaltən",
+          "meaning": "to shape; to design"
+        },
+        {
+          "word": "aber",
+          "ipa": "ˈɑːbɜ",
+          "meaning": "however; but"
+        },
+        {
+          "word": "mehr",
+          "ipa": "mˈeːɾ",
+          "meaning": "more"
+        },
+        {
+          "word": "selbst",
+          "ipa": "zˈɛlpst",
+          "meaning": "oneself; even"
+        }
+      ]
     },
     {
       "de": "Es geht also um Machtlosigkeit, individuell wie kollektiv.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        },
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        }
+      ]
     },
     {
       "de": "Meine eigenen Handlungen kehren sich in gewisser Weise gegen mich.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "eigen",
+          "ipa": "ˈaɪɡən",
+          "meaning": "one’s own; individual"
+        }
+      ]
     },
     {
       "de": "Diesen Gedanken der Entfremdung findet man schon bei Rousseau.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Entfremdung",
+          "ipa": "ɛntfrˈɛmdʊŋ",
+          "meaning": "alienation"
+        },
+        {
+          "word": "finden",
+          "ipa": "fˈɪndən",
+          "meaning": "to find"
+        },
+        {
+          "word": "schon",
+          "ipa": "ʃˈoːn",
+          "meaning": "already"
+        }
+      ]
     },
     {
       "de": "Ich würde sagen, er ist so was wie der Entfremdungstheoretiker avant la lettre, bevor es den Begriff in diesem Sinne überhaupt gab.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Begriff",
+          "ipa": "bəɡɾˈɪf",
+          "meaning": "concept; term"
+        },
+        {
+          "word": "Sinn",
+          "ipa": "zˈɪn",
+          "meaning": "meaning; sense"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "überhaupt",
+          "ipa": "ˌyːbɜhˈaʊpt",
+          "meaning": "at all; generally"
+        }
+      ]
     },
     {
       "de": "Rousseau beschreibt, wie Menschen sich durch gesellschaftliche Verhältnisse von sich selbst entfernen und sich zunehmend über den Blick der anderen definieren.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "Verhältnis",
+          "ipa": "fɛɾhˈɛltnɪs",
+          "meaning": "relationship; relation"
+        },
+        {
+          "word": "selbst",
+          "ipa": "zˈɛlpst",
+          "meaning": "oneself; even"
+        }
+      ]
     },
     {
       "de": "Er nutzt das Bild der Statue des Glaukos, die durch Verwitterung und Anlagerungen so verändert wird, dass man ihr wahres Gesicht nicht mehr erkennt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "mehr",
+          "ipa": "mˈeːɾ",
+          "meaning": "more"
+        }
+      ]
     },
     {
       "de": "Wir verlieren uns selbst, wir verlieren unser eigenes Maß, wir verlieren die Fähigkeit, uns auf uns zu beziehen, ohne uns ständig im Licht der anderen zu betrachten, der gesellschaftlichen Konvention, der gesellschaftlichen Dynamik, des Reicher-Besser-Werden-Wollens.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Dynamik",
+          "ipa": "dˈyːnamˌɪk",
+          "meaning": "dynamics"
+        },
+        {
+          "word": "Konvention",
+          "ipa": "kɔnvɛntsjˈoːn",
+          "meaning": "convention"
+        },
+        {
+          "word": "eigen",
+          "ipa": "ˈaɪɡən",
+          "meaning": "one’s own; individual"
+        },
+        {
+          "word": "selbst",
+          "ipa": "zˈɛlpst",
+          "meaning": "oneself; even"
+        }
+      ]
     },
     {
       "de": "Das ist ein Verständnis von Entfremdung als Verlust von Authentizität.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Entfremdung",
+          "ipa": "ɛntfrˈɛmdʊŋ",
+          "meaning": "alienation"
+        }
+      ]
     },
     {
       "de": "Dieses Modell spielt immer darauf an, dass es irgendwo etwas gibt, das ich wirklich selbst bin.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "darauf",
+          "ipa": "dɑːrˈaʊf",
+          "meaning": "thereafter; on it"
+        },
+        {
+          "word": "immer",
+          "ipa": "ˈɪmɜ",
+          "meaning": "always"
+        },
+        {
+          "word": "selbst",
+          "ipa": "zˈɛlpst",
+          "meaning": "oneself; even"
+        },
+        {
+          "word": "wirklich",
+          "ipa": "vˈɪɾklɪç",
+          "meaning": "really; truly"
+        }
+      ]
     },
     {
       "de": "Gegen diese Vorstellung argumentiere ich, zusammen mit denen, die diese Entfremdungstheorie weitergeführt haben, Hegel und Marx.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Vorstellung",
+          "ipa": "fˈoːɾʃtˌɛlʊŋ",
+          "meaning": "idea; conception"
+        },
+        {
+          "word": "zusammen",
+          "ipa": "tsuːzˈamən",
+          "meaning": "together"
+        }
+      ]
     },
     {
       "de": "ZEIT: Das müssen Sie genauer erklären.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "erklären",
+          "ipa": "ɛɾklˈɛːrən",
+          "meaning": "to explain"
+        },
+        {
+          "word": "müssen",
+          "ipa": "mˈʏsən",
+          "meaning": "to have to; must"
+        },
+        {
+          "word": "genau",
+          "ipa": "ɡənˈaʊ",
+          "meaning": "exactly"
+        }
+      ]
     },
     {
       "de": "Jaeggi: Ich denke nicht, dass es irgendwo ein »wahres Selbst« gibt, zu dem wir nur zurückkehren müssten.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "denken",
+          "ipa": "dˈɛŋkən",
+          "meaning": "to think"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "müssen",
+          "ipa": "mˈʏsən",
+          "meaning": "to have to; must"
+        },
+        {
+          "word": "zurückkehren",
+          "ipa": "tsuːrˈʏkkˌeːrən",
+          "meaning": "to return"
+        }
+      ]
     },
     {
       "de": "Bei Marx und Hegel geht es um Aneignung:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        }
+      ]
     },
     {
       "de": "Freiheit entsteht dort, wo wir uns die Normen und Institutionen, unter denen wir leben, zu eigen machen können – wo wir sie als unsere begreifen und an ihrer Gestaltung teilhaben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "Institution",
+          "ipa": "ˌɪnstiːtuːtsjˈoːn",
+          "meaning": "institution"
+        },
+        {
+          "word": "Norm",
+          "ipa": "nˈɔɾm",
+          "meaning": "norm; standard"
+        },
+        {
+          "word": "entstehen",
+          "ipa": "ɛntʃtˈeːən",
+          "meaning": "to arise; to come into being"
+        },
+        {
+          "word": "leben",
+          "ipa": "lˈeːbən",
+          "meaning": "to live"
+        },
+        {
+          "word": "machen",
+          "ipa": "mˈaxən",
+          "meaning": "to make; to do"
+        },
+        {
+          "word": "dort",
+          "ipa": "dˈɔɾt",
+          "meaning": "there"
+        },
+        {
+          "word": "eigen",
+          "ipa": "ˈaɪɡən",
+          "meaning": "on one’s own"
+        }
+      ]
     },
     {
       "de": "Auch Marx versteht Entfremdung so:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Entfremdung",
+          "ipa": "ɛntfrˈɛmdʊŋ",
+          "meaning": "alienation"
+        },
+        {
+          "word": "verstehen",
+          "ipa": "fɛɾʃtˈeːən",
+          "meaning": "to understand"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Wir entwerfen gemeinsam unsere gesellschaftliche Wirklichkeit, erleben sie aber als etwas Fremdes, das sich unserer Kontrolle entzieht.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "aber",
+          "ipa": "ˈɑːbɜ",
+          "meaning": "however; but"
+        },
+        {
+          "word": "gemeinsam",
+          "ipa": "ɡəmˈaɪnzɑːm",
+          "meaning": "together; jointly"
+        }
+      ]
     },
     {
       "de": "Entfremdung heißt dann, dass wir zu den Verhältnissen, die wir selbst geschaffen haben, kein gestaltendes Verhältnis mehr haben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Entfremdung",
+          "ipa": "ɛntfrˈɛmdʊŋ",
+          "meaning": "alienation"
+        },
+        {
+          "word": "Verhältnis",
+          "ipa": "fɛɾhˈɛltnɪs",
+          "meaning": "relationship; relation"
+        },
+        {
+          "word": "heißen",
+          "ipa": "hˈaɪsən",
+          "meaning": "to be called; to mean"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        },
+        {
+          "word": "mehr",
+          "ipa": "mˈeːɾ",
+          "meaning": "more"
+        },
+        {
+          "word": "selbst",
+          "ipa": "zˈɛlpst",
+          "meaning": "oneself; even"
+        }
+      ]
     },
     {
       "de": "Man muss dazu sagen, dass es bei Rousseau neben seiner Kulturkritik der Entfremdung ein zweites Motiv in seinem Denken gibt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Entfremdung",
+          "ipa": "ɛntfrˈɛmdʊŋ",
+          "meaning": "alienation"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        }
+      ]
     },
     {
       "de": "Eine Demokratietheorie, in der es um kollektive Selbstbestimmung geht und darum, dass man sich nur Gesetzen unterwirft, die man selbst geschrieben haben könnte.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        },
+        {
+          "word": "schreiben",
+          "ipa": "ʃrˈaɪbən",
+          "meaning": "to write"
+        },
+        {
+          "word": "kollektiv",
+          "ipa": "kˌɔlɛktˈiːf",
+          "meaning": "collective"
+        },
+        {
+          "word": "selbst",
+          "ipa": "zˈɛlpst",
+          "meaning": "oneself; even"
+        }
+      ]
     },
     {
       "de": "Die man sich zu eigen machen könnte, die man auch selber unterzeichnen kann.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "machen",
+          "ipa": "mˈaxən",
+          "meaning": "to make; to do"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "eigen",
+          "ipa": "ˈaɪɡən",
+          "meaning": "on one’s own"
+        }
+      ]
     },
     {
       "de": "Insofern gibt es auch bei Rousseau schon diese Vorstellung, dass man die Entfremdung eigentlich überwindet durch die Aneignung der gesellschaftlichen Normeninstitutionen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Entfremdung",
+          "ipa": "ɛntfrˈɛmdʊŋ",
+          "meaning": "alienation"
+        },
+        {
+          "word": "Vorstellung",
+          "ipa": "fˈoːɾʃtˌɛlʊŋ",
+          "meaning": "idea; conception"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "schon",
+          "ipa": "ʃˈoːn",
+          "meaning": "already"
+        }
+      ]
     },
     {
       "de": "ZEIT: Aber jede Generation wird doch in bestehende Verhältnisse hineingeboren.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Verhältnis",
+          "ipa": "fɛɾhˈɛltnɪs",
+          "meaning": "relationship; relation"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Niemand beginnt bei null.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Die Regeln, Institutionen und Wirtschaftsformen sind bereits da.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Institution",
+          "ipa": "ˌɪnstiːtuːtsjˈoːn",
+          "meaning": "institution"
+        }
+      ]
     },
     {
       "de": "Reicht es schon, sie demokratisch mitzugestalten, um frei zu sein?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "frei",
+          "ipa": "frˈaɪ",
+          "meaning": "freely"
+        },
+        {
+          "word": "schon",
+          "ipa": "ʃˈoːn",
+          "meaning": "already"
+        }
+      ]
     },
     {
       "de": "Oder braucht wirkliche Freiheit den radikalen Bruch mit dem Vorgefundenen?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "radikal",
+          "ipa": "rˌɑdiːkˈɑːl",
+          "meaning": "radical"
+        }
+      ]
     },
     {
       "de": "Jaeggi: Das lässt sich natürlich nicht weltgeschichtlich so organisieren, dass jede Generation die Gesellschaft immer wieder neu erfindet.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        },
+        {
+          "word": "immer",
+          "ipa": "ˈɪmɜ",
+          "meaning": "always"
+        },
+        {
+          "word": "natürlich",
+          "ipa": "nɑːtˈyːɾlɪç",
+          "meaning": "naturally; of course"
+        },
+        {
+          "word": "wieder",
+          "ipa": "vˈiːdɜ",
+          "meaning": "again"
+        }
+      ]
     },
     {
       "de": "ZEIT: Aber bin ich nicht allein dadurch, dass ich in eine bestehende Ordnung hineingeboren werde, qua Geburt unfrei?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Ordnung",
+          "ipa": "ˈɔɾdnʊŋ",
+          "meaning": "order"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "dadurch",
+          "ipa": "dɑːdˈʊɐç",
+          "meaning": "thereby; as a result"
+        },
+        {
+          "word": "unfrei",
+          "ipa": "ˈʊnfrˌaɪ",
+          "meaning": "unfreely; without freedom"
+        }
+      ]
     },
     {
       "de": "Wenn eine Gesellschaft immer komplexer wird, kann ich dann überhaupt noch erwarten, dass ich die Verhältnisse, in denen ich lebe, vollständig überblicke und mitbestimme?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        },
+        {
+          "word": "Verhältnis",
+          "ipa": "fɛɾhˈɛltnɪs",
+          "meaning": "relationship; relation"
+        },
+        {
+          "word": "leben",
+          "ipa": "lˈeːbən",
+          "meaning": "to live"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        },
+        {
+          "word": "immer",
+          "ipa": "ˈɪmɜ",
+          "meaning": "always"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        },
+        {
+          "word": "überhaupt",
+          "ipa": "ˌyːbɜhˈaʊpt",
+          "meaning": "at all; generally"
+        }
+      ]
     },
     {
       "de": "Jaeggi: Entscheidend ist, dass demokratische Ordnungen offen bleiben für Mitgestaltung.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Ordnung",
+          "ipa": "ˈɔɾdnʊŋ",
+          "meaning": "order"
+        },
+        {
+          "word": "bleiben",
+          "ipa": "blˈaɪbən",
+          "meaning": "to remain; to stay"
+        },
+        {
+          "word": "demokratisch",
+          "ipa": "dˌeːmoːkɾˈɑːtɪʃ",
+          "meaning": "democratic"
+        }
+      ]
     },
     {
       "de": "Eine lebendige Demokratie ist eine, in der Menschen die Regeln ihres Zusammenlebens nicht nur alle vier Jahre in der Wahlkabine, sondern fortlaufend mitgestalten können.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Demokratie",
+          "ipa": "dˌeːmoːkɾatˈiː",
+          "meaning": "democracy"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        }
+      ]
     },
     {
       "de": "Auch in Bereichen wie Wirtschaft, Arbeit oder Bildung.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Demokratische Institutionen dürfen nicht erstarren.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Institution",
+          "ipa": "ˌɪnstiːtuːtsjˈoːn",
+          "meaning": "institution"
+        },
+        {
+          "word": "dürfen",
+          "ipa": "dˈʏɾfən",
+          "meaning": "may; to be allowed to"
+        },
+        {
+          "word": "demokratisch",
+          "ipa": "dˌeːmoːkɾˈɑːtɪʃ",
+          "meaning": "democratic"
+        }
+      ]
     },
     {
       "de": "Sie müssen so beschaffen sein, dass Menschen sie sich zu eigen machen können und dort, wo sie das nicht können, die Möglichkeit haben, sie zu verändern.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "Möglichkeit",
+          "ipa": "mˈøːklɪçkˌaɪt",
+          "meaning": "possibility"
+        },
+        {
+          "word": "machen",
+          "ipa": "mˈaxən",
+          "meaning": "to make; to do"
+        },
+        {
+          "word": "müssen",
+          "ipa": "mˈʏsən",
+          "meaning": "to have to; must"
+        },
+        {
+          "word": "dort",
+          "ipa": "dˈɔɾt",
+          "meaning": "there"
+        },
+        {
+          "word": "eigen",
+          "ipa": "ˈaɪɡən",
+          "meaning": "on one’s own"
+        }
+      ]
     },
     {
       "de": "Demokratie ist deshalb nicht nur ein politisches Verfahren, sondern eine Lebensform.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Demokratie",
+          "ipa": "dˌeːmoːkɾatˈiː",
+          "meaning": "democracy"
+        },
+        {
+          "word": "Lebensform",
+          "ipa": "lˈeːbənsfˌɔɾm",
+          "meaning": "form of life"
+        },
+        {
+          "word": "deshalb",
+          "ipa": "dɛshˈalp",
+          "meaning": "therefore"
+        }
+      ]
     },
     {
       "de": "Sie beginnt nicht erst im Parlament, sondern in den Institutionen, die unseren Alltag prägen, vom Kindergarten bis zum Arbeitsplatz.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Institution",
+          "ipa": "ˌɪnstiːtuːtsjˈoːn",
+          "meaning": "institution"
+        },
+        {
+          "word": "erst",
+          "ipa": "ˈeːɾst",
+          "meaning": "only then; first"
+        }
+      ]
     },
     {
       "de": "Aber der Wunsch nach einem einfachen Reset ist problematisch.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Reset",
+          "ipa": "rˈeːzət",
+          "meaning": "reset"
+        },
+        {
+          "word": "Wunsch",
+          "ipa": "vˈʊnʃ",
+          "meaning": "wish; desire"
+        },
+        {
+          "word": "einfach",
+          "ipa": "ˈaɪnfˌax",
+          "meaning": "simple"
+        }
+      ]
     },
     {
       "de": "ZEIT: Also muss man Freiheit erlernen und dann immer wieder üben?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "müssen",
+          "ipa": "mˈʏsən",
+          "meaning": "to have to; must"
+        },
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        },
+        {
+          "word": "immer",
+          "ipa": "ˈɪmɜ",
+          "meaning": "always"
+        },
+        {
+          "word": "wieder",
+          "ipa": "vˈiːdɜ",
+          "meaning": "again"
+        }
+      ]
     },
     {
       "de": "Jaeggi: Man könnte sagen, demokratische Erziehung ist ein Prozess, in dem man erlernt, sich soziale Normen anzueignen und ebenso die Möglichkeit, sich zu diesen in ein distanziertes Verhältnis zu setzen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Möglichkeit",
+          "ipa": "mˈøːklɪçkˌaɪt",
+          "meaning": "possibility"
+        },
+        {
+          "word": "Norm",
+          "ipa": "nˈɔɾm",
+          "meaning": "norm; standard"
+        },
+        {
+          "word": "Verhältnis",
+          "ipa": "fɛɾhˈɛltnɪs",
+          "meaning": "relationship; relation"
+        },
+        {
+          "word": "aneignen",
+          "ipa": "ˈanˌaɪɡnən",
+          "meaning": "to appropriate; to make one’s own"
+        },
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "demokratisch",
+          "ipa": "dˌeːmoːkɾˈɑːtɪʃ",
+          "meaning": "democratic"
+        },
+        {
+          "word": "sozial",
+          "ipa": "zˌoːtsiːˈɑːl",
+          "meaning": "social"
+        }
+      ]
     },
     {
       "de": "Überhaupt ein Gespür dafür zu kriegen:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "überhaupt",
+          "ipa": "ˌyːbɜhˈaʊpt",
+          "meaning": "at all; generally"
+        }
+      ]
     },
     {
       "de": "Man kann hier ja sagen, man kann nein sagen, man kann auch sagen, ich möchte einfach, dass es anders ist.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "möchten",
+          "ipa": "mˈœçtən",
+          "meaning": "would like to"
+        },
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "anders",
+          "ipa": "ˈandɜs",
+          "meaning": "differently"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "einfach",
+          "ipa": "ˈaɪnfˌax",
+          "meaning": "simply; easily"
+        },
+        {
+          "word": "hier",
+          "ipa": "hˈiːɾ",
+          "meaning": "here"
+        }
+      ]
     },
     {
       "de": "Mitsprache und Mitgestaltung beginnen in den alltäglichsten Zusammenhängen.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Ob Menschen Freiheit erfahren, hängt deshalb auch davon ab, ob eine Gesellschaft solche Erfahrungen ermöglicht.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Erfahrung",
+          "ipa": "ɛɾfˈɑːrʊŋ",
+          "meaning": "experience"
+        },
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "ermöglichen",
+          "ipa": "ɛɾmˈøːklɪçən",
+          "meaning": "to make possible"
+        },
+        {
+          "word": "hängen",
+          "ipa": "hˈɛŋən",
+          "meaning": "to hang; to depend"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "deshalb",
+          "ipa": "dɛshˈalp",
+          "meaning": "therefore"
+        }
+      ]
     },
     {
       "de": "ZEIT: Weite Teile der Welt haben eine Tendenz zu sagen: »Also, mir reicht’s jetzt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Welt",
+          "ipa": "vˈɛlt",
+          "meaning": "world"
+        },
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        },
+        {
+          "word": "jetzt",
+          "ipa": "jˈɛtst",
+          "meaning": "now"
+        }
+      ]
     },
     {
       "de": "Ich will einen Reset des Systems.«",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Reset",
+          "ipa": "rˈeːzət",
+          "meaning": "reset"
+        },
+        {
+          "word": "System",
+          "ipa": "zʏstˈeːm",
+          "meaning": "system"
+        },
+        {
+          "word": "wollen",
+          "ipa": "vˈɔlən",
+          "meaning": "to want"
+        }
+      ]
     },
     {
       "de": "Ist das auch eine Form von Freiheit oder ist dieser Wunsch selbst ein Ausdruck von Unfreiheit, von Ohnmacht und Entfremdung, von dem Gefühl, keinen Einfluss mehr zu haben?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Ausdruck",
+          "ipa": "ˈaʊsdɾˌʊk",
+          "meaning": "expression"
+        },
+        {
+          "word": "Entfremdung",
+          "ipa": "ɛntfrˈɛmdʊŋ",
+          "meaning": "alienation"
+        },
+        {
+          "word": "Form",
+          "ipa": "fˈɔɾm",
+          "meaning": "form; shape"
+        },
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "Gefühl",
+          "ipa": "ɡəfˈyːl",
+          "meaning": "feeling"
+        },
+        {
+          "word": "Wunsch",
+          "ipa": "vˈʊnʃ",
+          "meaning": "wish; desire"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "selbst",
+          "ipa": "zˈɛlpst",
+          "meaning": "oneself; even"
+        }
+      ]
     },
     {
       "de": "Kann man sich die Freiheit nehmen, die Demokratie abzuschaffen?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Demokratie",
+          "ipa": "dˌeːmoːkɾatˈiː",
+          "meaning": "democracy"
+        },
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "nehmen",
+          "ipa": "nˈeːmən",
+          "meaning": "to take"
+        }
+      ]
     },
     {
       "de": "Jaeggi: Nein.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "ZEIT: Ach – jetzt wird es interessanter.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "jetzt",
+          "ipa": "jˈɛtst",
+          "meaning": "now"
+        }
+      ]
     },
     {
       "de": "Jaeggi: Radikale Kritik an bestehenden Verhältnissen kann durchaus ein Ausdruck von Freiheit sein.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Ausdruck",
+          "ipa": "ˈaʊsdɾˌʊk",
+          "meaning": "expression"
+        },
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "Verhältnis",
+          "ipa": "fɛɾhˈɛltnɪs",
+          "meaning": "relationship; relation"
+        },
+        {
+          "word": "radikal",
+          "ipa": "rˌɑdiːkˈɑːl",
+          "meaning": "radical"
+        }
+      ]
     },
     {
       "de": "Natürlich muss es in Gesellschaften immer die Möglichkeit geben, Dinge radikal infrage zu stellen oder zu sagen: »Ich will jetzt nicht nur an diesem oder jenem Punkt irgendetwas anders, sondern ich will eine radikale Umwälzung der Verhältnisse.«",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Ding",
+          "ipa": "dˈɪŋ",
+          "meaning": "thing"
+        },
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        },
+        {
+          "word": "Möglichkeit",
+          "ipa": "mˈøːklɪçkˌaɪt",
+          "meaning": "possibility"
+        },
+        {
+          "word": "Verhältnis",
+          "ipa": "fɛɾhˈɛltnɪs",
+          "meaning": "relationship; relation"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "müssen",
+          "ipa": "mˈʏsən",
+          "meaning": "to have to; must"
+        },
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "stellen",
+          "ipa": "ʃtˈɛlən",
+          "meaning": "to put; to pose"
+        },
+        {
+          "word": "wollen",
+          "ipa": "vˈɔlən",
+          "meaning": "to want"
+        },
+        {
+          "word": "radikal",
+          "ipa": "rˌɑdiːkˈɑːl",
+          "meaning": "radical"
+        },
+        {
+          "word": "anders",
+          "ipa": "ˈandɜs",
+          "meaning": "differently"
+        },
+        {
+          "word": "immer",
+          "ipa": "ˈɪmɜ",
+          "meaning": "always"
+        },
+        {
+          "word": "jetzt",
+          "ipa": "jˈɛtst",
+          "meaning": "now"
+        },
+        {
+          "word": "natürlich",
+          "ipa": "nɑːtˈyːɾlɪç",
+          "meaning": "naturally; of course"
+        }
+      ]
     },
     {
       "de": "Alle Revolutionen und radikal-reformistischen Versuche haben solche Vorstellungen, solche Ziele, die meistens darauf beruhen, dass man den Eindruck hat, mit kleineren Veränderungen kommt man den Ursachen für das, was schiefläuft, gar nicht bei.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Ursache",
+          "ipa": "ˈʊɐzaxə",
+          "meaning": "cause"
+        },
+        {
+          "word": "Vorstellung",
+          "ipa": "fˈoːɾʃtˌɛlʊŋ",
+          "meaning": "idea; conception"
+        },
+        {
+          "word": "kommen",
+          "ipa": "kˈɔmən",
+          "meaning": "to come"
+        },
+        {
+          "word": "darauf",
+          "ipa": "dɑːrˈaʊf",
+          "meaning": "thereafter; on it"
+        }
+      ]
     },
     {
       "de": "Aber der Wunsch nach einem einfachen Reset ist problematisch.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Reset",
+          "ipa": "rˈeːzət",
+          "meaning": "reset"
+        },
+        {
+          "word": "Wunsch",
+          "ipa": "vˈʊnʃ",
+          "meaning": "wish; desire"
+        },
+        {
+          "word": "einfach",
+          "ipa": "ˈaɪnfˌax",
+          "meaning": "simple"
+        }
+      ]
     },
     {
       "de": "Das ist eine illusorische, schief verstandene Vorstellung davon, wie die Welt funktioniert und wie kollektive Selbstbestimmung aussehen könnte.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Vorstellung",
+          "ipa": "fˈoːɾʃtˌɛlʊŋ",
+          "meaning": "idea; conception"
+        },
+        {
+          "word": "Welt",
+          "ipa": "vˈɛlt",
+          "meaning": "world"
+        },
+        {
+          "word": "kollektiv",
+          "ipa": "kˌɔlɛktˈiːf",
+          "meaning": "collective"
+        }
+      ]
     },
     {
       "de": "ZEIT: Gesellschaftlich können wir so eine Entwicklung seit einiger Zeit beobachten.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Entwicklung",
+          "ipa": "ɛntvˈɪklʊŋ",
+          "meaning": "development"
+        },
+        {
+          "word": "Zeit",
+          "ipa": "tsˈaɪt",
+          "meaning": "time"
+        }
+      ]
     },
     {
       "de": "Woher kommt dieses Bedürfnis nach einem Reset?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Reset",
+          "ipa": "rˈeːzət",
+          "meaning": "reset"
+        },
+        {
+          "word": "kommen",
+          "ipa": "kˈɔmən",
+          "meaning": "to come"
+        }
+      ]
     },
     {
       "de": "Jaeggi: Ich glaube, solche Bedürfnisse und Bewegungen entstehen häufig aus realen Erfahrungen von Ohnmacht und Machtlosigkeit.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Bewegung",
+          "ipa": "bəvˈeːɡʊŋ",
+          "meaning": "movement"
+        },
+        {
+          "word": "Erfahrung",
+          "ipa": "ɛɾfˈɑːrʊŋ",
+          "meaning": "experience"
+        },
+        {
+          "word": "entstehen",
+          "ipa": "ɛntʃtˈeːən",
+          "meaning": "to arise; to come into being"
+        },
+        {
+          "word": "real",
+          "ipa": "reːˈɑːl",
+          "meaning": "real"
+        },
+        {
+          "word": "häufig",
+          "ipa": "hˈɔøfɪç",
+          "meaning": "frequently; often"
+        }
+      ]
     },
     {
       "de": "Es gibt diesen Impuls, der sagt: »",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Impuls",
+          "ipa": "ˈɪmpuːls",
+          "meaning": "impulse"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        }
+      ]
     },
     {
       "de": "Jetzt einfach das ganze System zerstören«.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "System",
+          "ipa": "zʏstˈeːm",
+          "meaning": "system"
+        },
+        {
+          "word": "einfach",
+          "ipa": "ˈaɪnfˌax",
+          "meaning": "simply; easily"
+        },
+        {
+          "word": "jetzt",
+          "ipa": "jˈɛtst",
+          "meaning": "now"
+        }
+      ]
     },
     {
       "de": "Ganz egal, was übrig bleibt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "bleiben",
+          "ipa": "blˈaɪbən",
+          "meaning": "to remain; to stay"
+        }
+      ]
     },
     {
       "de": "Der Schlüssel liegt meiner Einschätzung nach auch hier in der Entfremdung – Entfremdung von der Demokratie, von sozialen Normen, Lebensweisen, politischen Institutionen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Demokratie",
+          "ipa": "dˌeːmoːkɾatˈiː",
+          "meaning": "democracy"
+        },
+        {
+          "word": "Entfremdung",
+          "ipa": "ɛntfrˈɛmdʊŋ",
+          "meaning": "alienation"
+        },
+        {
+          "word": "Institution",
+          "ipa": "ˌɪnstiːtuːtsjˈoːn",
+          "meaning": "institution"
+        },
+        {
+          "word": "Norm",
+          "ipa": "nˈɔɾm",
+          "meaning": "norm; standard"
+        },
+        {
+          "word": "liegen",
+          "ipa": "lˈiːɡən",
+          "meaning": "to lie; to be situated"
+        },
+        {
+          "word": "sozial",
+          "ipa": "zˌoːtsiːˈɑːl",
+          "meaning": "social"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "hier",
+          "ipa": "hˈiːɾ",
+          "meaning": "here"
+        }
+      ]
     },
     {
       "de": "Ein Gefühl der Machtlosigkeit macht sich breit:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gefühl",
+          "ipa": "ɡəfˈyːl",
+          "meaning": "feeling"
+        },
+        {
+          "word": "machen",
+          "ipa": "mˈaxən",
+          "meaning": "to make; to do"
+        }
+      ]
     },
     {
       "de": "»Ich bin hier einer Dynamik oder Macht ausgeliefert, die ich überhaupt nicht beeinflussen kann.«",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Dynamik",
+          "ipa": "dˈyːnamˌɪk",
+          "meaning": "dynamics"
+        },
+        {
+          "word": "hier",
+          "ipa": "hˈiːɾ",
+          "meaning": "here"
+        },
+        {
+          "word": "überhaupt",
+          "ipa": "ˌyːbɜhˈaʊpt",
+          "meaning": "at all; generally"
+        }
+      ]
     },
     {
       "de": "Der Wunsch, die Kontrolle zurückzugewinnen, ist zunächst eine legitime Reaktion auf Entfremdung.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Entfremdung",
+          "ipa": "ɛntfrˈɛmdʊŋ",
+          "meaning": "alienation"
+        },
+        {
+          "word": "Reaktion",
+          "ipa": "rˌeːaktsjˈoːn",
+          "meaning": "reaction"
+        },
+        {
+          "word": "Wunsch",
+          "ipa": "vˈʊnʃ",
+          "meaning": "wish; desire"
+        }
+      ]
     },
     {
       "de": "Problematisch wird es aber, wenn daraus die Vorstellung entsteht, man müsse nur zu einer vermeintlich verlorenen Einheit oder Identität zurückkehren.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Identität",
+          "ipa": "iːdˈɛntiːtˈɛːt",
+          "meaning": "identity"
+        },
+        {
+          "word": "Vorstellung",
+          "ipa": "fˈoːɾʃtˌɛlʊŋ",
+          "meaning": "idea; conception"
+        },
+        {
+          "word": "entstehen",
+          "ipa": "ɛntʃtˈeːən",
+          "meaning": "to arise; to come into being"
+        },
+        {
+          "word": "müssen",
+          "ipa": "mˈʏsən",
+          "meaning": "to have to; must"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "zurückkehren",
+          "ipa": "tsuːrˈʏkkˌeːrən",
+          "meaning": "to return"
+        },
+        {
+          "word": "aber",
+          "ipa": "ˈɑːbɜ",
+          "meaning": "however; but"
+        }
+      ]
     },
     {
       "de": "Da kommen dann Slogans auf wie 2016 beim Brexit-Referendum die Formel »Take Back Control« oder derzeit in den USA das Motto »Make America Great Again«.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "kommen",
+          "ipa": "kˈɔmən",
+          "meaning": "to come"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "ZEIT:",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Bewegungen wie der Brexit oder MAGA treten genau mit diesem Versprechen an:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Bewegung",
+          "ipa": "bəvˈeːɡʊŋ",
+          "meaning": "movement"
+        },
+        {
+          "word": "genau",
+          "ipa": "ɡənˈaʊ",
+          "meaning": "exactly"
+        }
+      ]
     },
     {
       "de": "»Früher war alles besser, wir sorgen dafür, dass es wieder so wird wie damals«.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "wieder",
+          "ipa": "vˈiːdɜ",
+          "meaning": "again"
+        }
+      ]
     },
     {
       "de": "Ist dieser Wunsch nach Selbstbestimmung, der darin steckt, also lediglich ein Ausdruck von Entfremdung?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Ausdruck",
+          "ipa": "ˈaʊsdɾˌʊk",
+          "meaning": "expression"
+        },
+        {
+          "word": "Entfremdung",
+          "ipa": "ɛntfrˈɛmdʊŋ",
+          "meaning": "alienation"
+        },
+        {
+          "word": "Wunsch",
+          "ipa": "vˈʊnʃ",
+          "meaning": "wish; desire"
+        },
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        },
+        {
+          "word": "darin",
+          "ipa": "dɑːrˈɪn",
+          "meaning": "in it; therein"
+        }
+      ]
     },
     {
       "de": "Jaeggi: Solche Bewegungen reagieren zwar auf ein reales Gefühl von Ohnmacht, bieten aber meist nur eine illusorische Lösung: die Rückkehr zu einer vermeintlich verlorenen Zeit, Identität oder Gemeinschaft.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Bewegung",
+          "ipa": "bəvˈeːɡʊŋ",
+          "meaning": "movement"
+        },
+        {
+          "word": "Gefühl",
+          "ipa": "ɡəfˈyːl",
+          "meaning": "feeling"
+        },
+        {
+          "word": "Gemeinschaft",
+          "ipa": "ɡəmˈaɪnʃaft",
+          "meaning": "community"
+        },
+        {
+          "word": "Identität",
+          "ipa": "iːdˈɛntiːtˈɛːt",
+          "meaning": "identity"
+        },
+        {
+          "word": "Lösung",
+          "ipa": "lˈøːzʊŋ",
+          "meaning": "solution"
+        },
+        {
+          "word": "Zeit",
+          "ipa": "tsˈaɪt",
+          "meaning": "time"
+        },
+        {
+          "word": "real",
+          "ipa": "reːˈɑːl",
+          "meaning": "real"
+        },
+        {
+          "word": "aber",
+          "ipa": "ˈɑːbɜ",
+          "meaning": "however; but"
+        }
+      ]
     },
     {
       "de": "Sie beseitigen die Ursachen der Entfremdung meistens gar nicht.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Entfremdung",
+          "ipa": "ɛntfrˈɛmdʊŋ",
+          "meaning": "alienation"
+        },
+        {
+          "word": "Ursache",
+          "ipa": "ˈʊɐzaxə",
+          "meaning": "cause"
+        }
+      ]
     },
     {
       "de": "Entfremdung bedeutet für mich nicht, dass wir zu einem ursprünglichen Selbst zurückkehren müssten.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Entfremdung",
+          "ipa": "ɛntfrˈɛmdʊŋ",
+          "meaning": "alienation"
+        },
+        {
+          "word": "bedeuten",
+          "ipa": "bədˈɔøtən",
+          "meaning": "to mean; to signify"
+        },
+        {
+          "word": "müssen",
+          "ipa": "mˈʏsən",
+          "meaning": "to have to; must"
+        },
+        {
+          "word": "zurückkehren",
+          "ipa": "tsuːrˈʏkkˌeːrən",
+          "meaning": "to return"
+        }
+      ]
     },
     {
       "de": "Sie ist ein gestörtes Verhältnis zu der Welt, die wir selbst mit hervorbringen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Verhältnis",
+          "ipa": "fɛɾhˈɛltnɪs",
+          "meaning": "relationship; relation"
+        },
+        {
+          "word": "Welt",
+          "ipa": "vˈɛlt",
+          "meaning": "world"
+        },
+        {
+          "word": "selbst",
+          "ipa": "zˈɛlpst",
+          "meaning": "oneself; even"
+        }
+      ]
     },
     {
       "de": "So verstehe ich Entfremdung: als eine Störung im Aneignungsverhältnis, als eine »Beziehung der Beziehungslosigkeit« – und würde das abgrenzen von der Vorstellung von Identität, vom Verlust einer Heimat, zu der man einfach zurückkehren könnte.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Beziehung",
+          "ipa": "bətsˈiːʊŋ",
+          "meaning": "relationship"
+        },
+        {
+          "word": "Entfremdung",
+          "ipa": "ɛntfrˈɛmdʊŋ",
+          "meaning": "alienation"
+        },
+        {
+          "word": "Identität",
+          "ipa": "iːdˈɛntiːtˈɛːt",
+          "meaning": "identity"
+        },
+        {
+          "word": "Vorstellung",
+          "ipa": "fˈoːɾʃtˌɛlʊŋ",
+          "meaning": "idea; conception"
+        },
+        {
+          "word": "verstehen",
+          "ipa": "fɛɾʃtˈeːən",
+          "meaning": "to understand"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "zurückkehren",
+          "ipa": "tsuːrˈʏkkˌeːrən",
+          "meaning": "to return"
+        },
+        {
+          "word": "einfach",
+          "ipa": "ˈaɪnfˌax",
+          "meaning": "simply; easily"
+        }
+      ]
     },
     {
       "de": "Überwinden lässt sich Entfremdung nur durch aktive Welt- und Selbstaneignung – dadurch, dass wir gemeinsam gestalten können, wie wir leben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Entfremdung",
+          "ipa": "ɛntfrˈɛmdʊŋ",
+          "meaning": "alienation"
+        },
+        {
+          "word": "gestalten",
+          "ipa": "ɡəʃtˈaltən",
+          "meaning": "to shape; to design"
+        },
+        {
+          "word": "leben",
+          "ipa": "lˈeːbən",
+          "meaning": "to live"
+        },
+        {
+          "word": "dadurch",
+          "ipa": "dɑːdˈʊɐç",
+          "meaning": "thereby; as a result"
+        },
+        {
+          "word": "gemeinsam",
+          "ipa": "ɡəmˈaɪnzɑːm",
+          "meaning": "together; jointly"
+        }
+      ]
     },
     {
       "de": "Aber was diese Bewegungen versprechen, ist ja schlussendlich immer Identität.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Bewegung",
+          "ipa": "bəvˈeːɡʊŋ",
+          "meaning": "movement"
+        },
+        {
+          "word": "Identität",
+          "ipa": "iːdˈɛntiːtˈɛːt",
+          "meaning": "identity"
+        },
+        {
+          "word": "immer",
+          "ipa": "ˈɪmɜ",
+          "meaning": "always"
+        }
+      ]
     },
     {
       "de": "Freiheit entsteht nicht dadurch, dass sich eine homogene Gruppe versammelt und andere roh und gewalttätig ausgeschlossen werden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "entstehen",
+          "ipa": "ɛntʃtˈeːən",
+          "meaning": "to arise; to come into being"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "dadurch",
+          "ipa": "dɑːdˈʊɐç",
+          "meaning": "thereby; as a result"
+        }
+      ]
     },
     {
       "de": "Der Ausweg aus der Entfremdung ist eine Form von Solidarität, in der Unterschiedliche gemeinsam handeln und sich die Welt, in der sie leben, wieder zu eigen machen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Entfremdung",
+          "ipa": "ɛntfrˈɛmdʊŋ",
+          "meaning": "alienation"
+        },
+        {
+          "word": "Form",
+          "ipa": "fˈɔɾm",
+          "meaning": "form; shape"
+        },
+        {
+          "word": "Solidarität",
+          "ipa": "zˌoːliːdˌɑːriːtˈɛːt",
+          "meaning": "solidarity"
+        },
+        {
+          "word": "Welt",
+          "ipa": "vˈɛlt",
+          "meaning": "world"
+        },
+        {
+          "word": "handeln",
+          "ipa": "hˈandəln",
+          "meaning": "to act; to deal"
+        },
+        {
+          "word": "leben",
+          "ipa": "lˈeːbən",
+          "meaning": "to live"
+        },
+        {
+          "word": "machen",
+          "ipa": "mˈaxən",
+          "meaning": "to make; to do"
+        },
+        {
+          "word": "eigen",
+          "ipa": "ˈaɪɡən",
+          "meaning": "on one’s own"
+        },
+        {
+          "word": "gemeinsam",
+          "ipa": "ɡəmˈaɪnzɑːm",
+          "meaning": "together; jointly"
+        },
+        {
+          "word": "wieder",
+          "ipa": "vˈiːdɜ",
+          "meaning": "again"
+        }
+      ]
     },
     {
       "de": "Insofern sind solche Reset -Bewegungen eher eine regressive Reaktion auf eine reale Krise als ein Ausdruck von Freiheit.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Ausdruck",
+          "ipa": "ˈaʊsdɾˌʊk",
+          "meaning": "expression"
+        },
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "Krise",
+          "ipa": "kɾˈiːzə",
+          "meaning": "crisis"
+        },
+        {
+          "word": "Reaktion",
+          "ipa": "rˌeːaktsjˈoːn",
+          "meaning": "reaction"
+        },
+        {
+          "word": "real",
+          "ipa": "reːˈɑːl",
+          "meaning": "real"
+        }
+      ]
     },
     {
       "de": "Freiheit entsteht nicht dadurch, dass »die Anderen« verschwinden, sondern dadurch, dass Menschen gemeinsam gestalten können, wie sie leben wollen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "entstehen",
+          "ipa": "ɛntʃtˈeːən",
+          "meaning": "to arise; to come into being"
+        },
+        {
+          "word": "gestalten",
+          "ipa": "ɡəʃtˈaltən",
+          "meaning": "to shape; to design"
+        },
+        {
+          "word": "leben",
+          "ipa": "lˈeːbən",
+          "meaning": "to live"
+        },
+        {
+          "word": "wollen",
+          "ipa": "vˈɔlən",
+          "meaning": "to want"
+        },
+        {
+          "word": "dadurch",
+          "ipa": "dɑːdˈʊɐç",
+          "meaning": "thereby; as a result"
+        },
+        {
+          "word": "gemeinsam",
+          "ipa": "ɡəmˈaɪnzɑːm",
+          "meaning": "together; jointly"
+        }
+      ]
     },
     {
       "de": "Die Lösung liegt, denke ich, in gesellschaftlicher Solidarität zwischen verschiedenen Menschen, die zusammen handeln und sich gemeinsam die Welt zu eigen machen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Lösung",
+          "ipa": "lˈøːzʊŋ",
+          "meaning": "solution"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "Solidarität",
+          "ipa": "zˌoːliːdˌɑːriːtˈɛːt",
+          "meaning": "solidarity"
+        },
+        {
+          "word": "Welt",
+          "ipa": "vˈɛlt",
+          "meaning": "world"
+        },
+        {
+          "word": "denken",
+          "ipa": "dˈɛŋkən",
+          "meaning": "to think"
+        },
+        {
+          "word": "handeln",
+          "ipa": "hˈandəln",
+          "meaning": "to act; to deal"
+        },
+        {
+          "word": "liegen",
+          "ipa": "lˈiːɡən",
+          "meaning": "to lie; to be situated"
+        },
+        {
+          "word": "machen",
+          "ipa": "mˈaxən",
+          "meaning": "to make; to do"
+        },
+        {
+          "word": "verschieden",
+          "ipa": "fɛɾʃˈiːdən",
+          "meaning": "different; various"
+        },
+        {
+          "word": "eigen",
+          "ipa": "ˈaɪɡən",
+          "meaning": "on one’s own"
+        },
+        {
+          "word": "gemeinsam",
+          "ipa": "ɡəmˈaɪnzɑːm",
+          "meaning": "together; jointly"
+        },
+        {
+          "word": "zusammen",
+          "ipa": "tsuːzˈamən",
+          "meaning": "together"
+        }
+      ]
     },
     {
       "de": "Deshalb habe ich auf Ihre Frage zuvor mit Nein geantwortet, weil Bewegungen, die Demokratien im oben genannten Sinne abzuschaffen versuchen, all das nicht mitdenken und mitmeinen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Bewegung",
+          "ipa": "bəvˈeːɡʊŋ",
+          "meaning": "movement"
+        },
+        {
+          "word": "Demokratie",
+          "ipa": "dˌeːmoːkɾatˈiː",
+          "meaning": "democracy"
+        },
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "Sinn",
+          "ipa": "zˈɪn",
+          "meaning": "meaning; sense"
+        },
+        {
+          "word": "deshalb",
+          "ipa": "dɛshˈalp",
+          "meaning": "therefore"
+        }
+      ]
     },
     {
       "de": "ZEIT: Die Schweiz gilt oft als demokratisches Vorbild, gerade wegen der direkten Beteiligungsformen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "gelten",
+          "ipa": "ɡˈɛltən",
+          "meaning": "to apply; to be considered"
+        },
+        {
+          "word": "demokratisch",
+          "ipa": "dˌeːmoːkɾˈɑːtɪʃ",
+          "meaning": "democratic"
+        }
+      ]
     },
     {
       "de": "Aber selbst dort beruht das System auf einer langen Geschichte demokratischer Erziehung der Bürgerinnen und Bürger.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "System",
+          "ipa": "zʏstˈeːm",
+          "meaning": "system"
+        },
+        {
+          "word": "demokratisch",
+          "ipa": "dˌeːmoːkɾˈɑːtɪʃ",
+          "meaning": "democratic"
+        },
+        {
+          "word": "dort",
+          "ipa": "dˈɔɾt",
+          "meaning": "there"
+        },
+        {
+          "word": "selbst",
+          "ipa": "zˈɛlpst",
+          "meaning": "oneself; even"
+        }
+      ]
     },
     {
       "de": "Wie sähe für Sie eine ideale demokratische Gesellschaft aus, in der Menschen sich nicht entfremdet fühlen?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "fühlen",
+          "ipa": "fˈyːlən",
+          "meaning": "to feel"
+        },
+        {
+          "word": "demokratisch",
+          "ipa": "dˌeːmoːkɾˈɑːtɪʃ",
+          "meaning": "democratic"
+        }
+      ]
     },
     {
       "de": "Jaeggi: Die Schweiz ist natürlich immer schön.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "immer",
+          "ipa": "ˈɪmɜ",
+          "meaning": "always"
+        },
+        {
+          "word": "natürlich",
+          "ipa": "nɑːtˈyːɾlɪç",
+          "meaning": "naturally; of course"
+        }
+      ]
     },
     {
       "de": "ZEIT: Immer gut.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "immer",
+          "ipa": "ˈɪmɜ",
+          "meaning": "always"
+        }
+      ]
     },
     {
       "de": "Jaeggi: Ich bin ja auch Schweizerin.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "ZEIT: Glückwunsch, ja!",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Jaeggi: Ich denke, es ist relativ klar, dass direkte Demokratie allein nicht ausreicht.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Demokratie",
+          "ipa": "dˌeːmoːkɾatˈiː",
+          "meaning": "democracy"
+        },
+        {
+          "word": "denken",
+          "ipa": "dˈɛŋkən",
+          "meaning": "to think"
+        }
+      ]
     },
     {
       "de": "Aber die Erfahrung, regelmäßig über konkrete politische Fragen mitentscheiden zu können, kann Menschen stärker politisieren.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Erfahrung",
+          "ipa": "ɛɾfˈɑːrʊŋ",
+          "meaning": "experience"
+        },
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "stark",
+          "ipa": "ʃtˈaɾk",
+          "meaning": "strongly"
+        }
+      ]
     },
     {
       "de": "Man erkennt, dass die gemeinsame Welt nicht einfach gegeben ist, sondern dass man Einfluss auf ihre Gestaltung nehmen kann.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Welt",
+          "ipa": "vˈɛlt",
+          "meaning": "world"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "nehmen",
+          "ipa": "nˈeːmən",
+          "meaning": "to take"
+        },
+        {
+          "word": "gemeinsam",
+          "ipa": "ɡəmˈaɪnzɑːm",
+          "meaning": "shared; common"
+        },
+        {
+          "word": "einfach",
+          "ipa": "ˈaɪnfˌax",
+          "meaning": "simply; easily"
+        }
+      ]
     },
     {
       "de": "ZEIT: Die Frage war ja, wie eine ideale Demokratie aussähe.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Demokratie",
+          "ipa": "dˌeːmoːkɾatˈiː",
+          "meaning": "democracy"
+        },
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        }
+      ]
     },
     {
       "de": "Jaeggi: Eine ideale Demokratie lässt sich nicht nur daran messen, wie entschieden wird – ob direkt oder repräsentativ – sondern auch daran, worüber entschieden wird.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Demokratie",
+          "ipa": "dˌeːmoːkɾatˈiː",
+          "meaning": "democracy"
+        },
+        {
+          "word": "entscheiden",
+          "ipa": "ɛntʃˈaɪdən",
+          "meaning": "to decide"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "In unseren liberalen Demokratien sind viele Fragen der Wirtschafts- und Lebensweise weitgehend dem demokratischen Zugriff entzogen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Demokratie",
+          "ipa": "dˌeːmoːkɾatˈiː",
+          "meaning": "democracy"
+        },
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "demokratisch",
+          "ipa": "dˌeːmoːkɾˈɑːtɪʃ",
+          "meaning": "democratic"
+        }
+      ]
     },
     {
       "de": "Ob und wie wir arbeiten, wirtschaften und mit ökologischen Ressourcen umgehen, sind aber grundlegende Fragen unseres Zusammenlebens.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "aber",
+          "ipa": "ˈɑːbɜ",
+          "meaning": "however; but"
+        }
+      ]
     },
     {
       "de": "Demokratie muss deshalb als Lebensform verstanden werden:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Demokratie",
+          "ipa": "dˌeːmoːkɾatˈiː",
+          "meaning": "democracy"
+        },
+        {
+          "word": "Lebensform",
+          "ipa": "lˈeːbənsfˌɔɾm",
+          "meaning": "form of life"
+        },
+        {
+          "word": "verstehen",
+          "ipa": "fɛɾʃtˈeːən",
+          "meaning": "to understand"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "deshalb",
+          "ipa": "dɛshˈalp",
+          "meaning": "therefore"
+        }
+      ]
     },
     {
       "de": "Sie sollte nicht nur im Parlament oder an der Wahlurne stattfinden, sondern auch in Schulen, Universitäten und am Arbeitsplatz.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "sollen",
+          "ipa": "zˈɔlən",
+          "meaning": "should; to be supposed to"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Dazu gehört auch die Frage, wer überhaupt mitbestimmen darf – also nicht nur Staatsbürgerinnen und Staatsbürger, sondern alle Menschen, die in einer Gesellschaft leben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "dürfen",
+          "ipa": "dˈʏɾfən",
+          "meaning": "may; to be allowed to"
+        },
+        {
+          "word": "leben",
+          "ipa": "lˈeːbən",
+          "meaning": "to live"
+        },
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "überhaupt",
+          "ipa": "ˌyːbɜhˈaʊpt",
+          "meaning": "at all; generally"
+        }
+      ]
     },
     {
       "de": "ZEIT: Schauen wir mal auf die deutsche Demokratie, konkret auf Berlin.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Demokratie",
+          "ipa": "dˌeːmoːkɾatˈiː",
+          "meaning": "democracy"
+        }
+      ]
     },
     {
       "de": "Aus Schweizer Sicht ist Berlin schon ein Ort, wo man noch was machen könnte.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "machen",
+          "ipa": "mˈaxən",
+          "meaning": "to make; to do"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        },
+        {
+          "word": "schon",
+          "ipa": "ʃˈoːn",
+          "meaning": "already"
+        }
+      ]
     },
     {
       "de": "Jaeggi: Könnte man schon mal was machen, ja.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "machen",
+          "ipa": "mˈaxən",
+          "meaning": "to make; to do"
+        },
+        {
+          "word": "schon",
+          "ipa": "ʃˈoːn",
+          "meaning": "already"
+        }
+      ]
     },
     {
       "de": "In vielerlei Hinsicht.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "In Berlin leben zum Beispiel viele Menschen, die seit Langem hier sind, aber politisch nur eingeschränkt oder gar nicht mitentscheiden dürfen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "dürfen",
+          "ipa": "dˈʏɾfən",
+          "meaning": "may; to be allowed to"
+        },
+        {
+          "word": "leben",
+          "ipa": "lˈeːbən",
+          "meaning": "to live"
+        },
+        {
+          "word": "hier",
+          "ipa": "hˈiːɾ",
+          "meaning": "here"
+        }
+      ]
     },
     {
       "de": "Die Frage, wer über die gemeinsame Ordnung entscheiden darf, ist aber zentral.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "Ordnung",
+          "ipa": "ˈɔɾdnʊŋ",
+          "meaning": "order"
+        },
+        {
+          "word": "dürfen",
+          "ipa": "dˈʏɾfən",
+          "meaning": "may; to be allowed to"
+        },
+        {
+          "word": "entscheiden",
+          "ipa": "ɛntʃˈaɪdən",
+          "meaning": "to decide"
+        },
+        {
+          "word": "gemeinsam",
+          "ipa": "ɡəmˈaɪnzɑːm",
+          "meaning": "shared; common"
+        },
+        {
+          "word": "aber",
+          "ipa": "ˈɑːbɜ",
+          "meaning": "however; but"
+        }
+      ]
     },
     {
       "de": "Letztlich geht es um die drei Fragen:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        }
+      ]
     },
     {
       "de": "Wer entscheidet?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "entscheiden",
+          "ipa": "ɛntʃˈaɪdən",
+          "meaning": "to decide"
+        }
+      ]
     },
     {
       "de": "Worüber wird entschieden?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "entscheiden",
+          "ipa": "ɛntʃˈaɪdən",
+          "meaning": "to decide"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Und wie wird entschieden?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "entscheiden",
+          "ipa": "ɛntʃˈaɪdən",
+          "meaning": "to decide"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Eine gute Demokratie wäre eine experimentelle Demokratie, die verschiedene Formen der Beteiligung erprobt und möglichst wenig dem Gefühl überlässt, dass Dinge einfach »nicht anders gehen«.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Demokratie",
+          "ipa": "dˌeːmoːkɾatˈiː",
+          "meaning": "democracy"
+        },
+        {
+          "word": "Ding",
+          "ipa": "dˈɪŋ",
+          "meaning": "thing"
+        },
+        {
+          "word": "Form",
+          "ipa": "fˈɔɾm",
+          "meaning": "form; shape"
+        },
+        {
+          "word": "Gefühl",
+          "ipa": "ɡəfˈyːl",
+          "meaning": "feeling"
+        },
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        },
+        {
+          "word": "verschieden",
+          "ipa": "fɛɾʃˈiːdən",
+          "meaning": "different; various"
+        },
+        {
+          "word": "anders",
+          "ipa": "ˈandɜs",
+          "meaning": "differently"
+        },
+        {
+          "word": "einfach",
+          "ipa": "ˈaɪnfˌax",
+          "meaning": "simply; easily"
+        }
+      ]
     },
     {
       "de": "Entfremdung von der Demokratie entsteht häufig nicht nur durch direkte Herrschaft, sondern durch anonyme Sachzwänge, etwa durch wirtschaftliche Dynamiken, die als unveränderbar erscheinen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Demokratie",
+          "ipa": "dˌeːmoːkɾatˈiː",
+          "meaning": "democracy"
+        },
+        {
+          "word": "Dynamik",
+          "ipa": "dˈyːnamˌɪk",
+          "meaning": "dynamics"
+        },
+        {
+          "word": "Entfremdung",
+          "ipa": "ɛntfrˈɛmdʊŋ",
+          "meaning": "alienation"
+        },
+        {
+          "word": "entstehen",
+          "ipa": "ɛntʃtˈeːən",
+          "meaning": "to arise; to come into being"
+        },
+        {
+          "word": "etwa",
+          "ipa": "ˈɛtvɑː",
+          "meaning": "about; approximately"
+        },
+        {
+          "word": "häufig",
+          "ipa": "hˈɔøfɪç",
+          "meaning": "frequently; often"
+        }
+      ]
     },
     {
       "de": "Demokratische Selbstbestimmung heißt deshalb auch, diese vermeintlichen Zwänge wieder zum Gegenstand gemeinsamer Entscheidungen zu machen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Zwang",
+          "ipa": "tsvˈaŋ",
+          "meaning": "coercion; compulsion"
+        },
+        {
+          "word": "heißen",
+          "ipa": "hˈaɪsən",
+          "meaning": "to be called; to mean"
+        },
+        {
+          "word": "machen",
+          "ipa": "mˈaxən",
+          "meaning": "to make; to do"
+        },
+        {
+          "word": "demokratisch",
+          "ipa": "dˌeːmoːkɾˈɑːtɪʃ",
+          "meaning": "democratic"
+        },
+        {
+          "word": "gemeinsam",
+          "ipa": "ɡəmˈaɪnzɑːm",
+          "meaning": "shared; common"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "deshalb",
+          "ipa": "dɛshˈalp",
+          "meaning": "therefore"
+        },
+        {
+          "word": "wieder",
+          "ipa": "vˈiːdɜ",
+          "meaning": "again"
+        }
+      ]
     },
     {
       "de": "ZEIT: Wenn Menschen das Gefühl haben, dass ihre Lebensbedingungen außer Kontrolle geraten – durch steigende Mieten, marode Infrastruktur oder den Verlust von Gestaltungsmöglichkeiten –, warum richtet sich die Wut so häufig gegen bestimmte Gruppen statt gegen die Ursachen dieser Entwicklungen?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Entwicklung",
+          "ipa": "ɛntvˈɪklʊŋ",
+          "meaning": "development"
+        },
+        {
+          "word": "Gefühl",
+          "ipa": "ɡəfˈyːl",
+          "meaning": "feeling"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "Ursache",
+          "ipa": "ˈʊɐzaxə",
+          "meaning": "cause"
+        },
+        {
+          "word": "geraten",
+          "ipa": "ɡərˈɑːtən",
+          "meaning": "to get into; to fall into"
+        },
+        {
+          "word": "häufig",
+          "ipa": "hˈɔøfɪç",
+          "meaning": "frequently; often"
+        }
+      ]
     },
     {
       "de": "Jaeggi: Da passt das Beispiel der Reset -Bewegungen von vorhin gut.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Reset",
+          "ipa": "rˈeːzət",
+          "meaning": "reset"
+        }
+      ]
     },
     {
       "de": "Deren Fehler ist, dass sie reale Krisenerfahrungen aufgreifen, aber die Ursachen falsch erklären.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Ursache",
+          "ipa": "ˈʊɐzaxə",
+          "meaning": "cause"
+        },
+        {
+          "word": "erklären",
+          "ipa": "ɛɾklˈɛːrən",
+          "meaning": "to explain"
+        },
+        {
+          "word": "real",
+          "ipa": "reːˈɑːl",
+          "meaning": "real"
+        }
+      ]
     },
     {
       "de": "Wenn Menschen erleben, dass öffentliche Infrastruktur verfällt, Mieten steigen oder sich die eigene Stadt verändert, entsteht ein berechtigtes Gefühl von Kontrollverlust.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gefühl",
+          "ipa": "ɡəfˈyːl",
+          "meaning": "feeling"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "entstehen",
+          "ipa": "ɛntʃtˈeːən",
+          "meaning": "to arise; to come into being"
+        },
+        {
+          "word": "eigen",
+          "ipa": "ˈaɪɡən",
+          "meaning": "one’s own; individual"
+        }
+      ]
     },
     {
       "de": "Die Antwort darauf ist aber häufig das Sündenbock-Muster.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "aber",
+          "ipa": "ˈɑːbɜ",
+          "meaning": "however; but"
+        },
+        {
+          "word": "darauf",
+          "ipa": "dɑːrˈaʊf",
+          "meaning": "thereafter; on it"
+        },
+        {
+          "word": "häufig",
+          "ipa": "hˈɔøfɪç",
+          "meaning": "frequently; often"
+        }
+      ]
     },
     {
       "de": "Man sucht eine identifizierbare Gruppe, der man die Schuld geben kann, statt die strukturellen Ursachen zu betrachten.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Ursache",
+          "ipa": "ˈʊɐzaxə",
+          "meaning": "cause"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        }
+      ]
     },
     {
       "de": "Schon dieses Bedürfnis nach einem Schuldigen ist ein Ausdruck einer fehlgeleiteten Reaktion auf Entfremdung.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Ausdruck",
+          "ipa": "ˈaʊsdɾˌʊk",
+          "meaning": "expression"
+        },
+        {
+          "word": "Entfremdung",
+          "ipa": "ɛntfrˈɛmdʊŋ",
+          "meaning": "alienation"
+        },
+        {
+          "word": "Reaktion",
+          "ipa": "rˌeːaktsjˈoːn",
+          "meaning": "reaction"
+        },
+        {
+          "word": "schon",
+          "ipa": "ʃˈoːn",
+          "meaning": "already"
+        }
+      ]
     },
     {
       "de": "ZEIT: Hängt Entfremdung auch mit unserer Wirtschaftsweise zusammen?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Entfremdung",
+          "ipa": "ɛntfrˈɛmdʊŋ",
+          "meaning": "alienation"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "zusammen",
+          "ipa": "tsuːzˈamən",
+          "meaning": "together"
+        }
+      ]
     },
     {
       "de": "Und woran würde man erkennen, ob eine Gesellschafts- und Wirtschaftsordnung Menschen mehr oder weniger Freiheit ermöglicht?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "ermöglichen",
+          "ipa": "ɛɾmˈøːklɪçən",
+          "meaning": "to make possible"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "mehr",
+          "ipa": "mˈeːɾ",
+          "meaning": "more"
+        }
+      ]
     },
     {
       "de": "Jaeggi: Entfremdung hängt auch mit der Wirtschaftsweise zusammen, ich würde aber nicht einfach sagen, dass das Problem der Kapitalismus ist und die Lösung der Staat.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Entfremdung",
+          "ipa": "ɛntfrˈɛmdʊŋ",
+          "meaning": "alienation"
+        },
+        {
+          "word": "Kapitalismus",
+          "ipa": "kˌɑpiːtalˈɪsmʊs",
+          "meaning": "capitalism"
+        },
+        {
+          "word": "Lösung",
+          "ipa": "lˈøːzʊŋ",
+          "meaning": "solution"
+        },
+        {
+          "word": "hängen",
+          "ipa": "hˈɛŋən",
+          "meaning": "to hang; to depend"
+        },
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "aber",
+          "ipa": "ˈɑːbɜ",
+          "meaning": "however; but"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "einfach",
+          "ipa": "ˈaɪnfˌax",
+          "meaning": "simply; easily"
+        },
+        {
+          "word": "zusammen",
+          "ipa": "tsuːzˈamən",
+          "meaning": "together"
+        }
+      ]
     },
     {
       "de": "Für mich liegt der Schlüssel in der Vergesellschaftung.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "liegen",
+          "ipa": "lˈiːɡən",
+          "meaning": "to lie; to be situated"
+        }
+      ]
     },
     {
       "de": "Zentrale Güter wie Wohnen, Energie oder Infrastruktur sollten demokratisch gemeinsam verwaltet werden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "sollen",
+          "ipa": "zˈɔlən",
+          "meaning": "should; to be supposed to"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "zentral",
+          "ipa": "tsɛntɾˈɑːl",
+          "meaning": "central"
+        },
+        {
+          "word": "gemeinsam",
+          "ipa": "ɡəmˈaɪnzɑːm",
+          "meaning": "together; jointly"
+        }
+      ]
     },
     {
       "de": "Das ist etwas anderes als Verstaatlichung.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Nicht alle haben dieselben Möglichkeiten",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Möglichkeit",
+          "ipa": "mˈøːklɪçkˌaɪt",
+          "meaning": "possibility"
+        }
+      ]
     },
     {
       "de": "ZEIT: Verspricht der Kapitalismus eine falsche Freiheit?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "Kapitalismus",
+          "ipa": "kˌɑpiːtalˈɪsmʊs",
+          "meaning": "capitalism"
+        }
+      ]
     },
     {
       "de": "Jaeggi: Zumindest eine doppeldeutige.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Es stimmt, dass im Kapitalismus Menschen ihre Arbeit wählen und ihren eigenen Weg gehen können.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Kapitalismus",
+          "ipa": "kˌɑpiːtalˈɪsmʊs",
+          "meaning": "capitalism"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        },
+        {
+          "word": "eigen",
+          "ipa": "ˈaɪɡən",
+          "meaning": "one’s own; individual"
+        }
+      ]
     },
     {
       "de": "Aber diese Freiheit hängt von Voraussetzungen ab, die sehr ungleich verteilt sind.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "hängen",
+          "ipa": "hˈɛŋən",
+          "meaning": "to hang; to depend"
+        },
+        {
+          "word": "sehr",
+          "ipa": "zˈeːɾ",
+          "meaning": "very"
+        }
+      ]
     },
     {
       "de": "Nicht alle haben dieselben Möglichkeiten.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Möglichkeit",
+          "ipa": "mˈøːklɪçkˌaɪt",
+          "meaning": "possibility"
+        }
+      ]
     },
     {
       "de": "Und aus der Vorstellung, jeder könne alles erreichen, entsteht leicht der Vorwurf an den Einzelnen: »Tja, selbst schuld, wenn es dir nicht gelingt!«",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Vorstellung",
+          "ipa": "fˈoːɾʃtˌɛlʊŋ",
+          "meaning": "idea; conception"
+        },
+        {
+          "word": "entstehen",
+          "ipa": "ɛntʃtˈeːən",
+          "meaning": "to arise; to come into being"
+        },
+        {
+          "word": "selbst",
+          "ipa": "zˈɛlpst",
+          "meaning": "oneself; even"
+        }
+      ]
     },
     {
       "de": "Marx hat das als »doppelte Freiheit« beschrieben:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        }
+      ]
     },
     {
       "de": "Wir sind frei, unsere Arbeitskraft zu verkaufen, aber zugleich oft darauf angewiesen, genau das zu tun, weil wir nicht über die Mittel verfügen, anders zu handeln.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "handeln",
+          "ipa": "hˈandəln",
+          "meaning": "to act; to deal"
+        },
+        {
+          "word": "anders",
+          "ipa": "ˈandɜs",
+          "meaning": "differently"
+        },
+        {
+          "word": "darauf",
+          "ipa": "dɑːrˈaʊf",
+          "meaning": "thereafter; on it"
+        },
+        {
+          "word": "frei",
+          "ipa": "frˈaɪ",
+          "meaning": "freely"
+        },
+        {
+          "word": "genau",
+          "ipa": "ɡənˈaʊ",
+          "meaning": "exactly"
+        }
+      ]
     },
     {
       "de": "Die Frage, ob wir unsere Arbeits- und Wirtschaftsverhältnisse demokratischer organisieren können, ist deshalb eine zentrale Frage von Freiheit.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "demokratisch",
+          "ipa": "dˌeːmoːkɾˈɑːtɪʃ",
+          "meaning": "democratic"
+        },
+        {
+          "word": "zentral",
+          "ipa": "tsɛntɾˈɑːl",
+          "meaning": "central"
+        },
+        {
+          "word": "deshalb",
+          "ipa": "dɛshˈalp",
+          "meaning": "therefore"
+        }
+      ]
     },
     {
       "de": "ZEIT: Liegt hinter der Debatte zwischen Kapitalismus und solidarischer Gesellschaft letztlich die Frage, was Menschen im Kern antreibt?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        },
+        {
+          "word": "Kapitalismus",
+          "ipa": "kˌɑpiːtalˈɪsmʊs",
+          "meaning": "capitalism"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        }
+      ]
     },
     {
       "de": "Eigeninteresse oder Gemeinsinn?",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Und braucht eine freie Gesellschaft nicht beides?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        }
+      ]
     },
     {
       "de": "Jaeggi: Das funktioniert ja nicht wie ein Schieberegler.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Angesichts der destruktiven Tendenzen eines ungebändigten Kapitalismus müssen wir vielmehr fragen, welche Formen von Wirtschaften demokratisch kontrollierbar sind.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Form",
+          "ipa": "fˈɔɾm",
+          "meaning": "form; shape"
+        },
+        {
+          "word": "Kapitalismus",
+          "ipa": "kˌɑpiːtalˈɪsmʊs",
+          "meaning": "capitalism"
+        },
+        {
+          "word": "müssen",
+          "ipa": "mˈʏsən",
+          "meaning": "to have to; must"
+        }
+      ]
     },
     {
       "de": "Dabei geht es nicht nur um soziale Folgen, sondern auch um die Grundlagen unserer eigenen Existenz.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        },
+        {
+          "word": "eigen",
+          "ipa": "ˈaɪɡən",
+          "meaning": "one’s own; individual"
+        },
+        {
+          "word": "sozial",
+          "ipa": "zˌoːtsiːˈɑːl",
+          "meaning": "social"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Ein System, das seine natürlichen Voraussetzungen zerstört, stellt sich doch selbst infrage.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "System",
+          "ipa": "zʏstˈeːm",
+          "meaning": "system"
+        },
+        {
+          "word": "stellen",
+          "ipa": "ʃtˈɛlən",
+          "meaning": "to put; to pose"
+        },
+        {
+          "word": "selbst",
+          "ipa": "zˈɛlpst",
+          "meaning": "oneself; even"
+        }
+      ]
     },
     {
       "de": "Es geht nicht nur darum, wie viel Freiheit und Wohlstand der Kapitalismus erzeugt, sondern auch darum, ob er die sozialen und ökologischen Grundlagen unseres Lebens erhält.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "Kapitalismus",
+          "ipa": "kˌɑpiːtalˈɪsmʊs",
+          "meaning": "capitalism"
+        },
+        {
+          "word": "Leben",
+          "ipa": "lˈeːbən",
+          "meaning": "life"
+        },
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        },
+        {
+          "word": "sozial",
+          "ipa": "zˌoːtsiːˈɑːl",
+          "meaning": "social"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Die Frage, ob er seine eigenen Voraussetzungen untergräbt, ist heute wieder sehr aktuell.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "eigen",
+          "ipa": "ˈaɪɡən",
+          "meaning": "one’s own; individual"
+        },
+        {
+          "word": "heute",
+          "ipa": "hˈɔøtə",
+          "meaning": "today"
+        },
+        {
+          "word": "sehr",
+          "ipa": "zˈeːɾ",
+          "meaning": "very"
+        },
+        {
+          "word": "wieder",
+          "ipa": "vˈiːdɜ",
+          "meaning": "again"
+        }
+      ]
     },
     {
       "de": "ZEIT: Da kommen mir sofort eine Million Fragen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "kommen",
+          "ipa": "kˈɔmən",
+          "meaning": "to come"
+        }
+      ]
     },
     {
       "de": "Jaeggi: Ich dachte, wir sind bei Nur eine Frage.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "denken",
+          "ipa": "dˈɛŋkən",
+          "meaning": "to think"
+        }
+      ]
     },
     {
       "de": "(lacht)",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "ZEIT: Die anderen leiten sich daraus ab.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Zurück zum Gedanken vom Menschenbild: Braucht es Egoismus, um frei zu sein, oder Solidarität?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Solidarität",
+          "ipa": "zˌoːliːdˌɑːriːtˈɛːt",
+          "meaning": "solidarity"
+        },
+        {
+          "word": "frei",
+          "ipa": "frˈaɪ",
+          "meaning": "freely"
+        }
+      ]
     },
     {
       "de": "Jaeggi: Die Gegenüberstellung halte ich für schräg.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "halten",
+          "ipa": "hˈaltən",
+          "meaning": "to hold; to consider"
+        }
+      ]
     },
     {
       "de": "Oft heißt es, die einen glaubten an den guten, empathischen Menschen und die anderen an den egoistischen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "heißen",
+          "ipa": "hˈaɪsən",
+          "meaning": "to be called; to mean"
+        }
+      ]
     },
     {
       "de": "Gerade konservative oder liberale Denker verstehen sich oft als Realisten, weil sie vom eigennützigen Menschen ausgehen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "verstehen",
+          "ipa": "fɛɾʃtˈeːən",
+          "meaning": "to understand"
+        }
+      ]
     },
     {
       "de": "Da steckt eine verbreitete, oft verzerrte Lesart von Adam Smith mit drin:",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Wenn jeder zum eigenen Vorteil handelt, dient das am Ende allen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "handeln",
+          "ipa": "hˈandəln",
+          "meaning": "to act; to deal"
+        },
+        {
+          "word": "eigen",
+          "ipa": "ˈaɪɡən",
+          "meaning": "one’s own; individual"
+        }
+      ]
     },
     {
       "de": "Aber dabei wird oft übersehen, dass Smith auch über Empathie und moralische Gefühle geschrieben hat.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gefühl",
+          "ipa": "ɡəfˈyːl",
+          "meaning": "feeling"
+        },
+        {
+          "word": "schreiben",
+          "ipa": "ʃrˈaɪbən",
+          "meaning": "to write"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Ich würde weder von einem egoistischen noch von einem altruistischen Menschen ausgehen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Menschen leben immer schon in sozialen Beziehungen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Beziehung",
+          "ipa": "bətsˈiːʊŋ",
+          "meaning": "relationship"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "leben",
+          "ipa": "lˈeːbən",
+          "meaning": "to live"
+        },
+        {
+          "word": "sozial",
+          "ipa": "zˌoːtsiːˈɑːl",
+          "meaning": "social"
+        },
+        {
+          "word": "immer",
+          "ipa": "ˈɪmɜ",
+          "meaning": "always"
+        },
+        {
+          "word": "schon",
+          "ipa": "ʃˈoːn",
+          "meaning": "already"
+        }
+      ]
     },
     {
       "de": "Mit Marx würde ich sagen:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Der Mensch wird erst in der Gesellschaft zum Individuum.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "erst",
+          "ipa": "ˈeːɾst",
+          "meaning": "only then; first"
+        }
+      ]
     },
     {
       "de": "Das dreht die Verhältnisse gewissermaßen um, da folgt man nicht mehr einem gleichsam atomistisch-individualistischen Menschenbild.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Verhältnis",
+          "ipa": "fɛɾhˈɛltnɪs",
+          "meaning": "relationship; relation"
+        },
+        {
+          "word": "folgen",
+          "ipa": "fˈɔlɡən",
+          "meaning": "to follow"
+        },
+        {
+          "word": "mehr",
+          "ipa": "mˈeːɾ",
+          "meaning": "more"
+        }
+      ]
     },
     {
       "de": "In der anderen Variante entsteht Individualität nicht trotz unserer Abhängigkeiten, sondern durch sie.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Abhängigkeit",
+          "ipa": "ˈaphˌɛŋɪçkˌaɪt",
+          "meaning": "dependence"
+        },
+        {
+          "word": "entstehen",
+          "ipa": "ɛntʃtˈeːən",
+          "meaning": "to arise; to come into being"
+        }
+      ]
     },
     {
       "de": "Und in dem Sinne ist Solidarität nicht der Gegensatz zur Freiheit, sondern ein Moment von Freiheit.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "Moment",
+          "ipa": "moːmˈɛnt",
+          "meaning": "moment"
+        },
+        {
+          "word": "Sinn",
+          "ipa": "zˈɪn",
+          "meaning": "meaning; sense"
+        },
+        {
+          "word": "Solidarität",
+          "ipa": "zˌoːliːdˌɑːriːtˈɛːt",
+          "meaning": "solidarity"
+        }
+      ]
     },
     {
       "de": "ZEIT: Aber autoritäre Bewegungen versprechen auch Freiheit und Gemeinschaft – worin liegt ihr Irrtum?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Bewegung",
+          "ipa": "bəvˈeːɡʊŋ",
+          "meaning": "movement"
+        },
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "Gemeinschaft",
+          "ipa": "ɡəmˈaɪnʃaft",
+          "meaning": "community"
+        },
+        {
+          "word": "liegen",
+          "ipa": "lˈiːɡən",
+          "meaning": "to lie; to be situated"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Jaeggi: Autoritäre Bewegungen mit faschistischen Tendenzen haben nicht nur ein illusionäres Verständnis von Freiheit, sondern auch von Gemeinschaft.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Bewegung",
+          "ipa": "bəvˈeːɡʊŋ",
+          "meaning": "movement"
+        },
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "Gemeinschaft",
+          "ipa": "ɡəmˈaɪnʃaft",
+          "meaning": "community"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Gemeinschaft entsteht nicht durch Gleichförmigkeit, sondern zwischen Menschen, die verschieden sind und dennoch aufeinander angewiesen bleiben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gemeinschaft",
+          "ipa": "ɡəmˈaɪnʃaft",
+          "meaning": "community"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "bleiben",
+          "ipa": "blˈaɪbən",
+          "meaning": "to remain; to stay"
+        },
+        {
+          "word": "entstehen",
+          "ipa": "ɛntʃtˈeːən",
+          "meaning": "to arise; to come into being"
+        }
+      ]
     },
     {
       "de": "Individualität und Solidarität sind keine Gegensätze.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Solidarität",
+          "ipa": "zˌoːliːdˌɑːriːtˈɛːt",
+          "meaning": "solidarity"
+        }
+      ]
     },
     {
       "de": "Wir könnten es so formulieren:",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Solidarität ist die soziale Gestalt von Freiheit und zugleich eine Voraussetzung individueller Freiheit.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "Solidarität",
+          "ipa": "zˌoːliːdˌɑːriːtˈɛːt",
+          "meaning": "solidarity"
+        },
+        {
+          "word": "individuell",
+          "ipa": "ˌɪndiːvˌiːduːˈɛl",
+          "meaning": "individual"
+        },
+        {
+          "word": "sozial",
+          "ipa": "zˌoːtsiːˈɑːl",
+          "meaning": "social"
+        }
+      ]
     },
     {
       "de": "ZEIT: Gab es jemals einen Zustand, in dem Menschen wirklich frei waren?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "frei",
+          "ipa": "frˈaɪ",
+          "meaning": "freely"
+        },
+        {
+          "word": "wirklich",
+          "ipa": "vˈɪɾklɪç",
+          "meaning": "really; truly"
+        }
+      ]
     },
     {
       "de": "Ist der nicht entfremdete Mensch eine historische Realität – vielleicht, als wir noch mit Schafsherden durch die Welt zogen – oder einfach nur eine philosophische Utopie?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "Welt",
+          "ipa": "vˈɛlt",
+          "meaning": "world"
+        },
+        {
+          "word": "einfach",
+          "ipa": "ˈaɪnfˌax",
+          "meaning": "simply; easily"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        },
+        {
+          "word": "vielleicht",
+          "ipa": "fɪlˈaɪçt",
+          "meaning": "perhaps; maybe"
+        }
+      ]
     },
     {
       "de": "Jaeggi: Da kommen wir wieder am Anfang unseres Gesprächs an: »Ja, nein, vielleicht ein bisschen.«",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "kommen",
+          "ipa": "kˈɔmən",
+          "meaning": "to come"
+        },
+        {
+          "word": "vielleicht",
+          "ipa": "fɪlˈaɪçt",
+          "meaning": "perhaps; maybe"
+        },
+        {
+          "word": "wieder",
+          "ipa": "vˈiːdɜ",
+          "meaning": "again"
+        }
+      ]
     },
     {
       "de": "Und nichts gegen Schafe, wobei ich wirklich nicht gerne auf dem Land bin, im Urlaub vielleicht mal.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "vielleicht",
+          "ipa": "fɪlˈaɪçt",
+          "meaning": "perhaps; maybe"
+        },
+        {
+          "word": "wirklich",
+          "ipa": "vˈɪɾklɪç",
+          "meaning": "really; truly"
+        }
+      ]
     },
     {
       "de": "Aber die Vorstellung, es habe einmal einen ursprünglichen Zustand vollkommener Freiheit gegeben, zu dem wir zurückkehren müssten, halte ich für problematisch.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "Vorstellung",
+          "ipa": "fˈoːɾʃtˌɛlʊŋ",
+          "meaning": "idea; conception"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "halten",
+          "ipa": "hˈaltən",
+          "meaning": "to hold; to consider"
+        },
+        {
+          "word": "zurückkehren",
+          "ipa": "tsuːrˈʏkkˌeːrən",
+          "meaning": "to return"
+        }
+      ]
     },
     {
       "de": "Wir haben ja bereits über Rousseau geredet und über die Karikatur von seinem Freiheitsbegriff.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Aber Freiheit ist nichts, was wir einfach in uns tragen oder besitzen, sondern eine Frage unserer Beziehung zur Welt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Beziehung",
+          "ipa": "bətsˈiːʊŋ",
+          "meaning": "relationship"
+        },
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "Welt",
+          "ipa": "vˈɛlt",
+          "meaning": "world"
+        },
+        {
+          "word": "einfach",
+          "ipa": "ˈaɪnfˌax",
+          "meaning": "simply; easily"
+        }
+      ]
     },
     {
       "de": "Sie hängt davon ab, ob soziale Praktiken und Institutionen uns ermöglichen, unser Leben und unsere gemeinsame Welt anzueignen, und in welchen Graden das gelingt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Institution",
+          "ipa": "ˌɪnstiːtuːtsjˈoːn",
+          "meaning": "institution"
+        },
+        {
+          "word": "Leben",
+          "ipa": "lˈeːbən",
+          "meaning": "life"
+        },
+        {
+          "word": "Welt",
+          "ipa": "vˈɛlt",
+          "meaning": "world"
+        },
+        {
+          "word": "aneignen",
+          "ipa": "ˈanˌaɪɡnən",
+          "meaning": "to appropriate; to make one’s own"
+        },
+        {
+          "word": "ermöglichen",
+          "ipa": "ɛɾmˈøːklɪçən",
+          "meaning": "to make possible"
+        },
+        {
+          "word": "hängen",
+          "ipa": "hˈɛŋən",
+          "meaning": "to hang; to depend"
+        },
+        {
+          "word": "gemeinsam",
+          "ipa": "ɡəmˈaɪnzɑːm",
+          "meaning": "shared; common"
+        },
+        {
+          "word": "sozial",
+          "ipa": "zˌoːtsiːˈɑːl",
+          "meaning": "social"
+        }
+      ]
     },
     {
       "de": "Deshalb sind wir nicht einfach frei oder unfrei.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "deshalb",
+          "ipa": "dɛshˈalp",
+          "meaning": "therefore"
+        },
+        {
+          "word": "einfach",
+          "ipa": "ˈaɪnfˌax",
+          "meaning": "simply; easily"
+        },
+        {
+          "word": "frei",
+          "ipa": "frˈaɪ",
+          "meaning": "freely"
+        }
+      ]
     },
     {
       "de": "Es gibt Grade von Freiheit, sowie unterschiedliche Orte und Zeiten größerer oder geringerer Freiheit.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "Zeit",
+          "ipa": "tsˈaɪt",
+          "meaning": "time"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        }
+      ]
     },
     {
       "de": "Freiheit ist eine Beziehungsfrage, eine Frage der gelingenden Beziehung zur Welt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Beziehung",
+          "ipa": "bətsˈiːʊŋ",
+          "meaning": "relationship"
+        },
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "Welt",
+          "ipa": "vˈɛlt",
+          "meaning": "world"
+        },
+        {
+          "word": "gelingend",
+          "ipa": "ɡəlˈɪŋənt",
+          "meaning": "successful; flourishing"
+        }
+      ]
     },
     {
       "de": "ZEIT: Kann Freiheit immer nur in gesellschaftlichen Beziehungen entstehen oder kann sie auch darin liegen, sich diesen Beziehungen zu entziehen?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Beziehung",
+          "ipa": "bətsˈiːʊŋ",
+          "meaning": "relationship"
+        },
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "entstehen",
+          "ipa": "ɛntʃtˈeːən",
+          "meaning": "to arise; to come into being"
+        },
+        {
+          "word": "liegen",
+          "ipa": "lˈiːɡən",
+          "meaning": "to lie; to be situated"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "darin",
+          "ipa": "dɑːrˈɪn",
+          "meaning": "in it; therein"
+        },
+        {
+          "word": "immer",
+          "ipa": "ˈɪmɜ",
+          "meaning": "always"
+        }
+      ]
     },
     {
       "de": "Etwa als Einsiedler, Bettelmönch oder als Schafzüchter fernab der Zivilisation?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Einsiedler",
+          "ipa": "ˈaɪnzˌiːdlɜ",
+          "meaning": "hermit"
+        },
+        {
+          "word": "etwa",
+          "ipa": "ˈɛtvɑː",
+          "meaning": "about; approximately"
+        }
+      ]
     },
     {
       "de": "Jaeggi: Natürlich können Menschen sich zurückziehen, als Einsiedler, Mönch oder einsamer Schäfer leben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Einsiedler",
+          "ipa": "ˈaɪnzˌiːdlɜ",
+          "meaning": "hermit"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "leben",
+          "ipa": "lˈeːbən",
+          "meaning": "to live"
+        },
+        {
+          "word": "natürlich",
+          "ipa": "nɑːtˈyːɾlɪç",
+          "meaning": "naturally; of course"
+        }
+      ]
     },
     {
       "de": "Aber nochmal: Da steckt die Vorstellung von einem ursprünglichen, vollkommen freien Zustand drin, diese Rousseau-Karikatur vom Menschen, bevor er von der Gesellschaft verdorben wurde.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "Vorstellung",
+          "ipa": "fˈoːɾʃtˌɛlʊŋ",
+          "meaning": "idea; conception"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Das hat eine ähnliche Struktur wie der Ruf »Make America Great Again«.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Die Vorstellung, es habe eine verlorene Ganzheit oder Größe gegeben, von der wir abgefallen sind und zu der wir nur zurückkehren müssten, das ist gefährlich.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Vorstellung",
+          "ipa": "fˈoːɾʃtˌɛlʊŋ",
+          "meaning": "idea; conception"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "zurückkehren",
+          "ipa": "tsuːrˈʏkkˌeːrən",
+          "meaning": "to return"
+        }
+      ]
     },
     {
       "de": "Freiheit ist nichts, was wir als Urzustand in uns tragen und gegen die Gesellschaft verteidigen müssen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        },
+        {
+          "word": "müssen",
+          "ipa": "mˈʏsən",
+          "meaning": "to have to; must"
+        }
+      ]
     },
     {
       "de": "Sie entsteht in der gelingenden Beziehung zur Welt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Beziehung",
+          "ipa": "bətsˈiːʊŋ",
+          "meaning": "relationship"
+        },
+        {
+          "word": "Welt",
+          "ipa": "vˈɛlt",
+          "meaning": "world"
+        },
+        {
+          "word": "entstehen",
+          "ipa": "ɛntʃtˈeːən",
+          "meaning": "to arise; to come into being"
+        },
+        {
+          "word": "gelingend",
+          "ipa": "ɡəlˈɪŋənt",
+          "meaning": "successful; flourishing"
+        }
+      ]
     },
     {
       "de": "ZEIT: Jetzt nehmen Sie mir meine letzte Illusion.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "nehmen",
+          "ipa": "nˈeːmən",
+          "meaning": "to take"
+        },
+        {
+          "word": "jetzt",
+          "ipa": "jˈɛtst",
+          "meaning": "now"
+        }
+      ]
     },
     {
       "de": "Nicht mal in der radikalen Einsiedelei ist Freiheit zu finden, sondern nur in gelingenden Beziehungen?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Beziehung",
+          "ipa": "bətsˈiːʊŋ",
+          "meaning": "relationship"
+        },
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "finden",
+          "ipa": "fˈɪndən",
+          "meaning": "to find"
+        },
+        {
+          "word": "gelingend",
+          "ipa": "ɡəlˈɪŋənt",
+          "meaning": "successful; flourishing"
+        },
+        {
+          "word": "radikal",
+          "ipa": "rˌɑdiːkˈɑːl",
+          "meaning": "radical"
+        }
+      ]
     },
     {
       "de": "Jaeggi: Nein, Sie sind frei, Mönch in Indien zu werden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "frei",
+          "ipa": "frˈaɪ",
+          "meaning": "freely"
+        }
+      ]
     },
     {
       "de": "Oder auch Schafe zu züchten.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "ZEIT: Schafe liegen mir näher.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "liegen",
+          "ipa": "lˈiːɡən",
+          "meaning": "to lie; to be situated"
+        }
+      ]
     },
     {
       "de": "Jaeggi: Aber dann schon auch Käse machen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "machen",
+          "ipa": "mˈaxən",
+          "meaning": "to make; to do"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        },
+        {
+          "word": "schon",
+          "ipa": "ʃˈoːn",
+          "meaning": "already"
+        }
+      ]
     },
     {
       "de": "ZEIT: Irgendwo in Patagonien oder so.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Und dann lassen mich alle in Ruhe.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "Jaeggi: Die Vorstellung vom einfachen, unabhängigen Leben – etwa als Schäfer, Einsiedler oder Mönch – ist oft eine Projektion, eine Reaktion auf die Überforderung moderner Gesellschaften.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Einsiedler",
+          "ipa": "ˈaɪnzˌiːdlɜ",
+          "meaning": "hermit"
+        },
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        },
+        {
+          "word": "Leben",
+          "ipa": "lˈeːbən",
+          "meaning": "life"
+        },
+        {
+          "word": "Reaktion",
+          "ipa": "rˌeːaktsjˈoːn",
+          "meaning": "reaction"
+        },
+        {
+          "word": "Vorstellung",
+          "ipa": "fˈoːɾʃtˌɛlʊŋ",
+          "meaning": "idea; conception"
+        },
+        {
+          "word": "einfach",
+          "ipa": "ˈaɪnfˌax",
+          "meaning": "simple"
+        },
+        {
+          "word": "etwa",
+          "ipa": "ˈɛtvɑː",
+          "meaning": "about; approximately"
+        }
+      ]
     },
     {
       "de": "Sie erscheint als Freiheit, weil sie Abhängigkeiten reduziert und Komplexität verringert.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Abhängigkeit",
+          "ipa": "ˈaphˌɛŋɪçkˌaɪt",
+          "meaning": "dependence"
+        },
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        }
+      ]
     },
     {
       "de": "Aber völlige Unabhängigkeit gibt es nicht.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        }
+      ]
     },
     {
       "de": "Auch der Einsiedler lebt in sozialen Rollen, ist Teil von Zusammenhängen und bleibt auf andere angewiesen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Einsiedler",
+          "ipa": "ˈaɪnzˌiːdlɜ",
+          "meaning": "hermit"
+        },
+        {
+          "word": "bleiben",
+          "ipa": "blˈaɪbən",
+          "meaning": "to remain; to stay"
+        },
+        {
+          "word": "leben",
+          "ipa": "lˈeːbən",
+          "meaning": "to live"
+        },
+        {
+          "word": "sozial",
+          "ipa": "zˌoːtsiːˈɑːl",
+          "meaning": "social"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Er tauscht nur abstrakte Abhängigkeiten gegen konkretere.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Abhängigkeit",
+          "ipa": "ˈaphˌɛŋɪçkˌaɪt",
+          "meaning": "dependence"
+        }
+      ]
     },
     {
       "de": "Freiheit bedeutet deshalb nicht, alle Beziehungen abzuschneiden, sondern die eigenen Abhängigkeiten verstehen und gestalten zu können.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Abhängigkeit",
+          "ipa": "ˈaphˌɛŋɪçkˌaɪt",
+          "meaning": "dependence"
+        },
+        {
+          "word": "Beziehung",
+          "ipa": "bətsˈiːʊŋ",
+          "meaning": "relationship"
+        },
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "bedeuten",
+          "ipa": "bədˈɔøtən",
+          "meaning": "to mean; to signify"
+        },
+        {
+          "word": "gestalten",
+          "ipa": "ɡəʃtˈaltən",
+          "meaning": "to shape; to design"
+        },
+        {
+          "word": "verstehen",
+          "ipa": "fɛɾʃtˈeːən",
+          "meaning": "to understand"
+        },
+        {
+          "word": "eigen",
+          "ipa": "ˈaɪɡən",
+          "meaning": "one’s own; individual"
+        },
+        {
+          "word": "deshalb",
+          "ipa": "dɛshˈalp",
+          "meaning": "therefore"
+        }
+      ]
     },
     {
       "de": "ZEIT: Aber nochmal nachgehakt:",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Wenn Freiheit eine hochsolidarische Gesellschaft voraussetzt – hat es denn eine solche Gesellschaft jemals gegeben?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        }
+      ]
     },
     {
       "de": "Die historischen Versuche sozialistischer Systeme sind oft gescheitert und autoritär geworden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "System",
+          "ipa": "zʏstˈeːm",
+          "meaning": "system"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Und heute stellt sich zusätzlich die Frage:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "stellen",
+          "ipa": "ʃtˈɛlən",
+          "meaning": "to put; to pose"
+        },
+        {
+          "word": "heute",
+          "ipa": "hˈɔøtə",
+          "meaning": "today"
+        }
+      ]
     },
     {
       "de": "Wie soll globale Solidarität funktionieren, wenn Staaten vor allem ihre eigenen Interessen verfolgen?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Solidarität",
+          "ipa": "zˌoːliːdˌɑːriːtˈɛːt",
+          "meaning": "solidarity"
+        },
+        {
+          "word": "sollen",
+          "ipa": "zˈɔlən",
+          "meaning": "should; to be supposed to"
+        },
+        {
+          "word": "eigen",
+          "ipa": "ˈaɪɡən",
+          "meaning": "one’s own; individual"
+        }
+      ]
     },
     {
       "de": "Jaeggi: Die historischen Erfahrungen muss man ernst nehmen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Erfahrung",
+          "ipa": "ɛɾfˈɑːrʊŋ",
+          "meaning": "experience"
+        },
+        {
+          "word": "müssen",
+          "ipa": "mˈʏsən",
+          "meaning": "to have to; must"
+        },
+        {
+          "word": "nehmen",
+          "ipa": "nˈeːmən",
+          "meaning": "to take"
+        }
+      ]
     },
     {
       "de": "Das hat oft autoritäre Formen angenommen und ist nicht gut gegangen, hat sich in sein Gegenteil verkehrt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Form",
+          "ipa": "fˈɔɾm",
+          "meaning": "form; shape"
+        },
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        }
+      ]
     },
     {
       "de": "Aber sie widerlegen nicht die Idee demokratischer Vergesellschaftung.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "demokratisch",
+          "ipa": "dˌeːmoːkɾˈɑːtɪʃ",
+          "meaning": "democratic"
+        }
+      ]
     },
     {
       "de": "Es gab und gibt immer wieder kollektive Experimente anderer Formen des solidarischen Zusammenlebens – meist lokal begrenzt und daher verletzlich.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Form",
+          "ipa": "fˈɔɾm",
+          "meaning": "form; shape"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "kollektiv",
+          "ipa": "kˌɔlɛktˈiːf",
+          "meaning": "collective"
+        },
+        {
+          "word": "immer",
+          "ipa": "ˈɪmɜ",
+          "meaning": "always"
+        },
+        {
+          "word": "wieder",
+          "ipa": "vˈiːdɜ",
+          "meaning": "again"
+        }
+      ]
     },
     {
       "de": "Die eigentliche Herausforderung unserer Zeit ist, solche Formen global zu denken, weil zentrale Probleme wie die Klimakrise nur weltweit und miteinander gelöst werden können.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Form",
+          "ipa": "fˈɔɾm",
+          "meaning": "form; shape"
+        },
+        {
+          "word": "Zeit",
+          "ipa": "tsˈaɪt",
+          "meaning": "time"
+        },
+        {
+          "word": "denken",
+          "ipa": "dˈɛŋkən",
+          "meaning": "to think"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "zentral",
+          "ipa": "tsɛntɾˈɑːl",
+          "meaning": "central"
+        }
+      ]
     },
     {
       "de": "Die Frage ist nicht nur, ob eine solidarische Welt möglich ist, ob das gelingt, sondern:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "Welt",
+          "ipa": "vˈɛlt",
+          "meaning": "world"
+        }
+      ]
     },
     {
       "de": "Welche Alternative haben wir denn überhaupt?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "überhaupt",
+          "ipa": "ˌyːbɜhˈaʊpt",
+          "meaning": "at all; generally"
+        }
+      ]
     },
     {
       "de": "ZEIT: Eine Frage an Sie als Weltbürgerin, nicht als Philosophin: Müssen wir, als Menschheit oder als Land wie Deutschland, erst in eine existentielle Krise geraten, damit wir begreifen, dass wir nur durch mehr Solidarität und gemeinsame Lösungen weiterkommen?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "Krise",
+          "ipa": "kɾˈiːzə",
+          "meaning": "crisis"
+        },
+        {
+          "word": "Lösung",
+          "ipa": "lˈøːzʊŋ",
+          "meaning": "solution"
+        },
+        {
+          "word": "Solidarität",
+          "ipa": "zˌoːliːdˌɑːriːtˈɛːt",
+          "meaning": "solidarity"
+        },
+        {
+          "word": "geraten",
+          "ipa": "ɡərˈɑːtən",
+          "meaning": "to get into; to fall into"
+        },
+        {
+          "word": "müssen",
+          "ipa": "mˈʏsən",
+          "meaning": "to have to; must"
+        },
+        {
+          "word": "gemeinsam",
+          "ipa": "ɡəmˈaɪnzɑːm",
+          "meaning": "shared; common"
+        },
+        {
+          "word": "erst",
+          "ipa": "ˈeːɾst",
+          "meaning": "only then; first"
+        }
+      ]
     },
     {
       "de": "Jaeggi: Die Hoffnung, dass eine große Krise uns zur Vernunft bringt, das klingt fast schon optimistisch.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Krise",
+          "ipa": "kɾˈiːzə",
+          "meaning": "crisis"
+        },
+        {
+          "word": "schon",
+          "ipa": "ʃˈoːn",
+          "meaning": "already"
+        }
+      ]
     },
     {
       "de": "Aber ich bin mir nicht sicher, ob die Krisen, mit denen wir jetzt zu tun haben, noch diese anheimelnde Verfassung haben von »Wenn wir da wieder herauskommen, wird es besser«.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Krise",
+          "ipa": "kɾˈiːzə",
+          "meaning": "crisis"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "jetzt",
+          "ipa": "jˈɛtst",
+          "meaning": "now"
+        },
+        {
+          "word": "wieder",
+          "ipa": "vˈiːdɜ",
+          "meaning": "again"
+        }
+      ]
     },
     {
       "de": "Dieses produktive und läuternde Moment, das vielleicht auch eine Referenz in der Medizin hat: »Wenn ich dieses Fieber, diese Nacht überlebe, dann wird es bergauf gehen.«",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Moment",
+          "ipa": "moːmˈɛnt",
+          "meaning": "moment"
+        },
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        },
+        {
+          "word": "vielleicht",
+          "ipa": "fɪlˈaɪçt",
+          "meaning": "perhaps; maybe"
+        }
+      ]
     },
     {
       "de": "Das wäre schön, wenn das so wäre, aber wir sind konfrontiert mit einer ganzen Kette ineinander verflochtener Krisen, die sich so vielleicht gar nicht mehr auflösen lassen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Krise",
+          "ipa": "kɾˈiːzə",
+          "meaning": "crisis"
+        },
+        {
+          "word": "mehr",
+          "ipa": "mˈeːɾ",
+          "meaning": "more"
+        },
+        {
+          "word": "vielleicht",
+          "ipa": "fɪlˈaɪçt",
+          "meaning": "perhaps; maybe"
+        }
+      ]
     },
     {
       "de": "Vielleicht passt das Wort Katastrophe auch besser als Krise, auch wenn das noch weniger rosig klingt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Krise",
+          "ipa": "kɾˈiːzə",
+          "meaning": "crisis"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        },
+        {
+          "word": "vielleicht",
+          "ipa": "fɪlˈaɪçt",
+          "meaning": "perhaps; maybe"
+        }
+      ]
     },
     {
       "de": "Aber ja, historisch entstehen gesellschaftliche Dynamiken und Veränderungen oft aus Krisen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Dynamik",
+          "ipa": "dˈyːnamˌɪk",
+          "meaning": "dynamics"
+        },
+        {
+          "word": "Krise",
+          "ipa": "kɾˈiːzə",
+          "meaning": "crisis"
+        },
+        {
+          "word": "entstehen",
+          "ipa": "ɛntʃtˈeːən",
+          "meaning": "to arise; to come into being"
+        }
+      ]
     },
     {
       "de": "Nicht einfach nur, weil jemand eine bessere Idee hat, was man jetzt tun sollte.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "sollen",
+          "ipa": "zˈɔlən",
+          "meaning": "should; to be supposed to"
+        },
+        {
+          "word": "einfach",
+          "ipa": "ˈaɪnfˌax",
+          "meaning": "simply; easily"
+        },
+        {
+          "word": "jetzt",
+          "ipa": "jˈɛtst",
+          "meaning": "now"
+        }
+      ]
     },
     {
       "de": "Krisen können Transformationsnotwendigkeiten und auch -möglichkeiten sichtbar machen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Krise",
+          "ipa": "kɾˈiːzə",
+          "meaning": "crisis"
+        },
+        {
+          "word": "machen",
+          "ipa": "mˈaxən",
+          "meaning": "to make; to do"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Letztlich sollten wir auf gelingende Weisen der Krisenbearbeitung zielen – aber, ob das so sein wird?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "sollen",
+          "ipa": "zˈɔlən",
+          "meaning": "should; to be supposed to"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "gelingend",
+          "ipa": "ɡəlˈɪŋənt",
+          "meaning": "successful; flourishing"
+        }
+      ]
     },
     {
       "de": "ZEIT: Ich habe noch eine kitschige Frage an Sie persönlich:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        }
+      ]
     },
     {
       "de": "Wenn Freiheit immer auch eine Frage des eigenen Erlebens ist – fühlen Sie sich frei oder waren Sie schon mal freier?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "fühlen",
+          "ipa": "fˈyːlən",
+          "meaning": "to feel"
+        },
+        {
+          "word": "eigen",
+          "ipa": "ˈaɪɡən",
+          "meaning": "one’s own; individual"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "frei",
+          "ipa": "frˈaɪ",
+          "meaning": "freely"
+        },
+        {
+          "word": "immer",
+          "ipa": "ˈɪmɜ",
+          "meaning": "always"
+        },
+        {
+          "word": "schon",
+          "ipa": "ʃˈoːn",
+          "meaning": "already"
+        }
+      ]
     },
     {
       "de": "Jaeggi: Das ist wirklich nicht ganz leicht zu beantworten.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "wirklich",
+          "ipa": "vˈɪɾklɪç",
+          "meaning": "really; truly"
+        }
+      ]
     },
     {
       "de": "Einerseits habe ich zunehmend den Eindruck, die Befürchtung, dass vieles von dem, was wir an individuellen und sozialen Freiheiten für selbstverständlich gehalten haben, in einer rasanten Entwicklung bedroht ist.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Entwicklung",
+          "ipa": "ɛntvˈɪklʊŋ",
+          "meaning": "development"
+        },
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "halten",
+          "ipa": "hˈaltən",
+          "meaning": "to hold; to consider"
+        },
+        {
+          "word": "individuell",
+          "ipa": "ˌɪndiːvˌiːduːˈɛl",
+          "meaning": "individual"
+        },
+        {
+          "word": "sozial",
+          "ipa": "zˌoːtsiːˈɑːl",
+          "meaning": "social"
+        }
+      ]
     },
     {
       "de": "Und dass vieles von dem, was Sie und ich noch für selbstverständlich halten, gar nicht mehr selbstverständlich sein wird.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "halten",
+          "ipa": "hˈaltən",
+          "meaning": "to hold; to consider"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "mehr",
+          "ipa": "mˈeːɾ",
+          "meaning": "more"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        }
+      ]
     },
     {
       "de": "Gerade die aktuellen Entwicklungen in den USA zeigen, wie schnell Freiheiten auch in privilegierten Bereichen unter Druck geraten können und in täglicher Abfolge genommen werden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Entwicklung",
+          "ipa": "ɛntvˈɪklʊŋ",
+          "meaning": "development"
+        },
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "geraten",
+          "ipa": "ɡərˈɑːtən",
+          "meaning": "to get into; to fall into"
+        },
+        {
+          "word": "nehmen",
+          "ipa": "nˈeːmən",
+          "meaning": "to take"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "An Universitäten stellt sich plötzlich die Frage, welche Seminare man noch anbieten kann, welche Begriffe man verwenden sollte.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Begriff",
+          "ipa": "bəɡɾˈɪf",
+          "meaning": "concept; term"
+        },
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "sollen",
+          "ipa": "zˈɔlən",
+          "meaning": "should; to be supposed to"
+        },
+        {
+          "word": "stellen",
+          "ipa": "ʃtˈɛlən",
+          "meaning": "to put; to pose"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        }
+      ]
     },
     {
       "de": "Mal abgesehen von dem Freiheitsentzug der Betroffenen, die in den Einzugsbereich von ICE geraten:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "geraten",
+          "ipa": "ɡərˈɑːtən",
+          "meaning": "to get into; to fall into"
+        }
+      ]
     },
     {
       "de": "Menschen, die sich nicht mehr trauen, zur Arbeit zu gehen oder ihre Geschäfte zu öffnen, weil sie fürchten, verhaftet zu werden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "mehr",
+          "ipa": "mˈeːɾ",
+          "meaning": "more"
+        }
+      ]
     },
     {
       "de": "Ich fühle mich heute stärker von Unfreiheit bedroht als jemals zuvor.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "fühlen",
+          "ipa": "fˈyːlən",
+          "meaning": "to feel"
+        },
+        {
+          "word": "heute",
+          "ipa": "hˈɔøtə",
+          "meaning": "today"
+        },
+        {
+          "word": "stark",
+          "ipa": "ʃtˈaɾk",
+          "meaning": "strongly"
+        }
+      ]
     },
     {
       "de": "Stärker auch als in früheren Phasen, in denen Kapitalismus oder gesellschaftliche Strukturen als Zwangssysteme kritisiert wurden, die uns unfrei machen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Kapitalismus",
+          "ipa": "kˌɑpiːtalˈɪsmʊs",
+          "meaning": "capitalism"
+        },
+        {
+          "word": "machen",
+          "ipa": "mˈaxən",
+          "meaning": "to make; to do"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "stark",
+          "ipa": "ʃtˈaɾk",
+          "meaning": "strongly"
+        },
+        {
+          "word": "unfrei",
+          "ipa": "ˈʊnfrˌaɪ",
+          "meaning": "unfreely; without freedom"
+        }
+      ]
     },
     {
       "de": "So wie es jetzt zu werden droht, haben wir es in unserer Lebenszeit noch nicht erlebt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "jetzt",
+          "ipa": "jˈɛtst",
+          "meaning": "now"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        }
+      ]
     },
     {
       "de": "Was mir aber Hoffnung gibt, ist weniger die individuelle Handlungsmacht – was kann ich heute oder morgen tun – als die Möglichkeit der Mobilisierung gesellschaftlicher Gegenbewegungen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Möglichkeit",
+          "ipa": "mˈøːklɪçkˌaɪt",
+          "meaning": "possibility"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "individuell",
+          "ipa": "ˌɪndiːvˌiːduːˈɛl",
+          "meaning": "individual"
+        },
+        {
+          "word": "aber",
+          "ipa": "ˈɑːbɜ",
+          "meaning": "however; but"
+        },
+        {
+          "word": "heute",
+          "ipa": "hˈɔøtə",
+          "meaning": "today"
+        }
+      ]
     },
     {
       "de": "Letzte Woche gab es an den Universitäten diese große »Wissenschaft gegen Faschismus«-Woche, die sehr regen Zuspruch hatte.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "sehr",
+          "ipa": "zˈeːɾ",
+          "meaning": "very"
+        }
+      ]
     },
     {
       "de": "Momente der Freiheit zeigten sich auch in diesen Versammlungen, konnte man spüren in diesem Widerstand gegen die Bedrohung.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "Moment",
+          "ipa": "moːmˈɛnt",
+          "meaning": "moment"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "ZEIT: Den kitschigen Teil haben Sie jetzt ausgespart, also nochmal:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        },
+        {
+          "word": "jetzt",
+          "ipa": "jˈɛtst",
+          "meaning": "now"
+        }
+      ]
     },
     {
       "de": "Wann waren Sie am freiesten?",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Jaeggi: Wann war ich am freiesten?",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Die kitschige Antwort wäre:",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Tatsächlich in der Zeit, als ich mein Elternhaus, die Schule, all diese Dinge verlassen habe und mich der Hausbesetzerinnen-Bewegung angeschlossen habe – das war schon eine sehr, sehr freie Zeit.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Ding",
+          "ipa": "dˈɪŋ",
+          "meaning": "thing"
+        },
+        {
+          "word": "Zeit",
+          "ipa": "tsˈaɪt",
+          "meaning": "time"
+        },
+        {
+          "word": "schon",
+          "ipa": "ʃˈoːn",
+          "meaning": "already"
+        },
+        {
+          "word": "sehr",
+          "ipa": "zˈeːɾ",
+          "meaning": "very"
+        }
+      ]
     },
     {
       "de": "Nicht, weil das eine Abwendung von der Sozialität gewesen wäre.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Sondern im Gegenteil, das Entscheidende war die Erfahrung des kollektiven Experimentierens.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Erfahrung",
+          "ipa": "ɛɾfˈɑːrʊŋ",
+          "meaning": "experience"
+        },
+        {
+          "word": "kollektiv",
+          "ipa": "kˌɔlɛktˈiːf",
+          "meaning": "collective"
+        }
+      ]
     },
     {
       "de": "ZEIT: Ist Ihnen dieses Freiheitsgefühl auf dem Karriereweg einer Wissenschaftlerin wieder abhandengekommen?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "wieder",
+          "ipa": "vˈiːdɜ",
+          "meaning": "again"
+        }
+      ]
     },
     {
       "de": "Jaeggi: Nein, das war kein Übergang von Freiheit zu Unfreiheit.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        }
+      ]
     },
     {
       "de": "Natürlich kann man sagen:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "natürlich",
+          "ipa": "nɑːtˈyːɾlɪç",
+          "meaning": "naturally; of course"
+        }
+      ]
     },
     {
       "de": "Irgendwann muss man realistisch auch sein Brot verdienen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "müssen",
+          "ipa": "mˈʏsən",
+          "meaning": "to have to; must"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Ich habe lange als Filmvorführerin gearbeitet und verschiedene Dinge gemacht, aber auch solche Lebensformen kommen irgendwann an einen Punkt, an dem man sich neu orientiert.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Ding",
+          "ipa": "dˈɪŋ",
+          "meaning": "thing"
+        },
+        {
+          "word": "Lebensform",
+          "ipa": "lˈeːbənsfˌɔɾm",
+          "meaning": "form of life"
+        },
+        {
+          "word": "kommen",
+          "ipa": "kˈɔmən",
+          "meaning": "to come"
+        },
+        {
+          "word": "machen",
+          "ipa": "mˈaxən",
+          "meaning": "to make; to do"
+        },
+        {
+          "word": "verschieden",
+          "ipa": "fɛɾʃˈiːdən",
+          "meaning": "different; various"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Der Weg in die Wissenschaft war für mich aber keine Anpassung an einen Zwang, sondern meine Entscheidung.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Zwang",
+          "ipa": "tsvˈaŋ",
+          "meaning": "coercion; compulsion"
+        },
+        {
+          "word": "aber",
+          "ipa": "ˈɑːbɜ",
+          "meaning": "however; but"
+        }
+      ]
     },
     {
       "de": "Ich wusste, dass es Alternativen gibt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        }
+      ]
     },
     {
       "de": "Freiheit heißt nicht, frei von allen Zwängen zu sein.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "heißen",
+          "ipa": "hˈaɪsən",
+          "meaning": "to be called; to mean"
+        },
+        {
+          "word": "frei",
+          "ipa": "frˈaɪ",
+          "meaning": "freely"
+        }
+      ]
     },
     {
       "de": "Freiheit heißt, die eigenen Lebensformen als veränderbar erfahren zu können.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "Lebensform",
+          "ipa": "lˈeːbənsfˌɔɾm",
+          "meaning": "form of life"
+        },
+        {
+          "word": "heißen",
+          "ipa": "hˈaɪsən",
+          "meaning": "to be called; to mean"
+        },
+        {
+          "word": "eigen",
+          "ipa": "ˈaɪɡən",
+          "meaning": "one’s own; individual"
+        }
+      ]
     },
     {
       "de": "Natürlich gibt es auch in Institutionen Zwänge, und manche nehmen zu.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Institution",
+          "ipa": "ˌɪnstiːtuːtsjˈoːn",
+          "meaning": "institution"
+        },
+        {
+          "word": "Zwang",
+          "ipa": "tsvˈaŋ",
+          "meaning": "coercion; compulsion"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "nehmen",
+          "ipa": "nˈeːmən",
+          "meaning": "to take"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "natürlich",
+          "ipa": "nɑːtˈyːɾlɪç",
+          "meaning": "naturally; of course"
+        }
+      ]
     },
     {
       "de": "Aber die Wissenschaft bietet trotz aller Begrenzungen noch weite Spielräume für die eigene Gestaltung, worüber ich schreibe und forsche.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "schreiben",
+          "ipa": "ʃrˈaɪbən",
+          "meaning": "to write"
+        },
+        {
+          "word": "eigen",
+          "ipa": "ˈaɪɡən",
+          "meaning": "one’s own; individual"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        }
+      ]
     },
     {
       "de": "ZEIT: Trotzdem fühlten Sie sich als Hausbesetzerin freier?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "fühlen",
+          "ipa": "fˈyːlən",
+          "meaning": "to feel"
+        },
+        {
+          "word": "frei",
+          "ipa": "frˈaɪ",
+          "meaning": "freely"
+        }
+      ]
     },
     {
       "de": "Jaeggi: Wenn ich von dieser frühen Zeit spreche, dann nicht, weil danach alles unfrei geworden wäre.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Zeit",
+          "ipa": "tsˈaɪt",
+          "meaning": "time"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        },
+        {
+          "word": "unfrei",
+          "ipa": "ˈʊnfrˌaɪ",
+          "meaning": "unfreely; without freedom"
+        }
+      ]
     },
     {
       "de": "Sondern weil damals dieses Freiheitsbewusstsein besonders stark war.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "stark",
+          "ipa": "ʃtˈaɾk",
+          "meaning": "strongly"
+        }
+      ]
     },
     {
       "de": "Die Erfahrung, dass die Welt nicht einfach so sein muss, wie sie ist, dass man gemeinsam experimentieren und etwas anderes versuchen kann.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Erfahrung",
+          "ipa": "ɛɾfˈɑːrʊŋ",
+          "meaning": "experience"
+        },
+        {
+          "word": "Welt",
+          "ipa": "vˈɛlt",
+          "meaning": "world"
+        },
+        {
+          "word": "einfach",
+          "ipa": "ˈaɪnfˌax",
+          "meaning": "simply; easily"
+        },
+        {
+          "word": "gemeinsam",
+          "ipa": "ɡəmˈaɪnzɑːm",
+          "meaning": "together; jointly"
+        }
+      ]
     },
     {
       "de": "Diese Euphorie, dass alles veränderbar ist, ist schwer auf Dauer zu stellen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "stellen",
+          "ipa": "ʃtˈɛlən",
+          "meaning": "to put; to pose"
+        }
+      ]
     },
     {
       "de": "Aber vielleicht liegt genau darin ein besonderer Moment von Freiheit.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Freiheit",
+          "ipa": "frˈaɪhaɪt",
+          "meaning": "freedom; liberty"
+        },
+        {
+          "word": "Moment",
+          "ipa": "moːmˈɛnt",
+          "meaning": "moment"
+        },
+        {
+          "word": "liegen",
+          "ipa": "lˈiːɡən",
+          "meaning": "to lie; to be situated"
+        },
+        {
+          "word": "darin",
+          "ipa": "dɑːrˈɪn",
+          "meaning": "in it; therein"
+        },
+        {
+          "word": "genau",
+          "ipa": "ɡənˈaʊ",
+          "meaning": "exactly"
+        },
+        {
+          "word": "vielleicht",
+          "ipa": "fɪlˈaɪçt",
+          "meaning": "perhaps; maybe"
+        }
+      ]
     },
     {
       "de": "ZEIT: Frau Professorin Jaeggi, sind wir frei?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "frei",
+          "ipa": "frˈaɪ",
+          "meaning": "freely"
+        }
+      ]
     },
     {
       "de": "Jaeggi: Ja.",
-      "en": ""
+      "en": "",
+      "words": []
     }
   ]
 }

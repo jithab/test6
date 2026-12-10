@@ -1923,1563 +1923,7411 @@
   "articleSentences": [
     {
       "de": "»Nur eine Frage«: Wird die Welt konservativer, Steffen Mau?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "Welt",
+          "ipa": "vˈɛlt",
+          "meaning": "world"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "konservativ",
+          "ipa": "kˈɔnzɛɾvatˌiːf",
+          "meaning": "conservatively"
+        }
+      ]
     },
     {
       "de": "Steffen Mau ist Soziologe, Professor für Makrosoziologie an der Humboldt-Universität zu Berlin und seit Oktober 2025 Direktor der Abteilung Ungleichheit, Transformation und Konflikt am Max-Planck-Institut für Politik- und Sozialwissenschaft.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Konflikt",
+          "ipa": "kɔnflˈɪkt",
+          "meaning": "conflict"
+        }
+      ]
     },
     {
       "de": "2021 erhielt er den Leibniz-Preis, die höchstdotierte Forschungsauszeichnung Deutschlands.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Kaum jemand hat die Frage, wie sich unsere Werte und Konflikte verändern, so gründlich vermessen wie er.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "Konflikt",
+          "ipa": "kɔnflˈɪkt",
+          "meaning": "conflict"
+        },
+        {
+          "word": "Wert",
+          "ipa": "vˈɛɾt",
+          "meaning": "value"
+        },
+        {
+          "word": "verändern",
+          "ipa": "fɛɾˈɛndɜn",
+          "meaning": "to change; to alter"
+        },
+        {
+          "word": "kaum",
+          "ipa": "kˈaʊm",
+          "meaning": "hardly; scarcely"
+        }
+      ]
     },
     {
       "de": "Einer seiner Bestseller, »Triggerpunkte« (2023), wertet repräsentative Befragungen aus 30 Jahren aus, mit dem überraschenden Ergebnis:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Jahr",
+          "ipa": "jˈɑːɾ",
+          "meaning": "year"
+        }
+      ]
     },
     {
       "de": "Das Bild der Polarisierung ist falsch und die vermeintlich gespaltene Gesellschaft nur ein Mythos.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        }
+      ]
     },
     {
       "de": "Er berät die Bundesregierung, und der von ihm mitgeprägte Begriff »Veränderungserschöpfung« ist in den Sprachgebrauch der Politik und bis in Regierungsklausuren übergegangen.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "In seinem Buch »Sortiermaschinen« (2021) beschreibt er, wie sich die Welt abschottet und sich eine Veränderung manifestiert hat.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Buch",
+          "ipa": "bˈuːx",
+          "meaning": "book"
+        },
+        {
+          "word": "Veränderung",
+          "ipa": "fɛɾˈɛndərˌʊŋ",
+          "meaning": "change"
+        },
+        {
+          "word": "Welt",
+          "ipa": "vˈɛlt",
+          "meaning": "world"
+        }
+      ]
     },
     {
       "de": "Aktuell forscht er erneut an dem Thema.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Thema",
+          "ipa": "tˈeːmɑː",
+          "meaning": "topic"
+        }
+      ]
     },
     {
       "de": "Redaktion: Sophie Hübner Visuelle Produktion: Michael Pfister",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "DIE ZEIT: Wird die Welt konservativer, Steffen Mau?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Welt",
+          "ipa": "vˈɛlt",
+          "meaning": "world"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "konservativ",
+          "ipa": "kˈɔnzɛɾvatˌiːf",
+          "meaning": "conservatively"
+        }
+      ]
     },
     {
       "de": "Steffen Mau: Politisch konservativer wahrscheinlich schon – wenn man sich die Wahlerfolge rechter, rechtspopulistischer oder rechtsextremer Parteien anschaut – aber auf der Ebene von Werten und politischen Einstellungen nicht unbedingt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Einstellung",
+          "ipa": "ˈaɪnʃtˌɛlʊŋ",
+          "meaning": "attitude; view"
+        },
+        {
+          "word": "Partei",
+          "ipa": "paɾtˈaɪ",
+          "meaning": "political party"
+        },
+        {
+          "word": "Wert",
+          "ipa": "vˈɛɾt",
+          "meaning": "value"
+        },
+        {
+          "word": "politisch",
+          "ipa": "poːlˈiːtɪʃ",
+          "meaning": "political"
+        },
+        {
+          "word": "rechtsextrem",
+          "ipa": "rˈɛçtzɛkstɾəm",
+          "meaning": "far-right; extremist"
+        },
+        {
+          "word": "konservativ",
+          "ipa": "kˈɔnzɛɾvatˌiːf",
+          "meaning": "conservatively"
+        },
+        {
+          "word": "schon",
+          "ipa": "ʃˈoːn",
+          "meaning": "already"
+        }
+      ]
     },
     {
       "de": "Da sehen wir historisch einen breiten Liberalisierungstrend, der aber ins Stocken geraten ist.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "sehen",
+          "ipa": "zˈeːən",
+          "meaning": "to see"
+        },
+        {
+          "word": "aber",
+          "ipa": "ˈɑːbɜ",
+          "meaning": "however; but"
+        }
+      ]
     },
     {
       "de": "ZEIT: Einmal vorsichtig gefragt: Weltweit sind extreme Parteien stärker geworden, ebenso Parteien, die als rechts eingeordnet werden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Partei",
+          "ipa": "paɾtˈaɪ",
+          "meaning": "political party"
+        },
+        {
+          "word": "fragen",
+          "ipa": "frˈɑːɡən",
+          "meaning": "to ask"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "stark",
+          "ipa": "ʃtˈaɾk",
+          "meaning": "strongly"
+        }
+      ]
     },
     {
       "de": "Ist das so, oder wären Sie da schon im Zweifel?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "schon",
+          "ipa": "ʃˈoːn",
+          "meaning": "already"
+        }
+      ]
     },
     {
       "de": "Mau: Das ist so, aber das ist nicht die ganze Geschichte.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Unsere These in dem Buch Triggerpunkte war: Unser Bild der Polarisierung muss vom Kopf auf die Füße gestellt werden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Buch",
+          "ipa": "bˈuːx",
+          "meaning": "book"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "In der Regel denken wir:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "denken",
+          "ipa": "dˈɛŋkən",
+          "meaning": "to think"
+        }
+      ]
     },
     {
       "de": "Die Gesellschaft ist gespalten – es gibt die urbanen Kosmopoliten und die ländlichen, irgendwie zurückgebliebenen Bewohner der Scholle, die rechts und nationalistisch und jetzt im Aufwind sind.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "jetzt",
+          "ipa": "jˈɛtst",
+          "meaning": "now"
+        }
+      ]
     },
     {
       "de": "Die Annahme ist:",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Die Konflikte im politischen Raum spiegeln diese vorgelagerte gesellschaftliche Gruppenbildung.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Konflikt",
+          "ipa": "kɔnflˈɪkt",
+          "meaning": "conflict"
+        },
+        {
+          "word": "politisch",
+          "ipa": "poːlˈiːtɪʃ",
+          "meaning": "political"
+        }
+      ]
     },
     {
       "de": "Wir aber sagen: Es ist genau andersherum.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "aber",
+          "ipa": "ˈɑːbɜ",
+          "meaning": "however; but"
+        },
+        {
+          "word": "genau",
+          "ipa": "ɡənˈaʊ",
+          "meaning": "exactly"
+        }
+      ]
     },
     {
       "de": "Polarisierung wird von oben durch politische Akteure – unter anderem sogenannte Polarisierungsunternehmer – erzeugt und in die Gesellschaft eingebracht.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Akteur",
+          "ipa": "aktˈøːɾ",
+          "meaning": "actor; participant"
+        },
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "politisch",
+          "ipa": "poːlˈiːtɪʃ",
+          "meaning": "political"
+        },
+        {
+          "word": "sogenannter",
+          "ipa": "zˈoːɡənˌantɜ",
+          "meaning": "so-called"
+        }
+      ]
     },
     {
       "de": "Immer dann, wenn es Akteuren gelingt, spaltende Themen auf die Agenda zu setzen und dort zu halten, kann sich daraus langfristig eine gesellschaftliche Spaltung entwickeln.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Akteur",
+          "ipa": "aktˈøːɾ",
+          "meaning": "actor; participant"
+        },
+        {
+          "word": "Thema",
+          "ipa": "tˈeːmɑː",
+          "meaning": "topic"
+        },
+        {
+          "word": "entwickeln",
+          "ipa": "ɛntvˈɪkəln",
+          "meaning": "to develop"
+        },
+        {
+          "word": "halten",
+          "ipa": "hˈaltən",
+          "meaning": "to hold; to consider"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        },
+        {
+          "word": "immer",
+          "ipa": "ˈɪmɜ",
+          "meaning": "always"
+        }
+      ]
     },
     {
       "de": "Der rechte Vormarsch ist ein Zeichen dieser Dynamik.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Ob dann die Gesellschaft insgesamt konservativer wird, wird sich zeigen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "zeigen",
+          "ipa": "tsˈaɪɡən",
+          "meaning": "to show"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        },
+        {
+          "word": "konservativ",
+          "ipa": "kˈɔnzɛɾvatˌiːf",
+          "meaning": "conservatively"
+        }
+      ]
     },
     {
       "de": "ZEIT: Francis Fukuyama war kürzlich in diesem Podcast zu Gast.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Er schrieb in seinem berühmten Buch Das Ende der Geschichte, dass die liberale Demokratie das Modell sei, das sich durchgesetzt habe.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Buch",
+          "ipa": "bˈuːx",
+          "meaning": "book"
+        },
+        {
+          "word": "Demokratie",
+          "ipa": "dˌeːmoːkɾatˈiː",
+          "meaning": "democracy"
+        },
+        {
+          "word": "Modell",
+          "ipa": "moːdˈɛl",
+          "meaning": "model"
+        },
+        {
+          "word": "liberal",
+          "ipa": "lˌiːbeːrˈɑːl",
+          "meaning": "liberal"
+        }
+      ]
     },
     {
       "de": "Was sind die unterliegenden Strömungen, die dazu führten, dass die Welt anders abgebogen ist, als man dachte?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Welt",
+          "ipa": "vˈɛlt",
+          "meaning": "world"
+        },
+        {
+          "word": "denken",
+          "ipa": "dˈɛŋkən",
+          "meaning": "to think"
+        },
+        {
+          "word": "dazu",
+          "ipa": "dɑːtsˈuː",
+          "meaning": "in addition; for that"
+        }
+      ]
     },
     {
       "de": "Mau: Es gibt so etwas wie eine politische und soziokulturelle Erschöpfung des liberalen Modells.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Modell",
+          "ipa": "moːdˈɛl",
+          "meaning": "model"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "liberal",
+          "ipa": "lˌiːbeːrˈɑːl",
+          "meaning": "liberal"
+        },
+        {
+          "word": "politisch",
+          "ipa": "poːlˈiːtɪʃ",
+          "meaning": "political"
+        }
+      ]
     },
     {
       "de": "Viele Menschen sind enttäuscht, dass das, was man damit verbunden hat, nicht eingetreten ist und wir vielfache Krisen der Demokratie und des Modells insgesamt haben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Demokratie",
+          "ipa": "dˌeːmoːkɾatˈiː",
+          "meaning": "democracy"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "Modell",
+          "ipa": "moːdˈɛl",
+          "meaning": "model"
+        }
+      ]
     },
     {
       "de": "Die treten auch durch bestimmte gesellschaftliche Prozesse nach vorn, wie Globalisierung, Migration, technologischen Wandel, künstliche Intelligenz und Aufstieg der sozialen Medien.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Migration",
+          "ipa": "mˌɪɡɾatsjˈoːn",
+          "meaning": "migration"
+        },
+        {
+          "word": "bestimmt",
+          "ipa": "bəʃtˈɪmt",
+          "meaning": "certain; specific"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Bestimmte Versprechen lassen sich nicht mehr einlösen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "bestimmt",
+          "ipa": "bəʃtˈɪmt",
+          "meaning": "certain; specific"
+        },
+        {
+          "word": "mehr",
+          "ipa": "mˈeːɾ",
+          "meaning": "more"
+        }
+      ]
     },
     {
       "de": "Wir haben zudem lange geglaubt, dass sich Länder, die wirtschaftlich aufsteigen, automatisch liberalisieren, zu Demokratien werden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Demokratie",
+          "ipa": "dˌeːmoːkɾatˈiː",
+          "meaning": "democracy"
+        },
+        {
+          "word": "Land",
+          "ipa": "lˈant",
+          "meaning": "country"
+        },
+        {
+          "word": "glauben",
+          "ipa": "ɡlˈaʊbən",
+          "meaning": "to believe"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Die Vorstellung war: Es gibt einen ökonomischen Take-off, dann verändern sich die Bildungs- und Berufsstrukturen, und es entsteht eine Mittelschicht, die Freiheitsrechte und Demokratie einfordert.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Demokratie",
+          "ipa": "dˌeːmoːkɾatˈiː",
+          "meaning": "democracy"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "verändern",
+          "ipa": "fɛɾˈɛndɜn",
+          "meaning": "to change; to alter"
+        },
+        {
+          "word": "ökonomisch",
+          "ipa": "ˌøːkoːnˈoːmɪʃ",
+          "meaning": "economic"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "ZEIT: Aber in China sehen wir ja das Gegenteil.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "sehen",
+          "ipa": "zˈeːən",
+          "meaning": "to see"
+        }
+      ]
     },
     {
       "de": "Mau: Ja, das ist das Gegenbeispiel.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Wirtschaftlicher Aufschwung ohne Demokratisierung.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "In den OECD-Ländern gibt es hingegen kaum noch Wachstum, auch keine wachsende Mittelschicht mehr, sondern Stagnation und damit schwindende ökonomische Unterschiede zu autoritären Gesellschaften wie China.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "autoritär",
+          "ipa": "ˌaʊtoːriːtˈɛːɾ",
+          "meaning": "authoritarian"
+        },
+        {
+          "word": "ökonomisch",
+          "ipa": "ˌøːkoːnˈoːmɪʃ",
+          "meaning": "economic"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "kaum",
+          "ipa": "kˈaʊm",
+          "meaning": "hardly; scarcely"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        }
+      ]
     },
     {
       "de": "Wir dachten nicht nur, dass das demokratische, liberale Modell im Hinblick auf politische Teilhabemöglichkeiten überlegen ist, sondern auch im Hinblick auf wirtschaftlichen Erfolg.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Modell",
+          "ipa": "moːdˈɛl",
+          "meaning": "model"
+        },
+        {
+          "word": "denken",
+          "ipa": "dˈɛŋkən",
+          "meaning": "to think"
+        },
+        {
+          "word": "demokratisch",
+          "ipa": "dˌeːmoːkɾˈɑːtɪʃ",
+          "meaning": "democratic"
+        },
+        {
+          "word": "liberal",
+          "ipa": "lˌiːbeːrˈɑːl",
+          "meaning": "liberal"
+        },
+        {
+          "word": "politisch",
+          "ipa": "poːlˈiːtɪʃ",
+          "meaning": "political"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Aber was passiert eigentlich, wenn China uns ökonomisch überholt?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "passieren",
+          "ipa": "pasˈiːrən",
+          "meaning": "to happen"
+        },
+        {
+          "word": "eigentlich",
+          "ipa": "ˈaɪɡəntlɪç",
+          "meaning": "actually; really"
+        },
+        {
+          "word": "ökonomisch",
+          "ipa": "ˌøːkoːnˈoːmɪʃ",
+          "meaning": "economically"
+        }
+      ]
     },
     {
       "de": "Wie stark sind die Bindungskräfte der Demokratie?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Demokratie",
+          "ipa": "dˌeːmoːkɾatˈiː",
+          "meaning": "democracy"
+        },
+        {
+          "word": "stark",
+          "ipa": "ʃtˈaɾk",
+          "meaning": "strongly"
+        }
+      ]
     },
     {
       "de": "ZEIT: Hat uns China in bestimmten Punkten nicht bereits ökonomisch überholt?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "bestimmt",
+          "ipa": "bəʃtˈɪmt",
+          "meaning": "certain; specific"
+        },
+        {
+          "word": "ökonomisch",
+          "ipa": "ˌøːkoːnˈoːmɪʃ",
+          "meaning": "economically"
+        }
+      ]
     },
     {
       "de": "Mau:",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "In bestimmten Feldern wie der Technologieentwicklung schon.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "bestimmt",
+          "ipa": "bəʃtˈɪmt",
+          "meaning": "certain; specific"
+        },
+        {
+          "word": "schon",
+          "ipa": "ʃˈoːn",
+          "meaning": "already"
+        }
+      ]
     },
     {
       "de": "Im Nature Index werden die wichtigsten naturwissenschaftlichen Zeitschriften gelistet.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Beim ersten Index von 2014 steht die Chinese Academy of Science zwar schon auf Platz eins der Top Ten, der Rest wird vorwiegend belegt von Spitzenuniversitäten aus den USA und Europa.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Platz",
+          "ipa": "plˈats",
+          "meaning": "place; space"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "schon",
+          "ipa": "ʃˈoːn",
+          "meaning": "already"
+        }
+      ]
     },
     {
       "de": "Beim letzten Nature Index ist die Chinese Academy of Science auf Platz eins, auf Platz drei die Harvard University und auf allen anderen Plätzen sind chinesische Universitäten.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Platz",
+          "ipa": "plˈats",
+          "meaning": "place; space"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        }
+      ]
     },
     {
       "de": "ZEIT: Jahrzehntelang hieß es, da würde Fake Science betrieben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "heißen",
+          "ipa": "hˈaɪsən",
+          "meaning": "to be called; to mean"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Heute kann man nicht mehr leugnen, dass ein Großteil der Exzellenz der Wissenschaft nach China gewandert ist.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "heute",
+          "ipa": "hˈɔøtə",
+          "meaning": "today"
+        },
+        {
+          "word": "mehr",
+          "ipa": "mˈeːɾ",
+          "meaning": "more"
+        }
+      ]
     },
     {
       "de": "Wie kann das sein, wo doch das Denken nicht frei ist?",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Mau: Ja, das ist interessant.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Wir haben angenommen:",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Wenn es keine Freiheit von Forschung und Wissenschaft gibt, dann kann die Wissenschaft nicht sonderlich erfolgreich sein.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "Aber offensichtlich gibt es Möglichkeiten, dennoch Weltspitze zu werden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Möglichkeit",
+          "ipa": "mˈøːklɪçkˌaɪt",
+          "meaning": "possibility"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Erst mal geht viel Geld da rein, dann hat man viele Talente ins Ausland geschickt, die nun zurückgekommen sind.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "Bei den Patentanmeldungen hat China Europa und die USA überholt.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Ein autoritäres System scheint wissenschaftliche Erfolge nicht auszuschließen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "autoritär",
+          "ipa": "ˌaʊtoːriːtˈɛːɾ",
+          "meaning": "authoritarian"
+        }
+      ]
     },
     {
       "de": "Auch die wirtschaftliche Dynamik ist woanders hingewandert.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Wir hingegen haben gewisse Schwierigkeiten mit der Organisation unseres Staatswesens.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Viele Dinge wie Infrastruktur oder Daseinsvorsorge funktionieren nicht mehr optimal – Stichwort: Deutsche Bahn.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "mehr",
+          "ipa": "mˈeːɾ",
+          "meaning": "more"
+        }
+      ]
     },
     {
       "de": "Der ehemalige Präsident des Bundesverfassungsgerichts, Andreas Voßkuhle, sagte mal: Die Deutsche Bahn ist auch ein Demokratieproblem.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Das heißt, die Leute glauben nicht mehr an die Leistungsfähigkeit der staatlichen Institutionen oder von Demokratien generell.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Demokratie",
+          "ipa": "dˌeːmoːkɾatˈiː",
+          "meaning": "democracy"
+        },
+        {
+          "word": "Leute",
+          "ipa": "lˈɔøtə",
+          "meaning": "people"
+        },
+        {
+          "word": "glauben",
+          "ipa": "ɡlˈaʊbən",
+          "meaning": "to believe"
+        },
+        {
+          "word": "heißen",
+          "ipa": "hˈaɪsən",
+          "meaning": "to be called; to mean"
+        },
+        {
+          "word": "staatlich",
+          "ipa": "ʃtˈɑːtlɪç",
+          "meaning": "state; governmental"
+        },
+        {
+          "word": "mehr",
+          "ipa": "mˈeːɾ",
+          "meaning": "more"
+        }
+      ]
     },
     {
       "de": "Generell: Das Vertrauen in die Demokratie und die politischen Akteure hat stark abgenommen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Akteur",
+          "ipa": "aktˈøːɾ",
+          "meaning": "actor; participant"
+        },
+        {
+          "word": "Demokratie",
+          "ipa": "dˌeːmoːkɾatˈiː",
+          "meaning": "democracy"
+        },
+        {
+          "word": "politisch",
+          "ipa": "poːlˈiːtɪʃ",
+          "meaning": "political"
+        },
+        {
+          "word": "stark",
+          "ipa": "ʃtˈaɾk",
+          "meaning": "strongly"
+        }
+      ]
     },
     {
       "de": "Es gibt eine Entfremdung zwischen den politischen Eliten und der allgemeinen Bevölkerung.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Bevölkerung",
+          "ipa": "bəfˈœlkərˌʊŋ",
+          "meaning": "population"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "politisch",
+          "ipa": "poːlˈiːtɪʃ",
+          "meaning": "political"
+        }
+      ]
     },
     {
       "de": "Das muss man ernst nehmen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "müssen",
+          "ipa": "mˈʏsən",
+          "meaning": "to have to; must"
+        },
+        {
+          "word": "nehmen",
+          "ipa": "nˈeːmən",
+          "meaning": "to take"
+        }
+      ]
     },
     {
       "de": "In Bezug auf den Begriff »konservativ« kann man sagen:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "konservativ",
+          "ipa": "kˈɔnzɛɾvatˌiːf",
+          "meaning": "conservatively"
+        }
+      ]
     },
     {
       "de": "Wir haben langfristig eine Veränderung in dem Wertehaushalt von Gesellschaften erlebt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        },
+        {
+          "word": "Veränderung",
+          "ipa": "fɛɾˈɛndərˌʊŋ",
+          "meaning": "change"
+        }
+      ]
     },
     {
       "de": "Wir hatten lange einen sehr erfolgreichen Prozess der kulturellen Liberalisierung – Gleichstellung, Nichtdiskriminierung, Geschlechterverhältnisse, gesellschaftliche Akzeptanz von queeren Lebensentwürfen, Emanzipation von Frauen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frau",
+          "ipa": "frˈaʊ",
+          "meaning": "woman"
+        },
+        {
+          "word": "kulturell",
+          "ipa": "kˌʊltuːrˈɛl",
+          "meaning": "cultural"
+        },
+        {
+          "word": "sehr",
+          "ipa": "zˈeːɾ",
+          "meaning": "very"
+        }
+      ]
     },
     {
       "de": "Dieser Prozess läuft nicht linear weiter, was das westliche Selbstverständnis der immer fortschreitenden kulturellen Liberalisierung herausfordert.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "kulturell",
+          "ipa": "kˌʊltuːrˈɛl",
+          "meaning": "cultural"
+        },
+        {
+          "word": "immer",
+          "ipa": "ˈɪmɜ",
+          "meaning": "always"
+        }
+      ]
     },
     {
       "de": "Ronald Inglehart hat die Theorie des Wertewandels entworfen:",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Die nächste Generation wird immer liberaler und postmaterieller als die vorangegangene.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Generation",
+          "ipa": "ɡˌɛneːratsjˈoːn",
+          "meaning": "generation"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "immer",
+          "ipa": "ˈɪmɜ",
+          "meaning": "always"
+        }
+      ]
     },
     {
       "de": "Über lange Jahre hat das die Trends gut abgebildet, jetzt ist das aber zum Stillstand gekommen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Jahr",
+          "ipa": "jˈɑːɾ",
+          "meaning": "year"
+        },
+        {
+          "word": "Trend",
+          "ipa": "tɾˈɛnt",
+          "meaning": "trend"
+        },
+        {
+          "word": "kommen",
+          "ipa": "kˈɔmən",
+          "meaning": "to come"
+        },
+        {
+          "word": "aber",
+          "ipa": "ˈɑːbɜ",
+          "meaning": "however; but"
+        },
+        {
+          "word": "jetzt",
+          "ipa": "jˈɛtst",
+          "meaning": "now"
+        }
+      ]
     },
     {
       "de": "Es gibt keinen totalen Backlash, aber es gibt auch in den jüngeren Generationen ein Regrounding oder eine Rekonventionalisierung, auch reaktionäre und autoritäre Weltverständnisse finden Anklang.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Generation",
+          "ipa": "ɡˌɛneːratsjˈoːn",
+          "meaning": "generation"
+        },
+        {
+          "word": "finden",
+          "ipa": "fˈɪndən",
+          "meaning": "to find"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "autoritär",
+          "ipa": "ˌaʊtoːriːtˈɛːɾ",
+          "meaning": "authoritarian"
+        },
+        {
+          "word": "jung",
+          "ipa": "jˈʊŋ",
+          "meaning": "young"
+        },
+        {
+          "word": "total",
+          "ipa": "toːtˈɑːl",
+          "meaning": "total; complete"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Da ist natürlich die Frage:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "natürlich",
+          "ipa": "nɑːtˈyːɾlɪç",
+          "meaning": "naturally; of course"
+        }
+      ]
     },
     {
       "de": "Wo entwickelt sich das hin?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "entwickeln",
+          "ipa": "ɛntvˈɪkəln",
+          "meaning": "to develop"
+        }
+      ]
     },
     {
       "de": "Junge Menschen wählten 2017 grün und liberal, jetzt die AfD und die Linkspartei.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "wählen",
+          "ipa": "vˈɛːlən",
+          "meaning": "to choose; to vote"
+        },
+        {
+          "word": "jung",
+          "ipa": "jˈʊŋ",
+          "meaning": "young"
+        },
+        {
+          "word": "jetzt",
+          "ipa": "jˈɛtst",
+          "meaning": "now"
+        }
+      ]
     },
     {
       "de": "Da stellt sich schon die Frage:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "schon",
+          "ipa": "ʃˈoːn",
+          "meaning": "already"
+        }
+      ]
     },
     {
       "de": "Kehrt sich da etwas um, verfestigen sich autoritäre Orientierungen bei jungen Menschen?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "Orientierung",
+          "ipa": "ˌoːrɪɛntˈiːrʊŋ",
+          "meaning": "orientation; direction"
+        },
+        {
+          "word": "autoritär",
+          "ipa": "ˌaʊtoːriːtˈɛːɾ",
+          "meaning": "authoritarian"
+        },
+        {
+          "word": "jung",
+          "ipa": "jˈʊŋ",
+          "meaning": "young"
+        }
+      ]
     },
     {
       "de": "»Die kulturelle Liberalisierung schreitet nicht linear fort«",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "kulturell",
+          "ipa": "kˌʊltuːrˈɛl",
+          "meaning": "cultural"
+        }
+      ]
     },
     {
       "de": "ZEIT: In unserem letzten Gespräch zur Frage »Ist die deutsche Einheit gelungen?« sprachen wir darüber, dass Menschen im Osten eine andere politische Sozialisierung haben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "sprechen",
+          "ipa": "ʃpɾˈɛçən",
+          "meaning": "to speak"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        },
+        {
+          "word": "politisch",
+          "ipa": "poːlˈiːtɪʃ",
+          "meaning": "political"
+        }
+      ]
     },
     {
       "de": "Bei den jungen Menschen sieht man das nun sehr deutlich: Kurz aufeinander folgende Kohorten wählen völlig anders.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "sehen",
+          "ipa": "zˈeːən",
+          "meaning": "to see"
+        },
+        {
+          "word": "wählen",
+          "ipa": "vˈɛːlən",
+          "meaning": "to choose; to vote"
+        },
+        {
+          "word": "jung",
+          "ipa": "jˈʊŋ",
+          "meaning": "young"
+        },
+        {
+          "word": "sehr",
+          "ipa": "zˈeːɾ",
+          "meaning": "very"
+        }
+      ]
     },
     {
       "de": "Wie lässt sich das interpretieren?",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Mau: Politische Sozialisation funktioniert nicht mehr über klassische organisationale Formen wie Parteijugendorganisationen, Pfadfinder oder die Feuerwehr.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "politisch",
+          "ipa": "poːlˈiːtɪʃ",
+          "meaning": "political"
+        },
+        {
+          "word": "mehr",
+          "ipa": "mˈeːɾ",
+          "meaning": "more"
+        }
+      ]
     },
     {
       "de": "Die Primärquelle für die politischen Informationen von Menschen unter 25 Jahren sind die sozialen Medien.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Jahr",
+          "ipa": "jˈɑːɾ",
+          "meaning": "year"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "politisch",
+          "ipa": "poːlˈiːtɪʃ",
+          "meaning": "political"
+        }
+      ]
     },
     {
       "de": "Da gibt es ganz andere Formen des Agendasettings.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        },
+        {
+          "word": "ganz",
+          "ipa": "ɡˈants",
+          "meaning": "quite; entirely"
+        }
+      ]
     },
     {
       "de": "Es gibt beispielsweise ein breites Netzwerk von rechten Influencern und die sogenannte Manosphere, in der maskulinisierte Kultur ausgelebt wird.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "sogenannter",
+          "ipa": "zˈoːɡənˌantɜ",
+          "meaning": "so-called"
+        }
+      ]
     },
     {
       "de": "Das sind die Orte, an denen Menschen Weltbilder und politische Kategorien ausbilden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "politisch",
+          "ipa": "poːlˈiːtɪʃ",
+          "meaning": "political"
+        }
+      ]
     },
     {
       "de": "Ich bin im Herbst 1989 politisiert worden, das hat mein Weltbild bis heute geprägt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "heute",
+          "ipa": "hˈɔøtə",
+          "meaning": "today"
+        }
+      ]
     },
     {
       "de": "Die jungen Menschen heute werden in etwas ganz anderes hineingesogen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "jung",
+          "ipa": "jˈʊŋ",
+          "meaning": "young"
+        },
+        {
+          "word": "ganz",
+          "ipa": "ɡˈants",
+          "meaning": "quite; entirely"
+        },
+        {
+          "word": "heute",
+          "ipa": "hˈɔøtə",
+          "meaning": "today"
+        }
+      ]
     },
     {
       "de": "Wir sehen bei politischer Orientierung aber auch große Unterschiede zwischen den Geschlechtern, den sogenannten Gender-Gap.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Orientierung",
+          "ipa": "ˌoːrɪɛntˈiːrʊŋ",
+          "meaning": "orientation; direction"
+        },
+        {
+          "word": "sehen",
+          "ipa": "zˈeːən",
+          "meaning": "to see"
+        },
+        {
+          "word": "groß",
+          "ipa": "ɡɾˈoːs",
+          "meaning": "large; big"
+        },
+        {
+          "word": "politisch",
+          "ipa": "poːlˈiːtɪʃ",
+          "meaning": "political"
+        },
+        {
+          "word": "sogenannter",
+          "ipa": "zˈoːɡənˌantɜ",
+          "meaning": "so-called"
+        },
+        {
+          "word": "aber",
+          "ipa": "ˈɑːbɜ",
+          "meaning": "however; but"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Junge Männer neigen eher dazu, sich zu retraditionalisieren, und junge Frauen sind die großen Profiteure der kulturellen Liberalisierung.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frau",
+          "ipa": "frˈaʊ",
+          "meaning": "woman"
+        },
+        {
+          "word": "Mann",
+          "ipa": "mˈan",
+          "meaning": "man"
+        },
+        {
+          "word": "groß",
+          "ipa": "ɡɾˈoːs",
+          "meaning": "large; big"
+        },
+        {
+          "word": "jung",
+          "ipa": "jˈʊŋ",
+          "meaning": "young"
+        },
+        {
+          "word": "kulturell",
+          "ipa": "kˌʊltuːrˈɛl",
+          "meaning": "cultural"
+        },
+        {
+          "word": "dazu",
+          "ipa": "dɑːtsˈuː",
+          "meaning": "in addition; for that"
+        },
+        {
+          "word": "eher",
+          "ipa": "ˈeːɜ",
+          "meaning": "rather; more likely"
+        }
+      ]
     },
     {
       "de": "ZEIT: Da finde ich es interessant zu fragen: Frisst die liberale Revolution irgendwann ihre Kinder?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Kind",
+          "ipa": "kˈɪnt",
+          "meaning": "child"
+        },
+        {
+          "word": "finden",
+          "ipa": "fˈɪndən",
+          "meaning": "to find"
+        },
+        {
+          "word": "fragen",
+          "ipa": "frˈɑːɡən",
+          "meaning": "to ask"
+        },
+        {
+          "word": "liberal",
+          "ipa": "lˌiːbeːrˈɑːl",
+          "meaning": "liberal"
+        }
+      ]
     },
     {
       "de": "Wenn wir alle in der Mittelschicht angekommen sind – wohin soll es dann noch gehen?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        },
+        {
+          "word": "sollen",
+          "ipa": "zˈɔlən",
+          "meaning": "should; to be supposed to"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        }
+      ]
     },
     {
       "de": "Mau: Da kommt noch was dazu:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "kommen",
+          "ipa": "kˈɔmən",
+          "meaning": "to come"
+        },
+        {
+          "word": "dazu",
+          "ipa": "dɑːtsˈuː",
+          "meaning": "in addition; for that"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        }
+      ]
     },
     {
       "de": "Die squeezed middle class – die eingequetschte Mittelschicht – hat in der OECD-Welt kaum noch Einkommensgewinne, aber die Reichen schon.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "kaum",
+          "ipa": "kˈaʊm",
+          "meaning": "hardly; scarcely"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        },
+        {
+          "word": "schon",
+          "ipa": "ʃˈoːn",
+          "meaning": "already"
+        }
+      ]
     },
     {
       "de": "Sie sehen also die Rücklichter derer, denen es noch viel besser geht.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        },
+        {
+          "word": "sehen",
+          "ipa": "zˈeːən",
+          "meaning": "to see"
+        },
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        },
+        {
+          "word": "viel",
+          "ipa": "fˈiːl",
+          "meaning": "much; a lot"
+        }
+      ]
     },
     {
       "de": "Wir kommen – ich überspitze – aus einer pyramidischen Gesellschaft, in der die unteren Ränge breit besetzt sind, und nach dem Zweiten Weltkrieg gab es einen Umbau zu einer Zwiebel.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "kommen",
+          "ipa": "kˈɔmən",
+          "meaning": "to come"
+        }
+      ]
     },
     {
       "de": "ZEIT: Es gibt für viele Leute eine Aufstiegserfahrung.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Leute",
+          "ipa": "lˈɔøtə",
+          "meaning": "people"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        }
+      ]
     },
     {
       "de": "Mau: Genau.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "genau",
+          "ipa": "ɡənˈaʊ",
+          "meaning": "exactly"
+        }
+      ]
     },
     {
       "de": "Wenn die Zwiebel einmal da ist, gibt es nur noch Austauschmobilität.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        }
+      ]
     },
     {
       "de": "Das heißt, wenn jemand aufsteigt, muss jemand absteigen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "heißen",
+          "ipa": "hˈaɪsən",
+          "meaning": "to be called; to mean"
+        }
+      ]
     },
     {
       "de": "Dadurch gibt es mehr Wettbewerb um die Plätze in der Mitte.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Platz",
+          "ipa": "plˈats",
+          "meaning": "place; space"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        }
+      ]
     },
     {
       "de": "Wir haben geglaubt, alles wird immer besser.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "glauben",
+          "ipa": "ɡlˈaʊbən",
+          "meaning": "to believe"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "immer",
+          "ipa": "ˈɪmɜ",
+          "meaning": "always"
+        }
+      ]
     },
     {
       "de": "Aber bei Umfragen zur Frage, ob es der nächsten Generation besser gehen wird, glauben das in Deutschland, Frankreich und Italien nur unter zehn Prozent der Befragten.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "Generation",
+          "ipa": "ɡˌɛneːratsjˈoːn",
+          "meaning": "generation"
+        },
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        },
+        {
+          "word": "Umfrage",
+          "ipa": "ˈʊmfrˌɑːɡə",
+          "meaning": "survey; poll"
+        },
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        },
+        {
+          "word": "glauben",
+          "ipa": "ɡlˈaʊbən",
+          "meaning": "to believe"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "In Ländern wie Pakistan oder Brasilien sind es 60, 70 oder 80 Prozent.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Land",
+          "ipa": "lˈant",
+          "meaning": "country"
+        },
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        }
+      ]
     },
     {
       "de": "Wir sind eine Gesellschaft mit einer Art Zukunftsverlust und wenig Zuversicht.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        }
+      ]
     },
     {
       "de": "ZEIT: Warum gibt es diesen weltweiten Trend, dass extreme politische Bewegungen zunehmen oder sich autoritäre Modelle durchsetzen?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Modell",
+          "ipa": "moːdˈɛl",
+          "meaning": "model"
+        },
+        {
+          "word": "Trend",
+          "ipa": "tɾˈɛnt",
+          "meaning": "trend"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "autoritär",
+          "ipa": "ˌaʊtoːriːtˈɛːɾ",
+          "meaning": "authoritarian"
+        },
+        {
+          "word": "politisch",
+          "ipa": "poːlˈiːtɪʃ",
+          "meaning": "political"
+        }
+      ]
     },
     {
       "de": "Ein Grund könnte sein, dass sich viele Gesellschaften ökonomisch ins Bessere gewandelt haben und Armut abgenommen hat.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        },
+        {
+          "word": "ökonomisch",
+          "ipa": "ˌøːkoːnˈoːmɪʃ",
+          "meaning": "economically"
+        }
+      ]
     },
     {
       "de": "Mau: So gut geht es den Leuten auch wieder nicht.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Leute",
+          "ipa": "lˈɔøtə",
+          "meaning": "people"
+        },
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "wieder",
+          "ipa": "vˈiːdɜ",
+          "meaning": "again"
+        }
+      ]
     },
     {
       "de": "In den USA antworteten in Befragungen ungefähr 30 Prozent, dass sie sich die Reparatur ihrer Waschmaschine nicht leisten könnten.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        }
+      ]
     },
     {
       "de": "Ich vermute, in Deutschland trifft das auch auf 15 bis 20 Prozent zu.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Wir haben einen erheblichen Teil an Leuten, der in prekären Verhältnissen lebt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Leute",
+          "ipa": "lˈɔøtə",
+          "meaning": "people"
+        },
+        {
+          "word": "Teil",
+          "ipa": "tˈaɪl",
+          "meaning": "part"
+        },
+        {
+          "word": "leben",
+          "ipa": "lˈeːbən",
+          "meaning": "to live"
+        }
+      ]
     },
     {
       "de": "Es ist nicht absolut schlimmer geworden, aber die Lebenshaltungskosten sind hochgegangen – das betrifft uns beide vielleicht nicht so stark, aber viele Menschen haben Sorge, ob sie bis zum Ende des Monats durchkommen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "stark",
+          "ipa": "ʃtˈaɾk",
+          "meaning": "strongly"
+        },
+        {
+          "word": "vielleicht",
+          "ipa": "fɪlˈaɪçt",
+          "meaning": "perhaps; maybe"
+        }
+      ]
     },
     {
       "de": "Ein weiteres Phänomen: die Verhärtung der Ränder.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "In der Mitte wird die Gesellschaft volatiler, also die Möglichkeit, die eigene Statusposition zu halten oder familiär weiterzugeben, ist risikobehafteter.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        },
+        {
+          "word": "Möglichkeit",
+          "ipa": "mˈøːklɪçkˌaɪt",
+          "meaning": "possibility"
+        },
+        {
+          "word": "halten",
+          "ipa": "hˈaltən",
+          "meaning": "to hold; to consider"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "eigen",
+          "ipa": "ˈaɪɡən",
+          "meaning": "one’s own; individual"
+        },
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        }
+      ]
     },
     {
       "de": "Am unteren und oberen Ende gibt es eine Verholzung der Sozialstruktur.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        }
+      ]
     },
     {
       "de": "Die Wahrscheinlichkeit, aus einer Armutssituation herauszukommen, hat abgenommen.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Als Spitzenverdiener ist man eher in der Lage, die eigene Statusposition dynastisch an die Kinder weiterzugeben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Kind",
+          "ipa": "kˈɪnt",
+          "meaning": "child"
+        },
+        {
+          "word": "eigen",
+          "ipa": "ˈaɪɡən",
+          "meaning": "one’s own; individual"
+        },
+        {
+          "word": "eher",
+          "ipa": "ˈeːɜ",
+          "meaning": "rather; more likely"
+        }
+      ]
     },
     {
       "de": "Also mehr Bewegung in der Mitte und mehr Starrheit oben und unten in den Statuspositionen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        }
+      ]
     },
     {
       "de": "ZEIT: Deutschland gilt als eines der Länder, in dem Mobilität zwischen den Klassen besonders schwierig geworden ist.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Land",
+          "ipa": "lˈant",
+          "meaning": "country"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Das war mal besser.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Mau: Man hatte gehofft, dass mit der Öffnung und Ausweitung der Bildungsinstitutionen jeder jede Möglichkeit hat.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Möglichkeit",
+          "ipa": "mˈøːklɪçkˌaɪt",
+          "meaning": "possibility"
+        }
+      ]
     },
     {
       "de": "Aber wir haben trotzdem, vor allem durch das dreigliedrige Bildungssystem, eine starke Klassenreproduktion.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "stark",
+          "ipa": "ʃtˈaɾk",
+          "meaning": "strong"
+        },
+        {
+          "word": "trotzdem",
+          "ipa": "tɾˈɔtsdeːm",
+          "meaning": "nevertheless; despite that"
+        }
+      ]
     },
     {
       "de": "Wenn die gesamte Gesellschaft wettbewerblicher wird, neigt die Mittelschicht dazu, mehr in die Kinder zu investieren – mit Lernhilfen oder einer Sprachschule in den Sommerferien.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        },
+        {
+          "word": "Kind",
+          "ipa": "kˈɪnt",
+          "meaning": "child"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "dazu",
+          "ipa": "dɑːtsˈuː",
+          "meaning": "in addition; for that"
+        },
+        {
+          "word": "mehr",
+          "ipa": "mˈeːɾ",
+          "meaning": "more"
+        }
+      ]
     },
     {
       "de": "Die Schule versucht zu egalisieren, aber elterliche Bildungsinvestitionen können einen Umfang annehmen, den man schulisch nicht mehr ausgleichen kann.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "mehr",
+          "ipa": "mˈeːɾ",
+          "meaning": "more"
+        }
+      ]
     },
     {
       "de": "Jeder möchte das Beste für sein Kind.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Kind",
+          "ipa": "kˈɪnt",
+          "meaning": "child"
+        }
+      ]
     },
     {
       "de": "Das ist legitim und gesellschaftlich auch durchaus sinnvoll, viel in Kinder zu investieren, egal ob mit öffentlichen oder privaten Mitteln, aber das erschwert natürlich die Abhängigkeit der Lebenschancen der Kinder, diese »Spermienlotterie«, wie Warren Buffett das nannte, auszuhebeln.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Kind",
+          "ipa": "kˈɪnt",
+          "meaning": "child"
+        },
+        {
+          "word": "nennen",
+          "ipa": "nˈɛnən",
+          "meaning": "to name; to call"
+        },
+        {
+          "word": "öffentlich",
+          "ipa": "ˈœfəntlɪç",
+          "meaning": "public"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "natürlich",
+          "ipa": "nɑːtˈyːɾlɪç",
+          "meaning": "naturally; of course"
+        },
+        {
+          "word": "viel",
+          "ipa": "fˈiːl",
+          "meaning": "much; a lot"
+        }
+      ]
     },
     {
       "de": "ZEIT: Es gab mal ein sozialdemokratisches Programm – gleiche Chancen für alle.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        }
+      ]
     },
     {
       "de": "Das hat sich aber nicht ganz durchgesetzt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "aber",
+          "ipa": "ˈɑːbɜ",
+          "meaning": "however; but"
+        },
+        {
+          "word": "ganz",
+          "ipa": "ɡˈants",
+          "meaning": "quite; entirely"
+        }
+      ]
     },
     {
       "de": "Wenn man das mit anderen Ländern vergleicht, ist das ja schon erschütternd.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Land",
+          "ipa": "lˈant",
+          "meaning": "country"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        },
+        {
+          "word": "schon",
+          "ipa": "ʃˈoːn",
+          "meaning": "already"
+        }
+      ]
     },
     {
       "de": "Mau: Sie haben gefragt:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "fragen",
+          "ipa": "frˈɑːɡən",
+          "meaning": "to ask"
+        }
+      ]
     },
     {
       "de": "Frisst sich das liberale Modell jetzt selbst?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Modell",
+          "ipa": "moːdˈɛl",
+          "meaning": "model"
+        },
+        {
+          "word": "liberal",
+          "ipa": "lˌiːbeːrˈɑːl",
+          "meaning": "liberal"
+        },
+        {
+          "word": "jetzt",
+          "ipa": "jˈɛtst",
+          "meaning": "now"
+        }
+      ]
     },
     {
       "de": "Das könnte man für das sozialdemokratische Projekt auch sagen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Projekt",
+          "ipa": "pɾoːjˈɛkt",
+          "meaning": "project"
+        },
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Wenn viele Leute der Arbeiterschicht einen Bildungsaufstieg und mehr Einkommensmöglichkeiten haben, dann entfremden sie sich vom sozialdemokratischen Projekt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Leute",
+          "ipa": "lˈɔøtə",
+          "meaning": "people"
+        },
+        {
+          "word": "Projekt",
+          "ipa": "pɾoːjˈɛkt",
+          "meaning": "project"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "Ich habe mal ein Buch darüber geschrieben, warum die europäische Mittelklasse den Neoliberalismus unterstützt hat.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Buch",
+          "ipa": "bˈuːx",
+          "meaning": "book"
+        }
+      ]
     },
     {
       "de": "Das hat vor allem mit den sozialstrukturellen Aufwärtsbewegungen zu tun.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Die Leute fangen an, nicht nur Mieter zu sein, sondern auch Eigenheimbesitzer oder gar Vermieter.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Leute",
+          "ipa": "lˈɔøtə",
+          "meaning": "people"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Dann haben sie eine Lebensversicherung, werden vielleicht Kleinaktionäre und wollen, dass der Staat das nicht so stark besteuert.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Staat",
+          "ipa": "ʃtˈɑːt",
+          "meaning": "state"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        },
+        {
+          "word": "stark",
+          "ipa": "ʃtˈaɾk",
+          "meaning": "strongly"
+        },
+        {
+          "word": "vielleicht",
+          "ipa": "fɪlˈaɪçt",
+          "meaning": "perhaps; maybe"
+        }
+      ]
     },
     {
       "de": "Sie kommen auf die Idee:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "kommen",
+          "ipa": "kˈɔmən",
+          "meaning": "to come"
+        }
+      ]
     },
     {
       "de": "Vielleicht brauche ich den Staat gar nicht mehr.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Staat",
+          "ipa": "ʃtˈɑːt",
+          "meaning": "state"
+        },
+        {
+          "word": "mehr",
+          "ipa": "mˈeːɾ",
+          "meaning": "more"
+        },
+        {
+          "word": "vielleicht",
+          "ipa": "fɪlˈaɪçt",
+          "meaning": "perhaps; maybe"
+        }
+      ]
     },
     {
       "de": "Die Staatsabhängigkeit ist nicht mehr so groß.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "groß",
+          "ipa": "ɡɾˈoːs",
+          "meaning": "greatly; a lot"
+        },
+        {
+          "word": "mehr",
+          "ipa": "mˈeːɾ",
+          "meaning": "more"
+        }
+      ]
     },
     {
       "de": "ZEIT: Bleiben wir bei der ökonomischen Frage.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "bleiben",
+          "ipa": "blˈaɪbən",
+          "meaning": "to remain; to stay"
+        },
+        {
+          "word": "ökonomisch",
+          "ipa": "ˌøːkoːnˈoːmɪʃ",
+          "meaning": "economic"
+        }
+      ]
     },
     {
       "de": "Viele, die gerade so in der Mittelschicht angekommen sind, befürchten, dass ihnen das, was sie erreicht haben, wieder genommen werden könnte.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "nehmen",
+          "ipa": "nˈeːmən",
+          "meaning": "to take"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "gerade",
+          "ipa": "ɡərˈɑːdə",
+          "meaning": "just; right now"
+        },
+        {
+          "word": "wieder",
+          "ipa": "vˈiːdɜ",
+          "meaning": "again"
+        }
+      ]
     },
     {
       "de": "KI, Energiekrisen, Kriege – es gibt plötzlich Verlustangst.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        }
+      ]
     },
     {
       "de": "Das ist offensichtlich ein starker Treiber.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "stark",
+          "ipa": "ʃtˈaɾk",
+          "meaning": "strong"
+        }
+      ]
     },
     {
       "de": "Mau: Und in gewisser Weise ein Zukunftsverlust.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Das liberale Projekt ist nicht in der Lage, eine Zukunft zu versprechen, die besser aussieht als die Gegenwart.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Projekt",
+          "ipa": "pɾoːjˈɛkt",
+          "meaning": "project"
+        },
+        {
+          "word": "liberal",
+          "ipa": "lˌiːbeːrˈɑːl",
+          "meaning": "liberal"
+        }
+      ]
     },
     {
       "de": "Das Einzige, was noch versprochen werden kann, ist, Verschlimmbesserungen auszuschließen oder die Verluste zu minimieren.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        }
+      ]
     },
     {
       "de": "Das, was wir heute Reformen nennen, sind eigentlich immer Reparaturanstrengungen, damit das Ganze irgendwie weitergehen kann.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Ganze",
+          "ipa": "ɡˈantsə",
+          "meaning": "whole; entirety"
+        },
+        {
+          "word": "nennen",
+          "ipa": "nˈɛnən",
+          "meaning": "to name; to call"
+        },
+        {
+          "word": "eigentlich",
+          "ipa": "ˈaɪɡəntlɪç",
+          "meaning": "actually; really"
+        },
+        {
+          "word": "heute",
+          "ipa": "hˈɔøtə",
+          "meaning": "today"
+        },
+        {
+          "word": "immer",
+          "ipa": "ˈɪmɜ",
+          "meaning": "always"
+        }
+      ]
     },
     {
       "de": "Es ist nicht besonders euphorisierend, zu sagen:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        }
+      ]
     },
     {
       "de": "Unser politisches Projekt besteht darin, dieses Fahrzeug – das schon ein paar Dellen hat und so dahinstottert – irgendwie wieder auf den Bock zu heben und den ein oder anderen Reifen auszuwechseln, aber viel besser wird es wohl nicht werden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Projekt",
+          "ipa": "pɾoːjˈɛkt",
+          "meaning": "project"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        },
+        {
+          "word": "politisch",
+          "ipa": "poːlˈiːtɪʃ",
+          "meaning": "political"
+        },
+        {
+          "word": "schon",
+          "ipa": "ʃˈoːn",
+          "meaning": "already"
+        },
+        {
+          "word": "viel",
+          "ipa": "fˈiːl",
+          "meaning": "much; a lot"
+        },
+        {
+          "word": "wieder",
+          "ipa": "vˈiːdɜ",
+          "meaning": "again"
+        }
+      ]
     },
     {
       "de": "ZEIT: Wir sprachen vorhin bereits über die Jugend.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "sprechen",
+          "ipa": "ʃpɾˈɛçən",
+          "meaning": "to speak"
+        }
+      ]
     },
     {
       "de": "Wir hatten Ralph Hertwig, Direktor am Max-Planck-Institut für Bildungsforschung, in diesem Podcast zur Frage »Zerstört das Internet die Demokratie?« zu Gast.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Demokratie",
+          "ipa": "dˌeːmoːkɾatˈiː",
+          "meaning": "democracy"
+        },
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        }
+      ]
     },
     {
       "de": "Wir sprachen darüber, welchen Beitrag das Netz bei Polarisierungen und gewissen Trends, die wir gerade sehen, leistet.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Trend",
+          "ipa": "tɾˈɛnt",
+          "meaning": "trend"
+        },
+        {
+          "word": "sehen",
+          "ipa": "zˈeːən",
+          "meaning": "to see"
+        },
+        {
+          "word": "sprechen",
+          "ipa": "ʃpɾˈɛçən",
+          "meaning": "to speak"
+        },
+        {
+          "word": "gerade",
+          "ipa": "ɡərˈɑːdə",
+          "meaning": "just; right now"
+        }
+      ]
     },
     {
       "de": "Mau: Ja, das kommt noch dazu.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "kommen",
+          "ipa": "kˈɔmən",
+          "meaning": "to come"
+        },
+        {
+          "word": "dazu",
+          "ipa": "dɑːtsˈuː",
+          "meaning": "in addition; for that"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        }
+      ]
     },
     {
       "de": "Einerseits schreitet die kulturelle Liberalisierung nicht linear fort.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "kulturell",
+          "ipa": "kˌʊltuːrˈɛl",
+          "meaning": "cultural"
+        }
+      ]
     },
     {
       "de": "Wir haben natürlich auch Belastungen der jungen Generation, Corona ist nur ein Aspekt, KI und zukünftige Arbeitsmärkte sind andere.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Generation",
+          "ipa": "ɡˌɛneːratsjˈoːn",
+          "meaning": "generation"
+        },
+        {
+          "word": "jung",
+          "ipa": "jˈʊŋ",
+          "meaning": "young"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "natürlich",
+          "ipa": "nɑːtˈyːɾlɪç",
+          "meaning": "naturally; of course"
+        }
+      ]
     },
     {
       "de": "Bei Einstellungen zur Migration haben die Älteren früher mit Migration gefremdelt, für die Jüngeren war das normal.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Einstellung",
+          "ipa": "ˈaɪnʃtˌɛlʊŋ",
+          "meaning": "attitude; view"
+        },
+        {
+          "word": "Migration",
+          "ipa": "mˌɪɡɾatsjˈoːn",
+          "meaning": "migration"
+        }
+      ]
     },
     {
       "de": "Heute sieht man bei den Jüngeren etwas mehr Migrationsskepsis.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "sehen",
+          "ipa": "zˈeːən",
+          "meaning": "to see"
+        },
+        {
+          "word": "heute",
+          "ipa": "hˈɔøtə",
+          "meaning": "today"
+        }
+      ]
     },
     {
       "de": "Das ist ein neuer Trend.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Trend",
+          "ipa": "tɾˈɛnt",
+          "meaning": "trend"
+        }
+      ]
     },
     {
       "de": "Auch in anderen Bereichen sieht man kein Fortschreiben vergangener Trends.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Trend",
+          "ipa": "tɾˈɛnt",
+          "meaning": "trend"
+        },
+        {
+          "word": "sehen",
+          "ipa": "zˈeːən",
+          "meaning": "to see"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Von den jungen Männern sagen viele:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mann",
+          "ipa": "mˈan",
+          "meaning": "man"
+        },
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "jung",
+          "ipa": "jˈʊŋ",
+          "meaning": "young"
+        }
+      ]
     },
     {
       "de": "Ja, Männer und Frauen sollen gleichgestellt werden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frau",
+          "ipa": "frˈaʊ",
+          "meaning": "woman"
+        },
+        {
+          "word": "Mann",
+          "ipa": "mˈan",
+          "meaning": "man"
+        },
+        {
+          "word": "sollen",
+          "ipa": "zˈɔlən",
+          "meaning": "should; to be supposed to"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Auch bei bestimmten Männlichkeitsvorstellungen, zum Beispiel dass Männer in der Öffentlichkeit weinen oder auch mal das Kind füttern sollen, sieht man emanzipative Trends.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Beispiel",
+          "ipa": "bˈaɪʃpiːl",
+          "meaning": "example"
+        },
+        {
+          "word": "Kind",
+          "ipa": "kˈɪnt",
+          "meaning": "child"
+        },
+        {
+          "word": "Mann",
+          "ipa": "mˈan",
+          "meaning": "man"
+        },
+        {
+          "word": "Trend",
+          "ipa": "tɾˈɛnt",
+          "meaning": "trend"
+        },
+        {
+          "word": "sehen",
+          "ipa": "zˈeːən",
+          "meaning": "to see"
+        },
+        {
+          "word": "sollen",
+          "ipa": "zˈɔlən",
+          "meaning": "should; to be supposed to"
+        },
+        {
+          "word": "bestimmt",
+          "ipa": "bəʃtˈɪmt",
+          "meaning": "certain; specific"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Trotzdem würden viele junge Männer sagen:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mann",
+          "ipa": "mˈan",
+          "meaning": "man"
+        },
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "jung",
+          "ipa": "jˈʊŋ",
+          "meaning": "young"
+        },
+        {
+          "word": "trotzdem",
+          "ipa": "tɾˈɔtsdeːm",
+          "meaning": "nevertheless; despite that"
+        }
+      ]
     },
     {
       "de": "Weitere Maßnahmen der Gleichstellung von Männern und Frauen brauchen wir nicht.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frau",
+          "ipa": "frˈaʊ",
+          "meaning": "woman"
+        },
+        {
+          "word": "Mann",
+          "ipa": "mˈan",
+          "meaning": "man"
+        }
+      ]
     },
     {
       "de": "Die Frauen sehen das etwas anders.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frau",
+          "ipa": "frˈaʊ",
+          "meaning": "woman"
+        },
+        {
+          "word": "sehen",
+          "ipa": "zˈeːən",
+          "meaning": "to see"
+        }
+      ]
     },
     {
       "de": "Wir sehen in den Jugendstudien – ich habe es vorhin Regrounding genannt –, dass es unter Bedingungen von großer Unsicherheit, ökonomischer Instabilität und nicht sicher erwartbaren zukünftigen Entwicklungen eine Tendenz gibt, bestimmte konventionelle Werte – Sicherheit, Heimat, Geborgenheit, Gemeinschaft – wieder stärker zu betonen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Entwicklung",
+          "ipa": "ɛntvˈɪklʊŋ",
+          "meaning": "development"
+        },
+        {
+          "word": "Wert",
+          "ipa": "vˈɛɾt",
+          "meaning": "value"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "nennen",
+          "ipa": "nˈɛnən",
+          "meaning": "to name; to call"
+        },
+        {
+          "word": "sehen",
+          "ipa": "zˈeːən",
+          "meaning": "to see"
+        },
+        {
+          "word": "bestimmt",
+          "ipa": "bəʃtˈɪmt",
+          "meaning": "certain; specific"
+        },
+        {
+          "word": "groß",
+          "ipa": "ɡɾˈoːs",
+          "meaning": "large; big"
+        },
+        {
+          "word": "ökonomisch",
+          "ipa": "ˌøːkoːnˈoːmɪʃ",
+          "meaning": "economic"
+        },
+        {
+          "word": "stark",
+          "ipa": "ʃtˈaɾk",
+          "meaning": "strongly"
+        },
+        {
+          "word": "wieder",
+          "ipa": "vˈiːdɜ",
+          "meaning": "again"
+        }
+      ]
     },
     {
       "de": "»Eine gendergerechte Sprache zum Beispiel ist ein totaler Aufreger«",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Beispiel",
+          "ipa": "bˈaɪʃpiːl",
+          "meaning": "example"
+        },
+        {
+          "word": "total",
+          "ipa": "toːtˈɑːl",
+          "meaning": "total; complete"
+        }
+      ]
     },
     {
       "de": "ZEIT: Studien zeigen, dass gerade Menschen, die am wenigsten mit Migration in Berührung kommen, sie am kritischsten sehen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "Migration",
+          "ipa": "mˌɪɡɾatsjˈoːn",
+          "meaning": "migration"
+        },
+        {
+          "word": "Studie",
+          "ipa": "ʃtˈuːdɪə",
+          "meaning": "study; research paper"
+        },
+        {
+          "word": "kommen",
+          "ipa": "kˈɔmən",
+          "meaning": "to come"
+        },
+        {
+          "word": "sehen",
+          "ipa": "zˈeːən",
+          "meaning": "to see"
+        },
+        {
+          "word": "zeigen",
+          "ipa": "tsˈaɪɡən",
+          "meaning": "to show"
+        },
+        {
+          "word": "gerade",
+          "ipa": "ɡərˈɑːdə",
+          "meaning": "just; right now"
+        }
+      ]
     },
     {
       "de": "Was passiert da?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "passieren",
+          "ipa": "pasˈiːrən",
+          "meaning": "to happen"
+        }
+      ]
     },
     {
       "de": "Mau: In der Forschung sieht man eine sogenannte Akkommodation:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "sehen",
+          "ipa": "zˈeːən",
+          "meaning": "to see"
+        },
+        {
+          "word": "sogenannter",
+          "ipa": "zˈoːɡənˌantɜ",
+          "meaning": "so-called"
+        }
+      ]
     },
     {
       "de": "Leute machen Erfahrungen mit etwas und gewöhnen sich daran, die Toleranz wächst und Vorurteile werden abgebaut.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Erfahrung",
+          "ipa": "ɛɾfˈɑːrʊŋ",
+          "meaning": "experience"
+        },
+        {
+          "word": "Leute",
+          "ipa": "lˈɔøtə",
+          "meaning": "people"
+        },
+        {
+          "word": "machen",
+          "ipa": "mˈaxən",
+          "meaning": "to make; to do"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Die alte Bundesrepublik hat seit 1955 Migrationserfahrung.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Ostdeutschland hatte auch Gastarbeiter beziehungsweise sogenannte Vertragsarbeiter, aber sie waren häufig kaserniert, es sollte wenig Kontakt geben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "sollen",
+          "ipa": "zˈɔlən",
+          "meaning": "should; to be supposed to"
+        },
+        {
+          "word": "sogenannter",
+          "ipa": "zˈoːɡənˌantɜ",
+          "meaning": "so-called"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Da ist die lebensweltliche Erfahrung mit kultureller Diversität geringer.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Erfahrung",
+          "ipa": "ɛɾfˈɑːrʊŋ",
+          "meaning": "experience"
+        },
+        {
+          "word": "kulturell",
+          "ipa": "kˌʊltuːrˈɛl",
+          "meaning": "cultural"
+        }
+      ]
     },
     {
       "de": "Viele Leute dort sagen: Wir wollen nicht werden wie Neukölln oder Duisburg.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Leute",
+          "ipa": "lˈɔøtə",
+          "meaning": "people"
+        },
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Das ist keine reale Erfahrung, sondern eine Projektion einer zukünftigen Entwicklung.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Entwicklung",
+          "ipa": "ɛntvˈɪklʊŋ",
+          "meaning": "development"
+        },
+        {
+          "word": "Erfahrung",
+          "ipa": "ɛɾfˈɑːrʊŋ",
+          "meaning": "experience"
+        }
+      ]
     },
     {
       "de": "Zugleich gibt es Orte mit starken Veränderungen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Veränderung",
+          "ipa": "fɛɾˈɛndərˌʊŋ",
+          "meaning": "change"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "stark",
+          "ipa": "ʃtˈaɾk",
+          "meaning": "strong"
+        }
+      ]
     },
     {
       "de": "Kleinere Städte in Thüringen wie Gera oder Suhl haben Bevölkerungsschwund, sie überaltern und haben einen Männerüberschuss.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Dann kommen weitere junge migrantische Männer dazu – in den jüngeren männlichen Kohorten gibt es teilweise einen Migrationsanteil von 35 Prozent.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mann",
+          "ipa": "mˈan",
+          "meaning": "man"
+        },
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "kommen",
+          "ipa": "kˈɔmən",
+          "meaning": "to come"
+        },
+        {
+          "word": "jung",
+          "ipa": "jˈʊŋ",
+          "meaning": "young"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        },
+        {
+          "word": "dazu",
+          "ipa": "dɑːtsˈuː",
+          "meaning": "in addition; for that"
+        }
+      ]
     },
     {
       "de": "Darauf reagieren die Leute mit bestimmten Fremdheitserfahrungen, empfinden Diversitätsstress.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Leute",
+          "ipa": "lˈɔøtə",
+          "meaning": "people"
+        },
+        {
+          "word": "bestimmt",
+          "ipa": "bəʃtˈɪmt",
+          "meaning": "certain; specific"
+        }
+      ]
     },
     {
       "de": "Und es gibt auch reale Probleme.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Das muss man ernst nehmen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "müssen",
+          "ipa": "mˈʏsən",
+          "meaning": "to have to; must"
+        },
+        {
+          "word": "nehmen",
+          "ipa": "nˈeːmən",
+          "meaning": "to take"
+        }
+      ]
     },
     {
       "de": "Fast alle Gesellschaften können leichter umgehen mit Hinzukommenden, die als kulturell ähnlich wahrgenommen werden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Das kann sich im Alltag verändern, wenn Leute praktisch andere Erfahrungen machen und merken, dass sich diese Menschen auch ganz normal in die lokale Gemeinschaft einbringen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Erfahrung",
+          "ipa": "ɛɾfˈɑːrʊŋ",
+          "meaning": "experience"
+        },
+        {
+          "word": "Leute",
+          "ipa": "lˈɔøtə",
+          "meaning": "people"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "machen",
+          "ipa": "mˈaxən",
+          "meaning": "to make; to do"
+        },
+        {
+          "word": "verändern",
+          "ipa": "fɛɾˈɛndɜn",
+          "meaning": "to change; to alter"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "ganz",
+          "ipa": "ɡˈants",
+          "meaning": "quite; entirely"
+        }
+      ]
     },
     {
       "de": "ZEIT: Heißt das, die globale Erfahrung mit Migration ist überwiegend nicht so gut und das könnte zu einer Polarisierung beigetragen haben?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Erfahrung",
+          "ipa": "ɛɾfˈɑːrʊŋ",
+          "meaning": "experience"
+        },
+        {
+          "word": "Migration",
+          "ipa": "mˌɪɡɾatsjˈoːn",
+          "meaning": "migration"
+        }
+      ]
     },
     {
       "de": "Mau: Das ist schwer zu beantworten.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Es gibt zwei Effekte.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        }
+      ]
     },
     {
       "de": "Einerseits gibt es Migration und Veränderungen in lokalen Gesellschaften, die dann Gewöhnung nach sich ziehen können.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        },
+        {
+          "word": "Migration",
+          "ipa": "mˌɪɡɾatsjˈoːn",
+          "meaning": "migration"
+        },
+        {
+          "word": "Veränderung",
+          "ipa": "fɛɾˈɛndərˌʊŋ",
+          "meaning": "change"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "Zum anderen gibt es einen Diskurs über Migration, der zum Teil völlig entkoppelt davon ist.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Migration",
+          "ipa": "mˌɪɡɾatsjˈoːn",
+          "meaning": "migration"
+        },
+        {
+          "word": "Teil",
+          "ipa": "tˈaɪl",
+          "meaning": "part"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        }
+      ]
     },
     {
       "de": "Die Zahlen bei Flucht- und Asylmigration sind stark gesunken, dennoch hält der Diskurs an.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "halten",
+          "ipa": "hˈaltən",
+          "meaning": "to hold; to consider"
+        },
+        {
+          "word": "stark",
+          "ipa": "ʃtˈaɾk",
+          "meaning": "strongly"
+        }
+      ]
     },
     {
       "de": "Das sind häufig Ersatzdiskurse, an denen politische Akteure ein spezifisches Interesse haben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Akteur",
+          "ipa": "aktˈøːɾ",
+          "meaning": "actor; participant"
+        },
+        {
+          "word": "politisch",
+          "ipa": "poːlˈiːtɪʃ",
+          "meaning": "political"
+        }
+      ]
     },
     {
       "de": "Es gibt aber auch eine Veralltäglichung von Migration, die unter dem Radar läuft.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Migration",
+          "ipa": "mˌɪɡɾatsjˈoːn",
+          "meaning": "migration"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "aber",
+          "ipa": "ˈɑːbɜ",
+          "meaning": "however; but"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Nachrichtenwert hat immer nur das, wo es Konflikte gibt, dabei gibt es im Alltag auch eine große Normalität.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Konflikt",
+          "ipa": "kɔnflˈɪkt",
+          "meaning": "conflict"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "groß",
+          "ipa": "ɡɾˈoːs",
+          "meaning": "large; big"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "dabei",
+          "ipa": "dɑːbˈaɪ",
+          "meaning": "at the same time; in the process"
+        },
+        {
+          "word": "immer",
+          "ipa": "ˈɪmɜ",
+          "meaning": "always"
+        }
+      ]
     },
     {
       "de": "Wenn wir in unseren Umfragen fragen, ob die Leute für oder gegen Migration sind, gibt es eine bedingte Integrationsbereitschaft.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Leute",
+          "ipa": "lˈɔøtə",
+          "meaning": "people"
+        },
+        {
+          "word": "Migration",
+          "ipa": "mˌɪɡɾatsjˈoːn",
+          "meaning": "migration"
+        },
+        {
+          "word": "Umfrage",
+          "ipa": "ˈʊmfrˌɑːɡə",
+          "meaning": "survey; poll"
+        },
+        {
+          "word": "fragen",
+          "ipa": "frˈɑːɡən",
+          "meaning": "to ask"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        }
+      ]
     },
     {
       "de": "Die Mehrheit der Bevölkerung sagt: Wenn Menschen hierherkommen, sich an die Spielregeln halten und arbeitsam sind und wenn auch der Staat die Integration bewerkstelligen kann – in Bildung und im Arbeitsmarkt –, dann ist das völlig in Ordnung.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Bevölkerung",
+          "ipa": "bəfˈœlkərˌʊŋ",
+          "meaning": "population"
+        },
+        {
+          "word": "Mehrheit",
+          "ipa": "mˈeːɾhaɪt",
+          "meaning": "majority"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "Staat",
+          "ipa": "ʃtˈɑːt",
+          "meaning": "state"
+        },
+        {
+          "word": "halten",
+          "ipa": "hˈaltən",
+          "meaning": "to hold; to consider"
+        },
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "Und dann gibt es natürlich immer 15 bis 20 Prozent von Leuten, die gruppenbezogene Menschenfeindlichkeit aufweisen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Leute",
+          "ipa": "lˈɔøtə",
+          "meaning": "people"
+        },
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        },
+        {
+          "word": "immer",
+          "ipa": "ˈɪmɜ",
+          "meaning": "always"
+        },
+        {
+          "word": "natürlich",
+          "ipa": "nɑːtˈyːɾlɪç",
+          "meaning": "naturally; of course"
+        }
+      ]
     },
     {
       "de": "Das ist seit den Achtzigerjahren eine stabile Gruppe.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "ZEIT: Was hat sich heute geändert?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "heute",
+          "ipa": "hˈɔøtə",
+          "meaning": "today"
+        }
+      ]
     },
     {
       "de": "Mau: Früher waren Leute mit so einer Meinung – gegen Migration zum Beispiel – im Ortsverband der SPD genauso präsent wie im Ortsverband der CDU.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Beispiel",
+          "ipa": "bˈaɪʃpiːl",
+          "meaning": "example"
+        },
+        {
+          "word": "Leute",
+          "ipa": "lˈɔøtə",
+          "meaning": "people"
+        },
+        {
+          "word": "Meinung",
+          "ipa": "mˈaɪnʊŋ",
+          "meaning": "opinion"
+        },
+        {
+          "word": "Migration",
+          "ipa": "mˌɪɡɾatsjˈoːn",
+          "meaning": "migration"
+        }
+      ]
     },
     {
       "de": "Bei der SPD sind sie über die sozialpolitischen Fragen hineingekommen, und die migrationspolitischen Fragen sind abgedimmt worden, bei der CDU über andere Themen wie Marktwirtschaft oder das Familienbild.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "Thema",
+          "ipa": "tˈeːmɑː",
+          "meaning": "topic"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        }
+      ]
     },
     {
       "de": "Das Einstellungsprofil hat sich gar nicht fundamental verändert.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "verändern",
+          "ipa": "fɛɾˈɛndɜn",
+          "meaning": "to change; to alter"
+        }
+      ]
     },
     {
       "de": "Aber die Rolle, die diese Migrationseinstellung für die Wahlentscheidung spielt, hat sich verändert.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "verändern",
+          "ipa": "fɛɾˈɛndɜn",
+          "meaning": "to change; to alter"
+        }
+      ]
     },
     {
       "de": "Es gibt jetzt für diese Positionen eine parlamentarische Adresse.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Position",
+          "ipa": "pˌoːziːtsjˈoːn",
+          "meaning": "position; stance"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "jetzt",
+          "ipa": "jˈɛtst",
+          "meaning": "now"
+        }
+      ]
     },
     {
       "de": "Mit der Schwäche der SPD und der anderen Volksparteien wandern die Leute mit dieser migrationspolitischen Auffassung genau dorthin.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Leute",
+          "ipa": "lˈɔøtə",
+          "meaning": "people"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        },
+        {
+          "word": "genau",
+          "ipa": "ɡənˈaʊ",
+          "meaning": "exactly"
+        }
+      ]
     },
     {
       "de": "Wer gegen Migration ist und sich »überfremdet« fühlt, wählt die AfD.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Migration",
+          "ipa": "mˌɪɡɾatsjˈoːn",
+          "meaning": "migration"
+        },
+        {
+          "word": "wählen",
+          "ipa": "vˈɛːlən",
+          "meaning": "to choose; to vote"
+        }
+      ]
     },
     {
       "de": "ZEIT: Und jetzt gibt es diese Polarisationsunternehmer, die sich diese Themen herauspicken und sich zunutze machen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Thema",
+          "ipa": "tˈeːmɑː",
+          "meaning": "topic"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "machen",
+          "ipa": "mˈaxən",
+          "meaning": "to make; to do"
+        },
+        {
+          "word": "jetzt",
+          "ipa": "jˈɛtst",
+          "meaning": "now"
+        }
+      ]
     },
     {
       "de": "Mau: Genau.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "genau",
+          "ipa": "ɡənˈaʊ",
+          "meaning": "exactly"
+        }
+      ]
     },
     {
       "de": "In Amerika spricht man von wedge politics – ein Keil, der in die Gesellschaft getrieben wird.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        },
+        {
+          "word": "sprechen",
+          "ipa": "ʃpɾˈɛçən",
+          "meaning": "to speak"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Wir haben in unserem Buch Triggerpunkte untersucht, wo Leute an die Decke gehen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Buch",
+          "ipa": "bˈuːx",
+          "meaning": "book"
+        },
+        {
+          "word": "Leute",
+          "ipa": "lˈɔøtə",
+          "meaning": "people"
+        },
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        }
+      ]
     },
     {
       "de": "Die Situation, als die Volksbühne in Berlin den Swimmingpool eröffnete und ein paar Stunden für nicht weiße Kinder reservierte, woraufhin in den sozialen Medien alles übergekocht ist, war im Prinzip ein Playbook nach unserem Buch.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Buch",
+          "ipa": "bˈuːx",
+          "meaning": "book"
+        },
+        {
+          "word": "Kind",
+          "ipa": "kˈɪnt",
+          "meaning": "child"
+        }
+      ]
     },
     {
       "de": "In einem Beispiel haben wir Überschriften von Zeitungen auf den Tisch gelegt und Leute in sogenannten Fokusgruppen sollten die 30 heraussuchen, über die sie sich am meisten aufregen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Beispiel",
+          "ipa": "bˈaɪʃpiːl",
+          "meaning": "example"
+        },
+        {
+          "word": "Leute",
+          "ipa": "lˈɔøtə",
+          "meaning": "people"
+        },
+        {
+          "word": "sollen",
+          "ipa": "zˈɔlən",
+          "meaning": "should; to be supposed to"
+        },
+        {
+          "word": "sogenannter",
+          "ipa": "zˈoːɡənˌantɜ",
+          "meaning": "so-called"
+        }
+      ]
     },
     {
       "de": "Eine Überschrift hieß »",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "heißen",
+          "ipa": "hˈaɪsən",
+          "meaning": "to be called; to mean"
+        }
+      ]
     },
     {
       "de": "Schwimmzeiten für Transpersonen in Berliner Schwimmbädern« mit der Forderung: Freitagnachmittag, zwei Stunden nur für trans Personen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Person",
+          "ipa": "pɛɾzˈoːn",
+          "meaning": "person"
+        }
+      ]
     },
     {
       "de": "Man könnte sagen: Alle Leute, die das gezogen haben, sind notorisch transphob.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Leute",
+          "ipa": "lˈɔøtə",
+          "meaning": "people"
+        },
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        }
+      ]
     },
     {
       "de": "Da ist vielleicht auch ein Element dabei, aber vor allem haben sie eine Vorstellung der Überprivilegierung einer Minderheitengruppe.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "dabei",
+          "ipa": "dɑːbˈaɪ",
+          "meaning": "at the same time; in the process"
+        },
+        {
+          "word": "vielleicht",
+          "ipa": "fɪlˈaɪçt",
+          "meaning": "perhaps; maybe"
+        }
+      ]
     },
     {
       "de": "Sie haben gesehen:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "sehen",
+          "ipa": "zˈeːən",
+          "meaning": "to see"
+        }
+      ]
     },
     {
       "de": "Die Berliner Schwimmbäder sind ununterbrochen voll.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Und jetzt sollen Freitagnachmittag zwei trans Personen ruhig ihre Bahnen ziehen können.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Person",
+          "ipa": "pɛɾzˈoːn",
+          "meaning": "person"
+        },
+        {
+          "word": "sollen",
+          "ipa": "zˈɔlən",
+          "meaning": "should; to be supposed to"
+        },
+        {
+          "word": "jetzt",
+          "ipa": "jˈɛtst",
+          "meaning": "now"
+        }
+      ]
     },
     {
       "de": "Es geht dabei nicht um einen Wettbewerb oder um Ressourcen, sondern darum, dass es ein Extra für eine Gruppe gibt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        },
+        {
+          "word": "dabei",
+          "ipa": "dɑːbˈaɪ",
+          "meaning": "at the same time; in the process"
+        }
+      ]
     },
     {
       "de": "Die AfD versucht, solche spalterischen und emotionalisierbaren Themen zu finden – eine Art politischer Wegelagerei.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Thema",
+          "ipa": "tˈeːmɑː",
+          "meaning": "topic"
+        },
+        {
+          "word": "finden",
+          "ipa": "fˈɪndən",
+          "meaning": "to find"
+        },
+        {
+          "word": "politisch",
+          "ipa": "poːlˈiːtɪʃ",
+          "meaning": "political"
+        }
+      ]
     },
     {
       "de": "Sehr viel politische Energie fließt in solche marginalen Themen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Thema",
+          "ipa": "tˈeːmɑː",
+          "meaning": "topic"
+        },
+        {
+          "word": "politisch",
+          "ipa": "poːlˈiːtɪʃ",
+          "meaning": "political"
+        },
+        {
+          "word": "sehr",
+          "ipa": "zˈeːɾ",
+          "meaning": "very"
+        },
+        {
+          "word": "viel",
+          "ipa": "fˈiːl",
+          "meaning": "much; a lot"
+        }
+      ]
     },
     {
       "de": "ZEIT: Ihre Grundthese ist also:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        }
+      ]
     },
     {
       "de": "Die Debatten um solche Extremthemen bilden nicht das wahre Bild der liberalen Gesellschaft ab.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        },
+        {
+          "word": "liberal",
+          "ipa": "lˌiːbeːrˈɑːl",
+          "meaning": "liberal"
+        }
+      ]
     },
     {
       "de": "Mau: Ja, sicher werden mir da Leute widersprechen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Leute",
+          "ipa": "lˈɔøtə",
+          "meaning": "people"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Aber man muss sich zurückversetzen in die Neunziger- oder Achtzigerjahre.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "müssen",
+          "ipa": "mˈʏsən",
+          "meaning": "to have to; must"
+        }
+      ]
     },
     {
       "de": "Einstellungen zur Homosexualität wurden noch Anfang der Neunziger im Zusammenhang mit sogenanntem deviantem Verhalten abgefragt – zusammen mit Autoklau und Ladendiebstahl.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Einstellung",
+          "ipa": "ˈaɪnʃtˌɛlʊŋ",
+          "meaning": "attitude; view"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        }
+      ]
     },
     {
       "de": "Da wurde gefragt:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "fragen",
+          "ipa": "frˈɑːɡən",
+          "meaning": "to ask"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Ist Homosexualität eine Krankheit?",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Heute unvorstellbar.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "heute",
+          "ipa": "hˈɔøtə",
+          "meaning": "today"
+        }
+      ]
     },
     {
       "de": "80, 90 Prozent der Leute heute sagen: Schwule, Lesben und trans Personen sollen gleichgestellt und nicht diskriminiert werden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Leute",
+          "ipa": "lˈɔøtə",
+          "meaning": "people"
+        },
+        {
+          "word": "Person",
+          "ipa": "pɛɾzˈoːn",
+          "meaning": "person"
+        },
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        },
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "sollen",
+          "ipa": "zˈɔlən",
+          "meaning": "should; to be supposed to"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "heute",
+          "ipa": "hˈɔøtə",
+          "meaning": "today"
+        }
+      ]
     },
     {
       "de": "Aber wenn irgendwo eine Regenbogenfahne weht, gehen manche trotzdem auf die Barrikaden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        },
+        {
+          "word": "trotzdem",
+          "ipa": "tɾˈɔtsdeːm",
+          "meaning": "nevertheless; despite that"
+        }
+      ]
     },
     {
       "de": "Das erklärt auch, warum die AfD eine lesbische Führungsfigur verkraften kann:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Im Privaten darf jeder nach seiner Fasson glücklich werden, aber man darf das Private nicht auf eine bestimmte Art politisieren.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "bestimmt",
+          "ipa": "bəʃtˈɪmt",
+          "meaning": "certain; specific"
+        }
+      ]
     },
     {
       "de": "Über die Hälfte der Bevölkerung Anfang der Achtzigerjahre sagte, sie könne einen schwulen Kollegen nicht an ihrem Arbeitsplatz akzeptieren.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Bevölkerung",
+          "ipa": "bəfˈœlkərˌʊŋ",
+          "meaning": "population"
+        },
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        }
+      ]
     },
     {
       "de": "Heute finden Sie kaum noch Leute, die damit ein Problem haben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Leute",
+          "ipa": "lˈɔøtə",
+          "meaning": "people"
+        },
+        {
+          "word": "finden",
+          "ipa": "fˈɪndən",
+          "meaning": "to find"
+        },
+        {
+          "word": "heute",
+          "ipa": "hˈɔøtə",
+          "meaning": "today"
+        },
+        {
+          "word": "kaum",
+          "ipa": "kˈaʊm",
+          "meaning": "hardly; scarcely"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        }
+      ]
     },
     {
       "de": "Es gibt Angriffe auf CSDs – die sind problematisch.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        }
+      ]
     },
     {
       "de": "Aber das sind Kämpfe an einer sich verschiebenden Front der Liberalisierung.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Die Angriffe auf CSDs finden keinen breiten gesellschaftlichen Applaus.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "finden",
+          "ipa": "fˈɪndən",
+          "meaning": "to find"
+        }
+      ]
     },
     {
       "de": "Das halten die allermeisten Leute für entsetzlich.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Leute",
+          "ipa": "lˈɔøtə",
+          "meaning": "people"
+        },
+        {
+          "word": "halten",
+          "ipa": "hˈaltən",
+          "meaning": "to hold; to consider"
+        }
+      ]
     },
     {
       "de": "ZEIT: War die ganze Identitätspolitik ein Fehler?",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Mau: Das ist eine normative Frage, die ich wissenschaftlich nicht beantworten kann.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        }
+      ]
     },
     {
       "de": "Jede dieser Entwicklungen, ob Frauenwahlrecht oder Abschaffung der Sklaverei, ist immer mit enormen Kämpfen und gesellschaftlichen Schmerzen verbunden gewesen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Entwicklung",
+          "ipa": "ɛntvˈɪklʊŋ",
+          "meaning": "development"
+        },
+        {
+          "word": "immer",
+          "ipa": "ˈɪmɜ",
+          "meaning": "always"
+        }
+      ]
     },
     {
       "de": "Dass es Widerstände dagegen gibt, ist nicht überraschend.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        }
+      ]
     },
     {
       "de": "Natürlich gibt es auch im Wokismus und in der Identitätspolitik Dinge, die man nur persiflieren kann und die auch ich für lächerlich und absurd halte, aber das ist meine persönliche Meinung, keine wissenschaftliche Position.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Meinung",
+          "ipa": "mˈaɪnʊŋ",
+          "meaning": "opinion"
+        },
+        {
+          "word": "Position",
+          "ipa": "pˌoːziːtsjˈoːn",
+          "meaning": "position; stance"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "halten",
+          "ipa": "hˈaltən",
+          "meaning": "to hold; to consider"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "natürlich",
+          "ipa": "nɑːtˈyːɾlɪç",
+          "meaning": "naturally; of course"
+        }
+      ]
     },
     {
       "de": "Es hat sich in Teilen der Bevölkerung die Meinung etabliert:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Bevölkerung",
+          "ipa": "bəfˈœlkərˌʊŋ",
+          "meaning": "population"
+        },
+        {
+          "word": "Meinung",
+          "ipa": "mˈaɪnʊŋ",
+          "meaning": "opinion"
+        },
+        {
+          "word": "Teil",
+          "ipa": "tˈaɪl",
+          "meaning": "part"
+        }
+      ]
     },
     {
       "de": "Wir haben doch schon viel erreicht, und jetzt kommen diese ganzen Minderheitengruppen, und jeder meldet seinen Anspruch an.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "kommen",
+          "ipa": "kˈɔmən",
+          "meaning": "to come"
+        },
+        {
+          "word": "jetzt",
+          "ipa": "jˈɛtst",
+          "meaning": "now"
+        },
+        {
+          "word": "schon",
+          "ipa": "ʃˈoːn",
+          "meaning": "already"
+        }
+      ]
     },
     {
       "de": "Das wird als Anspruchsinflation erlebt, ein Teil der Bevölkerung versteht diese Diskurse gar nicht mehr, kommt nicht hinterher.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Bevölkerung",
+          "ipa": "bəfˈœlkərˌʊŋ",
+          "meaning": "population"
+        },
+        {
+          "word": "Teil",
+          "ipa": "tˈaɪl",
+          "meaning": "part"
+        },
+        {
+          "word": "kommen",
+          "ipa": "kˈɔmən",
+          "meaning": "to come"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "mehr",
+          "ipa": "mˈeːɾ",
+          "meaning": "more"
+        }
+      ]
     },
     {
       "de": "Wir könnten in einem Fragebogen niemals nach queeren Lebensmodellen fragen, weil 50 Prozent der Leute gar nicht weiß, was das ist.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Leute",
+          "ipa": "lˈɔøtə",
+          "meaning": "people"
+        },
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        },
+        {
+          "word": "fragen",
+          "ipa": "frˈɑːɡən",
+          "meaning": "to ask"
+        }
+      ]
     },
     {
       "de": "Durch die starke Veränderungsdynamik gibt es Teile der Bevölkerung, die das nicht in derselben Weise nachvollzogen haben, wie die Speerspitzen der Identitätspolitik.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Bevölkerung",
+          "ipa": "bəfˈœlkərˌʊŋ",
+          "meaning": "population"
+        },
+        {
+          "word": "Teil",
+          "ipa": "tˈaɪl",
+          "meaning": "part"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "stark",
+          "ipa": "ʃtˈaɾk",
+          "meaning": "strong"
+        }
+      ]
     },
     {
       "de": "Da benötigt es Vermittlung.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Diejenigen, die sich progressiv für gesellschaftliche Veränderungen einsetzen, müssen sich überlegen, wie man die anderen mitnehmen kann und verständlich bleibt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Veränderung",
+          "ipa": "fɛɾˈɛndərˌʊŋ",
+          "meaning": "change"
+        },
+        {
+          "word": "bleiben",
+          "ipa": "blˈaɪbən",
+          "meaning": "to remain; to stay"
+        },
+        {
+          "word": "müssen",
+          "ipa": "mˈʏsən",
+          "meaning": "to have to; must"
+        }
+      ]
     },
     {
       "de": "Eine gendergerechte Sprache zum Beispiel ist ein totaler Aufreger.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Beispiel",
+          "ipa": "bˈaɪʃpiːl",
+          "meaning": "example"
+        },
+        {
+          "word": "total",
+          "ipa": "toːtˈɑːl",
+          "meaning": "total; complete"
+        }
+      ]
     },
     {
       "de": "Das lehnen 60 Prozent der Leute ab.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Leute",
+          "ipa": "lˈɔøtə",
+          "meaning": "people"
+        },
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        }
+      ]
     },
     {
       "de": "Diese Problematiken der Vermittlung hat man nicht wirklich gut durchdacht, denn Sprache ist ja stark habitualisiert und etwas sehr Persönliches.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "sehr",
+          "ipa": "zˈeːɾ",
+          "meaning": "very"
+        },
+        {
+          "word": "stark",
+          "ipa": "ʃtˈaɾk",
+          "meaning": "strongly"
+        }
+      ]
     },
     {
       "de": "ZEIT: Sie haben sich mal intensiver mit Grenzen beschäftigt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Grenze",
+          "ipa": "ɡɾˈɛntsə",
+          "meaning": "border; limit"
+        }
+      ]
     },
     {
       "de": "Die Zahlen zeigen:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "zeigen",
+          "ipa": "tsˈaɪɡən",
+          "meaning": "to show"
+        }
+      ]
     },
     {
       "de": "Die Grenzen werden wieder weniger durchlässig.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Grenze",
+          "ipa": "ɡɾˈɛntsə",
+          "meaning": "border; limit"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "wieder",
+          "ipa": "vˈiːdɜ",
+          "meaning": "again"
+        }
+      ]
     },
     {
       "de": "Was ist da passiert?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "passieren",
+          "ipa": "pasˈiːrən",
+          "meaning": "to happen"
+        }
+      ]
     },
     {
       "de": "Mau: Wir hatten eine Globalisierungseuphorie.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Das Versprechen war: Wir leben in einer flachen Welt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Welt",
+          "ipa": "vˈɛlt",
+          "meaning": "world"
+        },
+        {
+          "word": "leben",
+          "ipa": "lˈeːbən",
+          "meaning": "to live"
+        }
+      ]
     },
     {
       "de": "Jeder kann überall hin.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "»Die staatliche Handlungsfähigkeit ist ein wichtiges Thema«",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Thema",
+          "ipa": "tˈeːmɑː",
+          "meaning": "topic"
+        },
+        {
+          "word": "staatlich",
+          "ipa": "ʃtˈɑːtlɪç",
+          "meaning": "state; governmental"
+        }
+      ]
     },
     {
       "de": "ZEIT: Und jetzt noch das Internet.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "jetzt",
+          "ipa": "jˈɛtst",
+          "meaning": "now"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        }
+      ]
     },
     {
       "de": "Mau: Genau, der große Gleichmacher.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "groß",
+          "ipa": "ɡɾˈoːs",
+          "meaning": "large; big"
+        },
+        {
+          "word": "genau",
+          "ipa": "ɡənˈaʊ",
+          "meaning": "exactly"
+        }
+      ]
     },
     {
       "de": "Das war natürlich eine totale Illusion.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "total",
+          "ipa": "toːtˈɑːl",
+          "meaning": "total; complete"
+        },
+        {
+          "word": "natürlich",
+          "ipa": "nɑːtˈyːɾlɪç",
+          "meaning": "naturally; of course"
+        }
+      ]
     },
     {
       "de": "Schaut man auf die empirischen Daten, zeigt sich, dass seit 1989 die Zahl der Grenzbauten explosionsartig zugenommen hat.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "zeigen",
+          "ipa": "tsˈaɪɡən",
+          "meaning": "to show"
+        }
+      ]
     },
     {
       "de": "1989 waren – vor dem Fall der Berliner Mauer – fünf Prozent aller Landgrenzen weltweit sogenannte fortifizierte Grenzen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Grenze",
+          "ipa": "ɡɾˈɛntsə",
+          "meaning": "border; limit"
+        },
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        },
+        {
+          "word": "sogenannter",
+          "ipa": "zˈoːɡənˌantɜ",
+          "meaning": "so-called"
+        }
+      ]
     },
     {
       "de": "Jetzt sind es fast 25 Prozent.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        },
+        {
+          "word": "jetzt",
+          "ipa": "jˈɛtst",
+          "meaning": "now"
+        }
+      ]
     },
     {
       "de": "Ich rede von Öffnungs- und Schließungsglobalisierung.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "In dem Moment, in dem wir Grenzen öffnen, gibt es größere Interessen an Grenzselektivität.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Grenze",
+          "ipa": "ɡɾˈɛntsə",
+          "meaning": "border; limit"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "groß",
+          "ipa": "ɡɾˈoːs",
+          "meaning": "large; big"
+        }
+      ]
     },
     {
       "de": "Grenzen öffnen sich in der Regel für die Inhaber privilegierter Pässe.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Grenze",
+          "ipa": "ɡɾˈɛntsə",
+          "meaning": "border; limit"
+        }
+      ]
     },
     {
       "de": "Wir haben uns in Studien angeschaut, wie sich visumfreies Reisen seit den Sechzigerjahren global entwickelt hat.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Studie",
+          "ipa": "ʃtˈuːdɪə",
+          "meaning": "study; research paper"
+        },
+        {
+          "word": "entwickeln",
+          "ipa": "ɛntvˈɪkəln",
+          "meaning": "to develop"
+        }
+      ]
     },
     {
       "de": "Damals konnten noch relativ viele Menschen aus Afrika visumsfrei nach Europa reisen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        }
+      ]
     },
     {
       "de": "Auch für viele Leute aus Osteuropa gab es eine Visumfreiheit.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Leute",
+          "ipa": "lˈɔøtə",
+          "meaning": "people"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Aber als die Leute dann tatsächlich diese Reisefreiheit nach dem Fall des Staatssozialismus in Anspruch nahmen, haben Länder wie Frankreich oder Österreich plötzlich die Visumspflicht eingeführt, um das wieder zu regulieren.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Land",
+          "ipa": "lˈant",
+          "meaning": "country"
+        },
+        {
+          "word": "Leute",
+          "ipa": "lˈɔøtə",
+          "meaning": "people"
+        },
+        {
+          "word": "nehmen",
+          "ipa": "nˈeːmən",
+          "meaning": "to take"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        },
+        {
+          "word": "wieder",
+          "ipa": "vˈiːdɜ",
+          "meaning": "again"
+        }
+      ]
     },
     {
       "de": "Das heißt: Mobilisierung für einige und Immobilisierung für die meisten.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "heißen",
+          "ipa": "hˈaɪsən",
+          "meaning": "to be called; to mean"
+        }
+      ]
     },
     {
       "de": "Für viele wurden Grenzen durch die Globalisierung undurchlässiger.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Grenze",
+          "ipa": "ɡɾˈɛntsə",
+          "meaning": "border; limit"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "ZEIT: Was heißt das eigentlich, die Welt wird konservativer?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Welt",
+          "ipa": "vˈɛlt",
+          "meaning": "world"
+        },
+        {
+          "word": "heißen",
+          "ipa": "hˈaɪsən",
+          "meaning": "to be called; to mean"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "eigentlich",
+          "ipa": "ˈaɪɡəntlɪç",
+          "meaning": "actually; really"
+        },
+        {
+          "word": "konservativ",
+          "ipa": "kˈɔnzɛɾvatˌiːf",
+          "meaning": "conservatively"
+        }
+      ]
     },
     {
       "de": "Was sind konservative Werte?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Wert",
+          "ipa": "vˈɛɾt",
+          "meaning": "value"
+        }
+      ]
     },
     {
       "de": "Mau: Es ist schwer, konservativ zu definieren – es ist ein moving target –, denn konservativ ist man immer in Relation zu der gesellschaftlichen Entwicklung insgesamt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Entwicklung",
+          "ipa": "ɛntvˈɪklʊŋ",
+          "meaning": "development"
+        },
+        {
+          "word": "immer",
+          "ipa": "ˈɪmɜ",
+          "meaning": "always"
+        },
+        {
+          "word": "konservativ",
+          "ipa": "kˈɔnzɛɾvatˌiːf",
+          "meaning": "conservatively"
+        }
+      ]
     },
     {
       "de": "Es geht um Bewahrung, jeder Veränderung wird eine hohe Begründungslast auferlegt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Veränderung",
+          "ipa": "fɛɾˈɛndərˌʊŋ",
+          "meaning": "change"
+        },
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Ich würde sagen, eine Orientierung an Gemeinschaft und an bestimmten Ordnungsvorstellungen, Traditionen, Sicherheit, eine bestimmte Geschlechterordnung und ein bestimmtes Familienbild und auch Leistungsdenken – das ließe sich nach wie vor als konservativ beschreiben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Orientierung",
+          "ipa": "ˌoːrɪɛntˈiːrʊŋ",
+          "meaning": "orientation; direction"
+        },
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "bestimmt",
+          "ipa": "bəʃtˈɪmt",
+          "meaning": "certain; specific"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "konservativ",
+          "ipa": "kˈɔnzɛɾvatˌiːf",
+          "meaning": "conservatively"
+        }
+      ]
     },
     {
       "de": "Der Bundeskanzler sagt ja auch, wir müssen mehr arbeiten und fleißiger sein.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "müssen",
+          "ipa": "mˈʏsən",
+          "meaning": "to have to; must"
+        },
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Und ein Bezug auf konfessionelle Tradierung – Religiosität, Kirchenbindung – gilt auch klassischerweise als konservativ.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "konservativ",
+          "ipa": "kˈɔnzɛɾvatˌiːf",
+          "meaning": "conservatively"
+        }
+      ]
     },
     {
       "de": "Das hat sich aber ein Stück weit gelockert.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "aber",
+          "ipa": "ˈɑːbɜ",
+          "meaning": "however; but"
+        }
+      ]
     },
     {
       "de": "ZEIT: Männer und Frauen denken politisch zunehmend unterschiedlich, gerade in den jüngeren Kohorten.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frau",
+          "ipa": "frˈaʊ",
+          "meaning": "woman"
+        },
+        {
+          "word": "Mann",
+          "ipa": "mˈan",
+          "meaning": "man"
+        },
+        {
+          "word": "denken",
+          "ipa": "dˈɛŋkən",
+          "meaning": "to think"
+        },
+        {
+          "word": "jung",
+          "ipa": "jˈʊŋ",
+          "meaning": "young"
+        },
+        {
+          "word": "gerade",
+          "ipa": "ɡərˈɑːdə",
+          "meaning": "just; right now"
+        }
+      ]
     },
     {
       "de": "Warum?",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Mau: Es gab schon immer einen Gender-Vote-Gap.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "immer",
+          "ipa": "ˈɪmɜ",
+          "meaning": "always"
+        },
+        {
+          "word": "schon",
+          "ipa": "ʃˈoːn",
+          "meaning": "already"
+        }
+      ]
     },
     {
       "de": "Bis in die Siebzigerjahre haben Frauen konservativer gewählt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frau",
+          "ipa": "frˈaʊ",
+          "meaning": "woman"
+        },
+        {
+          "word": "wählen",
+          "ipa": "vˈɛːlən",
+          "meaning": "to choose; to vote"
+        },
+        {
+          "word": "konservativ",
+          "ipa": "kˈɔnzɛɾvatˌiːf",
+          "meaning": "conservatively"
+        }
+      ]
     },
     {
       "de": "In fast allen westlichen Ländern dreht sich das dann danach.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Land",
+          "ipa": "lˈant",
+          "meaning": "country"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "Der Hauptgrund ist, dass die Frauen Bildungszugewinne haben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frau",
+          "ipa": "frˈaʊ",
+          "meaning": "woman"
+        }
+      ]
     },
     {
       "de": "Die Lebensmodelle von Frauen seit den Fünfzigern haben sich grundsätzlich verändert – Zugewinn an ökonomischer Eigenständigkeit, Integration in den Arbeitsmarkt, berufliche und persönliche Selbstverwirklichung, Unabhängigkeit von der klassischen Paarbeziehung, von einem Mann.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frau",
+          "ipa": "frˈaʊ",
+          "meaning": "woman"
+        },
+        {
+          "word": "Mann",
+          "ipa": "mˈan",
+          "meaning": "man"
+        },
+        {
+          "word": "verändern",
+          "ipa": "fɛɾˈɛndɜn",
+          "meaning": "to change; to alter"
+        },
+        {
+          "word": "ökonomisch",
+          "ipa": "ˌøːkoːnˈoːmɪʃ",
+          "meaning": "economic"
+        }
+      ]
     },
     {
       "de": "Frauen sind die großen Profiteure der kulturellen Liberalisierung.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frau",
+          "ipa": "frˈaʊ",
+          "meaning": "woman"
+        },
+        {
+          "word": "groß",
+          "ipa": "ɡɾˈoːs",
+          "meaning": "large; big"
+        },
+        {
+          "word": "kulturell",
+          "ipa": "kˌʊltuːrˈɛl",
+          "meaning": "cultural"
+        }
+      ]
     },
     {
       "de": "Was häufig in der Diskussion unterbelichtet ist: Auch für Männer, vor allem junge Männer, müssen Rollenangebote und Vorbilder geschaffen werden, sodass sie beides zugleich sein können – Männer und emanzipiert.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mann",
+          "ipa": "mˈan",
+          "meaning": "man"
+        },
+        {
+          "word": "müssen",
+          "ipa": "mˈʏsən",
+          "meaning": "to have to; must"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "jung",
+          "ipa": "jˈʊŋ",
+          "meaning": "young"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Sodass sie neue Geschlechterverhältnisse leben können und sich nicht immer nur rechtfertigen müssen, sondern einen Platz in der Gesellschaft finden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        },
+        {
+          "word": "Platz",
+          "ipa": "plˈats",
+          "meaning": "place; space"
+        },
+        {
+          "word": "finden",
+          "ipa": "fˈɪndən",
+          "meaning": "to find"
+        },
+        {
+          "word": "leben",
+          "ipa": "lˈeːbən",
+          "meaning": "to live"
+        },
+        {
+          "word": "müssen",
+          "ipa": "mˈʏsən",
+          "meaning": "to have to; must"
+        },
+        {
+          "word": "immer",
+          "ipa": "ˈɪmɜ",
+          "meaning": "always"
+        }
+      ]
     },
     {
       "de": "ZEIT: Werden also vor allem junge Männer konservativer?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mann",
+          "ipa": "mˈan",
+          "meaning": "man"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "jung",
+          "ipa": "jˈʊŋ",
+          "meaning": "young"
+        },
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        },
+        {
+          "word": "konservativ",
+          "ipa": "kˈɔnzɛɾvatˌiːf",
+          "meaning": "conservatively"
+        }
+      ]
     },
     {
       "de": "Mau: Man sieht, dass sich die kulturelle Liberalisierung der Frauen noch fortsetzt, bei den Männern aber stagniert und abbröckelt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frau",
+          "ipa": "frˈaʊ",
+          "meaning": "woman"
+        },
+        {
+          "word": "Mann",
+          "ipa": "mˈan",
+          "meaning": "man"
+        },
+        {
+          "word": "sehen",
+          "ipa": "zˈeːən",
+          "meaning": "to see"
+        },
+        {
+          "word": "kulturell",
+          "ipa": "kˌʊltuːrˈɛl",
+          "meaning": "cultural"
+        },
+        {
+          "word": "aber",
+          "ipa": "ˈɑːbɜ",
+          "meaning": "however; but"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        }
+      ]
     },
     {
       "de": "ZEIT: Ich würde gern noch über state capacity sprechen, also die Möglichkeit des Staates, Sachen geregelt zu kriegen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Möglichkeit",
+          "ipa": "mˈøːklɪçkˌaɪt",
+          "meaning": "possibility"
+        },
+        {
+          "word": "Staat",
+          "ipa": "ʃtˈɑːt",
+          "meaning": "state"
+        },
+        {
+          "word": "sprechen",
+          "ipa": "ʃpɾˈɛçən",
+          "meaning": "to speak"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        }
+      ]
     },
     {
       "de": "Deutschland leidet sehr unter seinem eigenen Zustand.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "eigen",
+          "ipa": "ˈaɪɡən",
+          "meaning": "one’s own; individual"
+        },
+        {
+          "word": "sehr",
+          "ipa": "zˈeːɾ",
+          "meaning": "very"
+        }
+      ]
     },
     {
       "de": "Mau: Die staatliche Handlungsfähigkeit ist ein wichtiges Thema.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Thema",
+          "ipa": "tˈeːmɑː",
+          "meaning": "topic"
+        },
+        {
+          "word": "staatlich",
+          "ipa": "ʃtˈɑːtlɪç",
+          "meaning": "state; governmental"
+        }
+      ]
     },
     {
       "de": "Es gibt nur noch einen kleinen Prozentsatz von Leuten, der glaubt, dass der Staat seinen Aufgaben gerecht werden kann.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Leute",
+          "ipa": "lˈɔøtə",
+          "meaning": "people"
+        },
+        {
+          "word": "Staat",
+          "ipa": "ʃtˈɑːt",
+          "meaning": "state"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "glauben",
+          "ipa": "ɡlˈaʊbən",
+          "meaning": "to believe"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        }
+      ]
     },
     {
       "de": "Die meisten Leute denken, da geht irgendetwas den Bach runter.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Leute",
+          "ipa": "lˈɔøtə",
+          "meaning": "people"
+        },
+        {
+          "word": "denken",
+          "ipa": "dˈɛŋkən",
+          "meaning": "to think"
+        },
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        }
+      ]
     },
     {
       "de": "Es gibt eine bestimmte Staatsskepsis, aber auch eine Veränderung der Erwartungen an den Staat.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Staat",
+          "ipa": "ʃtˈɑːt",
+          "meaning": "state"
+        },
+        {
+          "word": "Veränderung",
+          "ipa": "fɛɾˈɛndərˌʊŋ",
+          "meaning": "change"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "bestimmt",
+          "ipa": "bəʃtˈɪmt",
+          "meaning": "certain; specific"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Hohe Erwartung an den Staat und gleichzeitig sinkende Leistungsfähigkeit des Staates – das ist eine unglückliche Kombination.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Staat",
+          "ipa": "ʃtˈɑːt",
+          "meaning": "state"
+        }
+      ]
     },
     {
       "de": "ZEIT:",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Und warum wählen die Menschen konservativer, wenn sie in einem Staat leben, der nicht funktioniert?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "Staat",
+          "ipa": "ʃtˈɑːt",
+          "meaning": "state"
+        },
+        {
+          "word": "leben",
+          "ipa": "lˈeːbən",
+          "meaning": "to live"
+        },
+        {
+          "word": "wählen",
+          "ipa": "vˈɛːlən",
+          "meaning": "to choose; to vote"
+        },
+        {
+          "word": "konservativ",
+          "ipa": "kˈɔnzɛɾvatˌiːf",
+          "meaning": "conservatively"
+        }
+      ]
     },
     {
       "de": "Mau: Sie wählen vielleicht nicht konservativer, aber die Staatsskepsis steigt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "wählen",
+          "ipa": "vˈɛːlən",
+          "meaning": "to choose; to vote"
+        },
+        {
+          "word": "konservativ",
+          "ipa": "kˈɔnzɛɾvatˌiːf",
+          "meaning": "conservatively"
+        },
+        {
+          "word": "vielleicht",
+          "ipa": "fɪlˈaɪçt",
+          "meaning": "perhaps; maybe"
+        }
+      ]
     },
     {
       "de": "Wir haben nicht mehr unbedingt den Konflikt zwischen Links und Rechts oder progressiv und konservativ, sondern zwischen Leuten, die das staatliche System ganz fundamental infrage stellen, und solchen, die es stützen und die politische Ordnung verteidigen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Konflikt",
+          "ipa": "kɔnflˈɪkt",
+          "meaning": "conflict"
+        },
+        {
+          "word": "Leute",
+          "ipa": "lˈɔøtə",
+          "meaning": "people"
+        },
+        {
+          "word": "politisch",
+          "ipa": "poːlˈiːtɪʃ",
+          "meaning": "political"
+        },
+        {
+          "word": "staatlich",
+          "ipa": "ʃtˈɑːtlɪç",
+          "meaning": "state; governmental"
+        },
+        {
+          "word": "ganz",
+          "ipa": "ɡˈants",
+          "meaning": "quite; entirely"
+        },
+        {
+          "word": "konservativ",
+          "ipa": "kˈɔnzɛɾvatˌiːf",
+          "meaning": "conservatively"
+        },
+        {
+          "word": "mehr",
+          "ipa": "mˈeːɾ",
+          "meaning": "more"
+        }
+      ]
     },
     {
       "de": "Im politischen Spektrum geht es im Wettbewerb nicht mehr um Ideen oder Programme, sondern es ist ein Wettbewerb ums Ganze.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Ganze",
+          "ipa": "ɡˈantsə",
+          "meaning": "whole; entirety"
+        },
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        },
+        {
+          "word": "politisch",
+          "ipa": "poːlˈiːtɪʃ",
+          "meaning": "political"
+        },
+        {
+          "word": "mehr",
+          "ipa": "mˈeːɾ",
+          "meaning": "more"
+        }
+      ]
     },
     {
       "de": "Das drückt die anderen demokratischen Parteien in ein Boot.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Partei",
+          "ipa": "paɾtˈaɪ",
+          "meaning": "political party"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        },
+        {
+          "word": "demokratisch",
+          "ipa": "dˌeːmoːkɾˈɑːtɪʃ",
+          "meaning": "democratic"
+        }
+      ]
     },
     {
       "de": "Sie können sich nicht so stark ausdifferenzieren, auch nicht gegeneinander profilieren.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "stark",
+          "ipa": "ʃtˈaɾk",
+          "meaning": "strongly"
+        }
+      ]
     },
     {
       "de": "Die Frage, ob man für den Staat oder die Demokratie in der jetzigen Form ist oder ob man was ganz anderes will, wird zu einer Leitfrage des gesellschaftspolitischen Konflikts und verschiebt die Aufmerksamkeit.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Demokratie",
+          "ipa": "dˌeːmoːkɾatˈiː",
+          "meaning": "democracy"
+        },
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "Konflikt",
+          "ipa": "kɔnflˈɪkt",
+          "meaning": "conflict"
+        },
+        {
+          "word": "Staat",
+          "ipa": "ʃtˈɑːt",
+          "meaning": "state"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "ganz",
+          "ipa": "ɡˈants",
+          "meaning": "quite; entirely"
+        }
+      ]
     },
     {
       "de": "Bei der AfD geht es immer ums Ganze – ob es das Bildungssystem ist, das Wissenschaftssystem oder die Rundfunkstaatsverträge.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Ganze",
+          "ipa": "ɡˈantsə",
+          "meaning": "whole; entirety"
+        },
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        },
+        {
+          "word": "immer",
+          "ipa": "ˈɪmɜ",
+          "meaning": "always"
+        }
+      ]
     },
     {
       "de": "Wenn man politische Eliten in der Summe als Flachzangen beschimpft, dann ist das eine Denunziation des Systems als Ganzes.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Ganze",
+          "ipa": "ɡˈantsə",
+          "meaning": "whole; entirety"
+        },
+        {
+          "word": "politisch",
+          "ipa": "poːlˈiːtɪʃ",
+          "meaning": "political"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "Das hat mit konservativ nichts mehr zu tun, sondern da ist der Begriff der Disruption ganz entscheidend.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "ganz",
+          "ipa": "ɡˈants",
+          "meaning": "quite; entirely"
+        },
+        {
+          "word": "konservativ",
+          "ipa": "kˈɔnzɛɾvatˌiːf",
+          "meaning": "conservatively"
+        },
+        {
+          "word": "mehr",
+          "ipa": "mˈeːɾ",
+          "meaning": "more"
+        }
+      ]
     },
     {
       "de": "Es sind oft auch sehr traditionsbezogene, veränderungserschöpfte Leute, die für diese Disruption sind.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Leute",
+          "ipa": "lˈɔøtə",
+          "meaning": "people"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "sehr",
+          "ipa": "zˈeːɾ",
+          "meaning": "very"
+        }
+      ]
     },
     {
       "de": "Die fragen: Was passiert eigentlich, wenn man so jemanden wählt wie Donald Trump oder die AfD?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "fragen",
+          "ipa": "frˈɑːɡən",
+          "meaning": "to ask"
+        },
+        {
+          "word": "passieren",
+          "ipa": "pasˈiːrən",
+          "meaning": "to happen"
+        },
+        {
+          "word": "wählen",
+          "ipa": "vˈɛːlən",
+          "meaning": "to choose; to vote"
+        },
+        {
+          "word": "eigentlich",
+          "ipa": "ˈaɪɡəntlɪç",
+          "meaning": "actually; really"
+        }
+      ]
     },
     {
       "de": "Die werden als Vollstrecker des Volkswillens angesehen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Das ist eine Art Befreiungsschlag, als Verwirklichung eines genuinen Volkswillens, der sich politisch den Raum nimmt, den er haben möchte.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "nehmen",
+          "ipa": "nˈeːmən",
+          "meaning": "to take"
+        }
+      ]
     },
     {
       "de": "ZEIT: Sie forschen aktuell dazu, dass der Eindruck, das Land rücke nach rechts, nicht ganz stimmt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Land",
+          "ipa": "lˈant",
+          "meaning": "country"
+        },
+        {
+          "word": "dazu",
+          "ipa": "dɑːtsˈuː",
+          "meaning": "in addition; for that"
+        },
+        {
+          "word": "ganz",
+          "ipa": "ɡˈants",
+          "meaning": "quite; entirely"
+        }
+      ]
     },
     {
       "de": "Können Sie das erklären?",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Mau: Das Wahlverhalten ist die eine Sache, eine bestimmte Werteeinstellung ist eine andere Sache.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        },
+        {
+          "word": "bestimmt",
+          "ipa": "bəʃtˈɪmt",
+          "meaning": "certain; specific"
+        }
+      ]
     },
     {
       "de": "Werte sind über die Biografie relativ stabil, ändern sich nicht so stark wie das Verhalten im Wahllokal.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Wert",
+          "ipa": "vˈɛɾt",
+          "meaning": "value"
+        },
+        {
+          "word": "stark",
+          "ipa": "ʃtˈaɾk",
+          "meaning": "strongly"
+        }
+      ]
     },
     {
       "de": "Und man sollte nicht aus den öffentlichen Diskursen auf Mehrheiten oder Orientierungen der Bevölkerung schließen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Bevölkerung",
+          "ipa": "bəfˈœlkərˌʊŋ",
+          "meaning": "population"
+        },
+        {
+          "word": "Mehrheit",
+          "ipa": "mˈeːɾhaɪt",
+          "meaning": "majority"
+        },
+        {
+          "word": "Orientierung",
+          "ipa": "ˌoːrɪɛntˈiːrʊŋ",
+          "meaning": "orientation; direction"
+        },
+        {
+          "word": "sollen",
+          "ipa": "zˈɔlən",
+          "meaning": "should; to be supposed to"
+        },
+        {
+          "word": "öffentlich",
+          "ipa": "ˈœfəntlɪç",
+          "meaning": "public"
+        }
+      ]
     },
     {
       "de": "Wir haben Studien gemacht, in denen wir Leute gefragt haben:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Leute",
+          "ipa": "lˈɔøtə",
+          "meaning": "people"
+        },
+        {
+          "word": "Studie",
+          "ipa": "ʃtˈuːdɪə",
+          "meaning": "study; research paper"
+        },
+        {
+          "word": "fragen",
+          "ipa": "frˈɑːɡən",
+          "meaning": "to ask"
+        },
+        {
+          "word": "machen",
+          "ipa": "mˈaxən",
+          "meaning": "to make; to do"
+        }
+      ]
     },
     {
       "de": "Sollten trans Personen gleichgestellt werden?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Person",
+          "ipa": "pɛɾzˈoːn",
+          "meaning": "person"
+        },
+        {
+          "word": "sollen",
+          "ipa": "zˈɔlən",
+          "meaning": "should; to be supposed to"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Oder: Bereichern Migranten die Gesellschaft?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        }
+      ]
     },
     {
       "de": "Dann haben wir gefragt:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "fragen",
+          "ipa": "frˈɑːɡən",
+          "meaning": "to ask"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "Was glauben Sie, wie groß ist der Anteil der Bevölkerung, der zustimmt?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Bevölkerung",
+          "ipa": "bəfˈœlkərˌʊŋ",
+          "meaning": "population"
+        },
+        {
+          "word": "glauben",
+          "ipa": "ɡlˈaʊbən",
+          "meaning": "to believe"
+        },
+        {
+          "word": "groß",
+          "ipa": "ɡɾˈoːs",
+          "meaning": "greatly; a lot"
+        }
+      ]
     },
     {
       "de": "Da sieht man immer dasselbe Muster.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "sehen",
+          "ipa": "zˈeːən",
+          "meaning": "to see"
+        },
+        {
+          "word": "immer",
+          "ipa": "ˈɪmɜ",
+          "meaning": "always"
+        }
+      ]
     },
     {
       "de": "Wenn man die Einzelzustimmung aufaggregiert, sind die Leute sehr liberal und positiv – anerkennungsfreundlich, umverteilungsbereit, eher positiv gegenüber Migration.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Leute",
+          "ipa": "lˈɔøtə",
+          "meaning": "people"
+        },
+        {
+          "word": "Migration",
+          "ipa": "mˌɪɡɾatsjˈoːn",
+          "meaning": "migration"
+        },
+        {
+          "word": "eher",
+          "ipa": "ˈeːɜ",
+          "meaning": "rather; more likely"
+        },
+        {
+          "word": "sehr",
+          "ipa": "zˈeːɾ",
+          "meaning": "very"
+        }
+      ]
     },
     {
       "de": "Wenn man sie fragt, wie die Verteilung in der Gesamtbevölkerung aussieht, sagen sie meistens, dass 50 oder 60 Prozent dagegen seien.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        },
+        {
+          "word": "fragen",
+          "ipa": "frˈɑːɡən",
+          "meaning": "to ask"
+        },
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        }
+      ]
     },
     {
       "de": "Das wird also als falsche Polarisierung interpretiert.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        }
+      ]
     },
     {
       "de": "Die Leute nehmen die Gesellschaft als gespalten wahr.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        },
+        {
+          "word": "Leute",
+          "ipa": "lˈɔøtə",
+          "meaning": "people"
+        },
+        {
+          "word": "nehmen",
+          "ipa": "nˈeːmən",
+          "meaning": "to take"
+        }
+      ]
     },
     {
       "de": "Aber wenn wir sie nach ihrer eigenen Meinung befragen, ist sie de facto gar nicht so gespalten.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Meinung",
+          "ipa": "mˈaɪnʊŋ",
+          "meaning": "opinion"
+        },
+        {
+          "word": "eigen",
+          "ipa": "ˈaɪɡən",
+          "meaning": "one’s own; individual"
+        }
+      ]
     },
     {
       "de": "Besonders stark ist das bei rechten Leuten.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Leute",
+          "ipa": "lˈɔøtə",
+          "meaning": "people"
+        },
+        {
+          "word": "stark",
+          "ipa": "ʃtˈaɾk",
+          "meaning": "strongly"
+        }
+      ]
     },
     {
       "de": "Die denken immer, dass sie in der Mehrheit sind.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mehrheit",
+          "ipa": "mˈeːɾhaɪt",
+          "meaning": "majority"
+        },
+        {
+          "word": "denken",
+          "ipa": "dˈɛŋkən",
+          "meaning": "to think"
+        },
+        {
+          "word": "immer",
+          "ipa": "ˈɪmɜ",
+          "meaning": "always"
+        }
+      ]
     },
     {
       "de": "Wir nennen das »double conservative bias«.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "nennen",
+          "ipa": "nˈɛnən",
+          "meaning": "to name; to call"
+        }
+      ]
     },
     {
       "de": "Das hat auch mit der öffentlichen Repräsentation dieser Position zu tun, eine bestimmte Überakzentuierung oder Übersteuerung im öffentlichen Diskurs.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Position",
+          "ipa": "pˌoːziːtsjˈoːn",
+          "meaning": "position; stance"
+        },
+        {
+          "word": "bestimmt",
+          "ipa": "bəʃtˈɪmt",
+          "meaning": "certain; specific"
+        },
+        {
+          "word": "öffentlich",
+          "ipa": "ˈœfəntlɪç",
+          "meaning": "public"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Wir hatten das bei Corona oder den Ukrainehilfen, als wir auch einen falschen Bias hatten und Gegner und Befürworter in Talkshows saßen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Dabei hatten wir in den Umfragen immer ganz andere Mehrheiten als in der Aufteilung der öffentlichen Sprecherposition.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mehrheit",
+          "ipa": "mˈeːɾhaɪt",
+          "meaning": "majority"
+        },
+        {
+          "word": "Umfrage",
+          "ipa": "ˈʊmfrˌɑːɡə",
+          "meaning": "survey; poll"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        },
+        {
+          "word": "öffentlich",
+          "ipa": "ˈœfəntlɪç",
+          "meaning": "public"
+        },
+        {
+          "word": "dabei",
+          "ipa": "dɑːbˈaɪ",
+          "meaning": "at the same time; in the process"
+        },
+        {
+          "word": "ganz",
+          "ipa": "ɡˈants",
+          "meaning": "quite; entirely"
+        },
+        {
+          "word": "immer",
+          "ipa": "ˈɪmɜ",
+          "meaning": "always"
+        }
+      ]
     },
     {
       "de": "Dadurch entsteht natürlich der Eindruck, relativ viele Leute hätten eine bestimmte Meinung.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Leute",
+          "ipa": "lˈɔøtə",
+          "meaning": "people"
+        },
+        {
+          "word": "Meinung",
+          "ipa": "mˈaɪnʊŋ",
+          "meaning": "opinion"
+        },
+        {
+          "word": "bestimmt",
+          "ipa": "bəʃtˈɪmt",
+          "meaning": "certain; specific"
+        },
+        {
+          "word": "natürlich",
+          "ipa": "nɑːtˈyːɾlɪç",
+          "meaning": "naturally; of course"
+        }
+      ]
     },
     {
       "de": "ZEIT: Sind die Wähler rechtsextremer Parteien in ihren Grundwerten rechtsextrem?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Partei",
+          "ipa": "paɾtˈaɪ",
+          "meaning": "political party"
+        },
+        {
+          "word": "rechtsextrem",
+          "ipa": "rˈɛçtzɛkstɾəm",
+          "meaning": "far-right; extremist"
+        }
+      ]
     },
     {
       "de": "Mau: Sie sind klar abgesetzt von allen anderen Wählerschaften, sind autoritärer, für kulturelle Schließung, nativistisch, neigen auch eher zu diskriminierenden und rassistischen Positionen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Position",
+          "ipa": "pˌoːziːtsjˈoːn",
+          "meaning": "position; stance"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        },
+        {
+          "word": "kulturell",
+          "ipa": "kˌʊltuːrˈɛl",
+          "meaning": "cultural"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "eher",
+          "ipa": "ˈeːɜ",
+          "meaning": "rather; more likely"
+        }
+      ]
     },
     {
       "de": "Bei Sachthemen unterscheiden sie sich vor allem bei Migrations- und Klimafragen.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Aber nicht bei Fragen zu Sozialpolitik und Umverteilung, da bewegen sie sich im Feld der anderen Parteien.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "Partei",
+          "ipa": "paɾtˈaɪ",
+          "meaning": "political party"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        }
+      ]
     },
     {
       "de": "Bei Fragen zu sexueller Diversität sind sie teilweise abgesetzt – da sind sie intern recht heterogen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        }
+      ]
     },
     {
       "de": "Bei Migrations- oder Klimaeinstellungen gibt es durchaus Überschneidungen mit dem rechten Teil der CDU- und CSU-Wählerschaft.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Teil",
+          "ipa": "tˈaɪl",
+          "meaning": "part"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        }
+      ]
     },
     {
       "de": "Ich würde nicht sagen, dass alle AfD-Wähler rassistisch oder Faschisten sind.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Man kann die Position haben: Wer eine faschistische Partei wählt, ist auch ein Faschist.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Partei",
+          "ipa": "paɾtˈaɪ",
+          "meaning": "political party"
+        },
+        {
+          "word": "Position",
+          "ipa": "pˌoːziːtsjˈoːn",
+          "meaning": "position; stance"
+        },
+        {
+          "word": "wählen",
+          "ipa": "vˈɛːlən",
+          "meaning": "to choose; to vote"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Aber wenn man darunter schaut, sieht man Leute mit gefestigten rechtsextremen Einstellungen – und dieser Anteil wird größer, er ist je nach Studie von 40 auf 60 oder 65 Prozent angewachsen –, aber nach wie vor auch Frustwähler, notorisch unzufriedene Leute, die bei anderen Parteien keine Angebote finden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Einstellung",
+          "ipa": "ˈaɪnʃtˌɛlʊŋ",
+          "meaning": "attitude; view"
+        },
+        {
+          "word": "Leute",
+          "ipa": "lˈɔøtə",
+          "meaning": "people"
+        },
+        {
+          "word": "Partei",
+          "ipa": "paɾtˈaɪ",
+          "meaning": "political party"
+        },
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        },
+        {
+          "word": "Studie",
+          "ipa": "ʃtˈuːdɪə",
+          "meaning": "study; research paper"
+        },
+        {
+          "word": "finden",
+          "ipa": "fˈɪndən",
+          "meaning": "to find"
+        },
+        {
+          "word": "sehen",
+          "ipa": "zˈeːən",
+          "meaning": "to see"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        },
+        {
+          "word": "rechtsextrem",
+          "ipa": "rˈɛçtzɛkstɾəm",
+          "meaning": "far-right; extremist"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "groß",
+          "ipa": "ɡɾˈoːs",
+          "meaning": "greatly; a lot"
+        }
+      ]
     },
     {
       "de": "Es könnte sein, dass sich eine ideologisch durchstrukturierte Partei ergibt, die dann Wählerschaften dauerhaft auch mit diesen rechtsextremen Ideen und dem neofaschistischen Vokabular an sich binden kann.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Partei",
+          "ipa": "paɾtˈaɪ",
+          "meaning": "political party"
+        },
+        {
+          "word": "rechtsextrem",
+          "ipa": "rˈɛçtzɛkstɾəm",
+          "meaning": "far-right; extremist"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "Diese Gruppe wird größer.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "groß",
+          "ipa": "ɡɾˈoːs",
+          "meaning": "greatly; a lot"
+        }
+      ]
     },
     {
       "de": "Das würde dann auf eine wirklich auch sozialstrukturelle Formation hinauslaufen, die an Festigkeit gewinnt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "ZEIT: Wie wird das alles enden?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Was wäre Ihr Gefühl?",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Wie geht das weiter?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        }
+      ]
     },
     {
       "de": "Mau: Ich habe öfter mal gesagt, die AfD ist mit 20 plus x Prozent ausmobilisiert.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        },
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        }
+      ]
     },
     {
       "de": "Aber ob das X ein- oder zweistellig sein wird, habe ich nicht gesagt – eine Vorsichtsmaßnahme.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Ich denke aber, das Potenzial der AfD-Wählerschaft ist nicht unerschöpflich.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "denken",
+          "ipa": "dˈɛŋkən",
+          "meaning": "to think"
+        },
+        {
+          "word": "aber",
+          "ipa": "ˈɑːbɜ",
+          "meaning": "however; but"
+        }
+      ]
     },
     {
       "de": "Deutschlandweit ist 30 Prozent eine Art Schallmauer.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        }
+      ]
     },
     {
       "de": "ZEIT: Das ist recht viel.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Mau: Das ist sehr viel.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "sehr",
+          "ipa": "zˈeːɾ",
+          "meaning": "very"
+        }
+      ]
     },
     {
       "de": "Ich denke, das X bleibt bundesweit einstellig für die nächsten fünf bis 10 Jahre.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Jahr",
+          "ipa": "jˈɑːɾ",
+          "meaning": "year"
+        },
+        {
+          "word": "bleiben",
+          "ipa": "blˈaɪbən",
+          "meaning": "to remain; to stay"
+        },
+        {
+          "word": "denken",
+          "ipa": "dˈɛŋkən",
+          "meaning": "to think"
+        }
+      ]
     },
     {
       "de": "Wir sehen nach wie vor, dass die Leute eine große Distanz zur AfD haben, sie für problematisch halten.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Leute",
+          "ipa": "lˈɔøtə",
+          "meaning": "people"
+        },
+        {
+          "word": "halten",
+          "ipa": "hˈaltən",
+          "meaning": "to hold; to consider"
+        },
+        {
+          "word": "sehen",
+          "ipa": "zˈeːən",
+          "meaning": "to see"
+        },
+        {
+          "word": "groß",
+          "ipa": "ɡɾˈoːs",
+          "meaning": "large; big"
+        }
+      ]
     },
     {
       "de": "Es kann natürlich Prozesse der Normalisierung geben, dass man sich daran gewöhnt, dass es eine AfD-Landesregierung geben kann.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "natürlich",
+          "ipa": "nɑːtˈyːɾlɪç",
+          "meaning": "naturally; of course"
+        }
+      ]
     },
     {
       "de": "Wir haben schon Umfragen, in denen 47 Prozent der Ostdeutschen sagen: Wenn die AfD stärkste Partei ist, sollte man sie auch in eine Regierungsarbeit einbeziehen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Partei",
+          "ipa": "paɾtˈaɪ",
+          "meaning": "political party"
+        },
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        },
+        {
+          "word": "Umfrage",
+          "ipa": "ˈʊmfrˌɑːɡə",
+          "meaning": "survey; poll"
+        },
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "sollen",
+          "ipa": "zˈɔlən",
+          "meaning": "should; to be supposed to"
+        },
+        {
+          "word": "stark",
+          "ipa": "ʃtˈaɾk",
+          "meaning": "strong"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "schon",
+          "ipa": "ʃˈoːn",
+          "meaning": "already"
+        }
+      ]
     },
     {
       "de": "Auch im Westen sagen das 35 oder 37 Prozent.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        },
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Die Bereitschaft, dieser Partei partielle Macht zu übertragen, scheint also über das Wählerpotenzial hinauszureichen – kein gutes Zeichen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Partei",
+          "ipa": "paɾtˈaɪ",
+          "meaning": "political party"
+        },
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        }
+      ]
     },
     {
       "de": "Ich glaube trotzdem, dass mindestens 70 Prozent der Bevölkerung gefestigt im demokratischen Lager stehen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Bevölkerung",
+          "ipa": "bəfˈœlkərˌʊŋ",
+          "meaning": "population"
+        },
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        },
+        {
+          "word": "glauben",
+          "ipa": "ɡlˈaʊbən",
+          "meaning": "to believe"
+        },
+        {
+          "word": "demokratisch",
+          "ipa": "dˌeːmoːkɾˈɑːtɪʃ",
+          "meaning": "democratic"
+        },
+        {
+          "word": "trotzdem",
+          "ipa": "tɾˈɔtsdeːm",
+          "meaning": "nevertheless; despite that"
+        }
+      ]
     },
     {
       "de": "Das unterscheidet uns von der Weimarer Republik.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Wir müssen aber auch bestimmte Probleme lösen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "müssen",
+          "ipa": "mˈʏsən",
+          "meaning": "to have to; must"
+        },
+        {
+          "word": "bestimmt",
+          "ipa": "bəʃtˈɪmt",
+          "meaning": "certain; specific"
+        },
+        {
+          "word": "aber",
+          "ipa": "ˈɑːbɜ",
+          "meaning": "however; but"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Die demokratischen Parteien sind programmatisch und personell erschöpft und ausgelaugt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Partei",
+          "ipa": "paɾtˈaɪ",
+          "meaning": "political party"
+        },
+        {
+          "word": "demokratisch",
+          "ipa": "dˌeːmoːkɾˈɑːtɪʃ",
+          "meaning": "democratic"
+        }
+      ]
     },
     {
       "de": "So hatten wir das in der Geschichte noch nicht.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        }
+      ]
     },
     {
       "de": "ZEIT: Und wie wird es sich weltweit entwickeln?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "entwickeln",
+          "ipa": "ɛntvˈɪkəln",
+          "meaning": "to develop"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Mau: Wir werden in eine multipolare Welt hineinkommen, in der die Dominanz des Westens weiter schrumpft.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Welt",
+          "ipa": "vˈɛlt",
+          "meaning": "world"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Wir werden demografisch keine so große Rolle mehr spielen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "groß",
+          "ipa": "ɡɾˈoːs",
+          "meaning": "large; big"
+        },
+        {
+          "word": "mehr",
+          "ipa": "mˈeːɾ",
+          "meaning": "more"
+        }
+      ]
     },
     {
       "de": "In Europa wohnen in Zukunft nur noch fünf Prozent der Weltbevölkerung.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        }
+      ]
     },
     {
       "de": "Auch ökonomisch werden wir weniger bedeutend werden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "ökonomisch",
+          "ipa": "ˌøːkoːnˈoːmɪʃ",
+          "meaning": "economically"
+        }
+      ]
     },
     {
       "de": "Die Demokratien hatten mal 75 Prozent am globalen Bruttosozialprodukt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Demokratie",
+          "ipa": "dˌeːmoːkɾatˈiː",
+          "meaning": "democracy"
+        },
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        }
+      ]
     },
     {
       "de": "Jetzt sind sie unter 50 Prozent.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        },
+        {
+          "word": "jetzt",
+          "ipa": "jˈɛtst",
+          "meaning": "now"
+        }
+      ]
     },
     {
       "de": "Wir werden ein Modell unter anderen sein.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Modell",
+          "ipa": "moːdˈɛl",
+          "meaning": "model"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Die Vorstellung, dass sich die Welt westernisiert oder die Demokratie globalisiert, wird sich so schnell nicht realisieren lassen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Demokratie",
+          "ipa": "dˌeːmoːkɾatˈiː",
+          "meaning": "democracy"
+        },
+        {
+          "word": "Welt",
+          "ipa": "vˈɛlt",
+          "meaning": "world"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Dann bleiben wir eine Insel mit anderen Wettbewerbern, aber auch erheblichen Anfechtungen unseres Gesellschafts- und Politikmodells im Inneren.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "bleiben",
+          "ipa": "blˈaɪbən",
+          "meaning": "to remain; to stay"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "ZEIT: Wenn Sie sich festlegen müssten, auf ja oder nein: Wird die Welt konservativer?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Welt",
+          "ipa": "vˈɛlt",
+          "meaning": "world"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "konservativ",
+          "ipa": "kˈɔnzɛɾvatˌiːf",
+          "meaning": "conservatively"
+        }
+      ]
     },
     {
       "de": "Mau: Global und im Lichte der Stärke autoritärer Regime würde ich sagen:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "autoritär",
+          "ipa": "ˌaʊtoːriːtˈɛːɾ",
+          "meaning": "authoritarian"
+        }
+      ]
     },
     {
       "de": "Ja.",
-      "en": ""
+      "en": "",
+      "words": []
     }
   ]
 }

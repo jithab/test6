@@ -1681,1495 +1681,6276 @@
   "articleSentences": [
     {
       "de": "»Nur eine Frage«: Ist der Mensch nur ein Tier, Robert Sapolsky?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "Tier",
+          "ipa": "tˈiːɾ",
+          "meaning": "animal"
+        }
+      ]
     },
     {
       "de": "Robert Sapolsky ist Primatologe und Neurowissenschaftler, Professor für Biologie, Neurologie und Neurochirurgie an der Stanford University und einer der bekanntesten Wissenschaftskommunikatoren unserer Zeit.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Zeit",
+          "ipa": "tsˈaɪt",
+          "meaning": "time"
+        }
+      ]
     },
     {
       "de": "Er erforscht, wie Stress, soziale Hierarchien, Hormone und neuronale Prozesse unser Verhalten prägen – und warum wir dabei möglicherweise viel weniger frei sind, als wir glauben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Verhalten",
+          "ipa": "fɛɾhˈaltən",
+          "meaning": "behavior"
+        },
+        {
+          "word": "glauben",
+          "ipa": "ɡlˈaʊbən",
+          "meaning": "to believe"
+        },
+        {
+          "word": "sozial",
+          "ipa": "zˌoːtsiːˈɑːl",
+          "meaning": "social"
+        },
+        {
+          "word": "viel",
+          "ipa": "fˈiːl",
+          "meaning": "a lot; much"
+        }
+      ]
     },
     {
       "de": "Schon als Kind wollte Sapolsky mit Gorillas leben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Kind",
+          "ipa": "kˈɪnt",
+          "meaning": "child"
+        },
+        {
+          "word": "schon",
+          "ipa": "ʃˈoːn",
+          "meaning": "already"
+        }
+      ]
     },
     {
       "de": "Mit zwölf schrieb er Fanbriefe an Primatologen.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Später ging er nach Kenia und verbrachte viele Jahre damit, wild lebende Paviane zu beobachten: ihre sozialen Beziehungen, ihre Rangordnungen und die körperlichen Folgen von Stress.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Folge",
+          "ipa": "fˈɔlɡə",
+          "meaning": "consequence; result"
+        },
+        {
+          "word": "Jahr",
+          "ipa": "jˈɑːɾ",
+          "meaning": "year"
+        },
+        {
+          "word": "Pavian",
+          "ipa": "pˌɑviːˈɑːn",
+          "meaning": "baboon"
+        },
+        {
+          "word": "beobachten",
+          "ipa": "bəˈoːbaxtən",
+          "meaning": "to observe"
+        },
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        },
+        {
+          "word": "sozial",
+          "ipa": "zˌoːtsiːˈɑːl",
+          "meaning": "social"
+        }
+      ]
     },
     {
       "de": "In den Pavianen fand er nicht nur ein Forschungsobjekt, sondern auch einen Spiegel für uns Menschen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "Pavian",
+          "ipa": "pˌɑviːˈɑːn",
+          "meaning": "baboon"
+        },
+        {
+          "word": "finden",
+          "ipa": "fˈɪndən",
+          "meaning": "to find"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Bekannt wurde er weit über die Wissenschaft hinaus mit Büchern wie »A Primate’s Memoir«, »Behave« und »Determined«.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "»Behave« und »Determined« schafften es auf die »New York Times«-Bestsellerliste.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Dieses Interview basiert auf einem Gespräch für den ZEIT-Podcast »Nur eine Frage«.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        }
+      ]
     },
     {
       "de": "Die Auszüge wurden gekürzt, redigiert und teilweise umgestellt, um die Lesbarkeit zu verbessern.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Alle Folgen sind auf www.zeit.de/n1f zu finden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Folge",
+          "ipa": "fˈɔlɡə",
+          "meaning": "consequence; result"
+        },
+        {
+          "word": "finden",
+          "ipa": "fˈɪndən",
+          "meaning": "to find"
+        }
+      ]
     },
     {
       "de": "Dort können Sie auch den N1F-Newsletter abonnieren.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Fragen, Kritik, Anregungen?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        }
+      ]
     },
     {
       "de": "Schreiben Sie eine Mail an n1f@zeit.de.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Redaktion: Sophie Hübner, Jens Lubbadeh, Tobias Oellig Visuelle Produktion: Michael Pfister",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "DIE ZEIT: Robert Sapolsky, ist der Mensch nur ein Tier?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "Tier",
+          "ipa": "tˈiːɾ",
+          "meaning": "animal"
+        }
+      ]
     },
     {
       "de": "Robert Sapolsky: Oh, ich dachte, dass Sie hier schwierige Fragen stellen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "denken",
+          "ipa": "dˈɛŋkən",
+          "meaning": "to think"
+        },
+        {
+          "word": "stellen",
+          "ipa": "ʃtˈɛlən",
+          "meaning": "to put; to pose"
+        },
+        {
+          "word": "hier",
+          "ipa": "hˈiːɾ",
+          "meaning": "here"
+        }
+      ]
     },
     {
       "de": "Aber die ist ja ganz einfach.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "einfach",
+          "ipa": "ˈaɪnfˌax",
+          "meaning": "simply; easily"
+        },
+        {
+          "word": "ganz",
+          "ipa": "ɡˈants",
+          "meaning": "quite; entirely"
+        }
+      ]
     },
     {
       "de": "Ja, wir sind Tiere.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Tier",
+          "ipa": "tˈiːɾ",
+          "meaning": "animal"
+        }
+      ]
     },
     {
       "de": "Natürlich sind wir ein sehr merkwürdiges Tier – egal ob man uns mit Pantoffeltierchen, Taschenratten oder Menschenaffen vergleicht.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Tier",
+          "ipa": "tˈiːɾ",
+          "meaning": "animal"
+        },
+        {
+          "word": "sehr",
+          "ipa": "zˈeːɾ",
+          "meaning": "very"
+        }
+      ]
     },
     {
       "de": "Aber wir sind Tiere.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Tier",
+          "ipa": "tˈiːɾ",
+          "meaning": "animal"
+        }
+      ]
     },
     {
       "de": "Wir sind aus demselben Stoff gemacht.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "machen",
+          "ipa": "mˈaxən",
+          "meaning": "to make; to do"
+        }
+      ]
     },
     {
       "de": "ZEIT: Das ist die kürzeste Folge, die wir je aufgenommen haben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Folge",
+          "ipa": "fˈɔlɡə",
+          "meaning": "consequence; result"
+        }
+      ]
     },
     {
       "de": "Aber warum haben Menschen das Gefühl – und ich habe es auch –, dass man sich doch ein bisschen von der Tierwelt abgrenzen kann?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gefühl",
+          "ipa": "ɡəfˈyːl",
+          "meaning": "feeling"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Warum haben Menschen das Gefühl, etwas Besonderes zu sein?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Besondere",
+          "ipa": "bəzˈɔndərə",
+          "meaning": "special feature; something distinctive"
+        },
+        {
+          "word": "Gefühl",
+          "ipa": "ɡəfˈyːl",
+          "meaning": "feeling"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "warum",
+          "ipa": "vɑːrˈʊm",
+          "meaning": "why"
+        }
+      ]
     },
     {
       "de": "Sapolsky: Jeder von uns hält sich für einen Leuchtturm einzigartiger Individualität – und überträgt das auf unsere ganze Spezies.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Spezies",
+          "ipa": "ʃpˈeːtsɪəs",
+          "meaning": "species"
+        }
+      ]
     },
     {
       "de": "Dabei sind wir biologische Maschinen, genau wie Bäume, Ameisen oder Gorillas.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Maschine",
+          "ipa": "maʃˈiːnə",
+          "meaning": "machine"
+        },
+        {
+          "word": "biologisch",
+          "ipa": "bˌɪoːlˈoːɡɪʃ",
+          "meaning": "biological"
+        },
+        {
+          "word": "genau",
+          "ipa": "ɡənˈaʊ",
+          "meaning": "exactly"
+        }
+      ]
     },
     {
       "de": "Es ist ein Kontinuum der Entwicklung.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Entwicklung",
+          "ipa": "ɛntvˈɪklʊŋ",
+          "meaning": "development"
+        },
+        {
+          "word": "Kontinuum",
+          "ipa": "kɔntˈiːnuːˌʊm",
+          "meaning": "continuum"
+        }
+      ]
     },
     {
       "de": "Natürlich stellt sich die Frage:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "stellen",
+          "ipa": "ʃtˈɛlən",
+          "meaning": "to put; to pose"
+        }
+      ]
     },
     {
       "de": "Wenn wir Tiere sind, in welcher Hinsicht sind wir eine besondere Art von Tier?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Tier",
+          "ipa": "tˈiːɾ",
+          "meaning": "animal"
+        }
+      ]
     },
     {
       "de": "Wenn man als Neurowissenschaftler über das Gehirn nachdenkt und sich die Neurobiologie der Aggression anschaut – bei einer Laborratte, bei einem Affen, beim Menschen –, stellt man verblüfft fest:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gehirn",
+          "ipa": "ɡəhˈɪɾn",
+          "meaning": "brain"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "nachdenken",
+          "ipa": "nˈaxdɛŋkən",
+          "meaning": "to think about; to reflect"
+        },
+        {
+          "word": "stellen",
+          "ipa": "ʃtˈɛlən",
+          "meaning": "to put; to pose"
+        }
+      ]
     },
     {
       "de": "Es ist immer genau derselbe Bauplan.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "genau",
+          "ipa": "ɡənˈaʊ",
+          "meaning": "exactly"
+        },
+        {
+          "word": "immer",
+          "ipa": "ˈɪmɜ",
+          "meaning": "always"
+        }
+      ]
     },
     {
       "de": "Dieselben Hirnregionen, dieselben Neurotransmitter, dieselbe Konstruktion, ob ein Mensch aggressiv ist oder ein Pavian in freier Wildbahn seinen Konkurrenten zerfleischt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "Pavian",
+          "ipa": "pˌɑviːˈɑːn",
+          "meaning": "baboon"
+        },
+        {
+          "word": "frei",
+          "ipa": "frˈaɪ",
+          "meaning": "free"
+        },
+        {
+          "word": "aggressiv",
+          "ipa": "ˌaɡɾɛsˈiːf",
+          "meaning": "aggressively"
+        }
+      ]
     },
     {
       "de": "Aber dann kommt der entscheidende Unterschied:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Unterschied",
+          "ipa": "ˌʊntɜʃˈiːt",
+          "meaning": "difference"
+        },
+        {
+          "word": "kommen",
+          "ipa": "kˈɔmən",
+          "meaning": "to come"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "Ein Pavian kann einem anderen Pavian gegenüber aggressiv sein – einem von der anderen Seite des Waldes oder einem direkt vor der Nase.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Pavian",
+          "ipa": "pˌɑviːˈɑːn",
+          "meaning": "baboon"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        },
+        {
+          "word": "aggressiv",
+          "ipa": "ˌaɡɾɛsˈiːf",
+          "meaning": "aggressively"
+        }
+      ]
     },
     {
       "de": "Wir Menschen hingegen benutzen genau dieselbe neuronale Verschaltung für Aggression, wenn wir auf einen Knopf drücken und eine Rakete auf die andere Seite des Planeten abfeuern.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        },
+        {
+          "word": "genau",
+          "ipa": "ɡənˈaʊ",
+          "meaning": "exactly"
+        }
+      ]
     },
     {
       "de": "Wir können aggressiv sein, indem wir eine Anordnung unterschreiben, die jemanden den Job kostet.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "aggressiv",
+          "ipa": "ˌaɡɾɛsˈiːf",
+          "meaning": "aggressively"
+        }
+      ]
     },
     {
       "de": "Wir können aggressiv sein, indem wir jemandem ein vergiftetes Lob spenden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "aggressiv",
+          "ipa": "ˌaɡɾɛsˈiːf",
+          "meaning": "aggressively"
+        }
+      ]
     },
     {
       "de": "Wir sind schon seltsam.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "schon",
+          "ipa": "ʃˈoːn",
+          "meaning": "already"
+        }
+      ]
     },
     {
       "de": "Auch darin, wie wir mitfühlen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "darin",
+          "ipa": "dɑːrˈɪn",
+          "meaning": "in it; therein"
+        }
+      ]
     },
     {
       "de": "Wir haben dieselbe Hirnverschaltung für Empathie wie andere Primaten.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Empathie",
+          "ipa": "ɛmpatˈiː",
+          "meaning": "empathy"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        }
+      ]
     },
     {
       "de": "Die können Empathie für ein verletztes Mitglied ihrer Gruppe empfinden – das ist erforscht, und es ist wundervoll.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Empathie",
+          "ipa": "ɛmpatˈiː",
+          "meaning": "empathy"
+        },
+        {
+          "word": "empfinden",
+          "ipa": "ɛmpfˈɪndən",
+          "meaning": "to feel; to experience"
+        }
+      ]
     },
     {
       "de": "Wir aber können Empathie für jemanden auf der anderen Seite des Planeten empfinden und per Knopfdruck Geld zu ihm schicken.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Empathie",
+          "ipa": "ɛmpatˈiː",
+          "meaning": "empathy"
+        },
+        {
+          "word": "empfinden",
+          "ipa": "ɛmpfˈɪndən",
+          "meaning": "to feel; to experience"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        },
+        {
+          "word": "aber",
+          "ipa": "ˈɑːbɜ",
+          "meaning": "however; but"
+        }
+      ]
     },
     {
       "de": "Wir können Empathie für Filmfiguren empfinden, für Romanfiguren, für Menschen, die vor rund 2.000 Jahren beim Ausbruch des Vesuvs ums Leben kamen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Empathie",
+          "ipa": "ɛmpatˈiː",
+          "meaning": "empathy"
+        },
+        {
+          "word": "Jahr",
+          "ipa": "jˈɑːɾ",
+          "meaning": "year"
+        },
+        {
+          "word": "Leben",
+          "ipa": "lˈeːbən",
+          "meaning": "life"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "empfinden",
+          "ipa": "ɛmpfˈɪndən",
+          "meaning": "to feel; to experience"
+        },
+        {
+          "word": "kommen",
+          "ipa": "kˈɔmən",
+          "meaning": "to come"
+        }
+      ]
     },
     {
       "de": "In all diesen Fällen haben wir dieselbe biologische Grundkonstruktion, aber wir können sie über Raum und Zeit hinweg ausdehnen wie keine andere Spezies.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Spezies",
+          "ipa": "ʃpˈeːtsɪəs",
+          "meaning": "species"
+        },
+        {
+          "word": "Zeit",
+          "ipa": "tsˈaɪt",
+          "meaning": "time"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        },
+        {
+          "word": "biologisch",
+          "ipa": "bˌɪoːlˈoːɡɪʃ",
+          "meaning": "biological"
+        }
+      ]
     },
     {
       "de": "ZEIT: Wir benutzen also dieselbe Hardware, machen aber andere Dinge damit.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Ding",
+          "ipa": "dˈɪŋ",
+          "meaning": "thing"
+        },
+        {
+          "word": "machen",
+          "ipa": "mˈaxən",
+          "meaning": "to make; to do"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        },
+        {
+          "word": "aber",
+          "ipa": "ˈɑːbɜ",
+          "meaning": "however; but"
+        },
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        }
+      ]
     },
     {
       "de": "Haben Sie noch andere Beispiele?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Beispiel",
+          "ipa": "bˈaɪʃpiːl",
+          "meaning": "example"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        }
+      ]
     },
     {
       "de": "Sapolsky: Aggression, Empathie, Liebe, was immer das ist – in all diesen Bereichen sind wir ganz gewöhnliche Säugetiere von der Stange, als kämen wir aus irgendeiner Fabrik.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Empathie",
+          "ipa": "ɛmpatˈiː",
+          "meaning": "empathy"
+        },
+        {
+          "word": "kommen",
+          "ipa": "kˈɔmən",
+          "meaning": "to come"
+        },
+        {
+          "word": "ganz",
+          "ipa": "ɡˈants",
+          "meaning": "quite; entirely"
+        },
+        {
+          "word": "immer",
+          "ipa": "ˈɪmɜ",
+          "meaning": "always"
+        }
+      ]
     },
     {
       "de": "Und all das benutzen wir auf bemerkenswerte Weise.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Weise",
+          "ipa": "vˈaɪzə",
+          "meaning": "way; manner"
+        }
+      ]
     },
     {
       "de": "Der Philosoph René Descartes ist für Tierfreunde so etwas wie ein Bösewicht, weil er vor einigen Jahrhunderten argumentierte, Tiere seien grundsätzlich anders als Menschen:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "Tier",
+          "ipa": "tˈiːɾ",
+          "meaning": "animal"
+        },
+        {
+          "word": "anders",
+          "ipa": "ˈandɜs",
+          "meaning": "differently"
+        }
+      ]
     },
     {
       "de": "Sie hätten keine echten Gefühle, sie seien nur Maschinen aus Ursache und Wirkung;",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gefühl",
+          "ipa": "ɡəfˈyːl",
+          "meaning": "feeling"
+        },
+        {
+          "word": "Maschine",
+          "ipa": "maʃˈiːnə",
+          "meaning": "machine"
+        }
+      ]
     },
     {
       "de": "ein Tier, das vor Schmerz schreit, empfinde nicht wirklich Schmerz.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Tier",
+          "ipa": "tˈiːɾ",
+          "meaning": "animal"
+        },
+        {
+          "word": "empfinden",
+          "ipa": "ɛmpfˈɪndən",
+          "meaning": "to feel; to experience"
+        },
+        {
+          "word": "wirklich",
+          "ipa": "vˈɪɾklɪç",
+          "meaning": "really; truly"
+        }
+      ]
     },
     {
       "de": "Inzwischen ist die Wissenschaft zu dem Schluss gekommen:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "kommen",
+          "ipa": "kˈɔmən",
+          "meaning": "to come"
+        }
+      ]
     },
     {
       "de": "Das ist völlig falsch.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Es ist falsch, zu behaupten, wir hätten Gefühle, Tiere dagegen nicht, weil sie bloß Maschinen seien.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gefühl",
+          "ipa": "ɡəfˈyːl",
+          "meaning": "feeling"
+        },
+        {
+          "word": "Maschine",
+          "ipa": "maʃˈiːnə",
+          "meaning": "machine"
+        },
+        {
+          "word": "Tier",
+          "ipa": "tˈiːɾ",
+          "meaning": "animal"
+        }
+      ]
     },
     {
       "de": "Aus meiner Sicht macht Descartes genau den umgekehrten Fehler:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "machen",
+          "ipa": "mˈaxən",
+          "meaning": "to make; to do"
+        },
+        {
+          "word": "genau",
+          "ipa": "ɡənˈaʊ",
+          "meaning": "exactly"
+        }
+      ]
     },
     {
       "de": "Auch wir sind Maschinen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Maschine",
+          "ipa": "maʃˈiːnə",
+          "meaning": "machine"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Wir sind Teil desselben Kontinuums.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Kontinuum",
+          "ipa": "kɔntˈiːnuːˌʊm",
+          "meaning": "continuum"
+        }
+      ]
     },
     {
       "de": "Wir nutzen diese Maschinerie nur auf raffinierte Weisen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Weise",
+          "ipa": "vˈaɪzə",
+          "meaning": "way; manner"
+        }
+      ]
     },
     {
       "de": "Ein Beispiel: Man kann einer Laborratte beibringen, bereitwillig zwei Minuten zu warten, nachdem sie einen Hebel gedrückt hat – zwei Minuten bis zur Belohnung.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Beispiel",
+          "ipa": "bˈaɪʃpiːl",
+          "meaning": "example"
+        },
+        {
+          "word": "Belohnung",
+          "ipa": "bəlˈoːnʊŋ",
+          "meaning": "reward"
+        }
+      ]
     },
     {
       "de": "Ein Affe wartet vielleicht dreißig Minuten.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "vielleicht",
+          "ipa": "fɪlˈaɪçt",
+          "meaning": "perhaps; maybe"
+        }
+      ]
     },
     {
       "de": "Wir Menschen warten ein ganzes Leben lang.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Leben",
+          "ipa": "lˈeːbən",
+          "meaning": "life"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "lang",
+          "ipa": "lˈaŋ",
+          "meaning": "for a long time"
+        }
+      ]
     },
     {
       "de": "Wir lernen fleißig in Schule und Universität und arbeiten hart, damit wir im Alter viel Geld haben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "arbeiten",
+          "ipa": "ˈaɾbaɪtən",
+          "meaning": "to work"
+        },
+        {
+          "word": "lernen",
+          "ipa": "lˈɛɾnən",
+          "meaning": "to learn"
+        }
+      ]
     },
     {
       "de": "Wir arbeiten in Erwartung von Dingen nach unserem Tod, wenn wir an ein Jenseits glauben – da bekommt man die Belohnung erst, wenn man schon tot ist.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Belohnung",
+          "ipa": "bəlˈoːnʊŋ",
+          "meaning": "reward"
+        },
+        {
+          "word": "Ding",
+          "ipa": "dˈɪŋ",
+          "meaning": "thing"
+        },
+        {
+          "word": "arbeiten",
+          "ipa": "ˈaɾbaɪtən",
+          "meaning": "to work"
+        },
+        {
+          "word": "bekommen",
+          "ipa": "bəkˈɔmən",
+          "meaning": "to get; to receive"
+        },
+        {
+          "word": "glauben",
+          "ipa": "ɡlˈaʊbən",
+          "meaning": "to believe"
+        },
+        {
+          "word": "schon",
+          "ipa": "ʃˈoːn",
+          "meaning": "already"
+        }
+      ]
     },
     {
       "de": "Wir sorgen uns um die Welt, die wir unseren Enkeln hinterlassen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Welt",
+          "ipa": "vˈɛlt",
+          "meaning": "world"
+        }
+      ]
     },
     {
       "de": "Dieses »Ich bin bereit, mich anzustrengen, um irgendwann in der Zukunft eine Belohnung zu bekommen« – darin sind wir wie kein anderes Tier.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Belohnung",
+          "ipa": "bəlˈoːnʊŋ",
+          "meaning": "reward"
+        },
+        {
+          "word": "Tier",
+          "ipa": "tˈiːɾ",
+          "meaning": "animal"
+        },
+        {
+          "word": "bekommen",
+          "ipa": "bəkˈɔmən",
+          "meaning": "to get; to receive"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        },
+        {
+          "word": "darin",
+          "ipa": "dɑːrˈɪn",
+          "meaning": "in it; therein"
+        }
+      ]
     },
     {
       "de": "ZEIT: Und das recht komplexe Sozialverhalten, das Menschen manchmal zeigen – ist das ebenfalls etwas sehr Besonderes?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Besondere",
+          "ipa": "bəzˈɔndərə",
+          "meaning": "special feature; something distinctive"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "zeigen",
+          "ipa": "tsˈaɪɡən",
+          "meaning": "to show"
+        },
+        {
+          "word": "manchmal",
+          "ipa": "mˈançmɑːl",
+          "meaning": "sometimes"
+        },
+        {
+          "word": "sehr",
+          "ipa": "zˈeːɾ",
+          "meaning": "very"
+        }
+      ]
     },
     {
       "de": "Oder beobachten Sie dasselbe bei anderen Säugetieren?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "beobachten",
+          "ipa": "bəˈoːbaxtən",
+          "meaning": "to observe"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        }
+      ]
     },
     {
       "de": "Sapolsky: Es kommt darauf an, wie man »dasselbe« definiert.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "kommen",
+          "ipa": "kˈɔmən",
+          "meaning": "to come"
+        }
+      ]
     },
     {
       "de": "Vieles kann sehr ähnlich sein, aber auch hier gibt es etwas Seltsames am Menschen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "hier",
+          "ipa": "hˈiːɾ",
+          "meaning": "here"
+        },
+        {
+          "word": "sehr",
+          "ipa": "zˈeːɾ",
+          "meaning": "very"
+        }
+      ]
     },
     {
       "de": "Bei Schimpansen, Pavianen und anderen Affen sind die Motivationen nicht besonders ausgefeilt:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Pavian",
+          "ipa": "pˌɑviːˈɑːn",
+          "meaning": "baboon"
+        },
+        {
+          "word": "Schimpanse",
+          "ipa": "ʃˈɪmpanzə",
+          "meaning": "chimpanzee"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        }
+      ]
     },
     {
       "de": "Im Grunde geht es um Nahrung, Sex und sozialen Status.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Grund",
+          "ipa": "ɡɾˈʊnt",
+          "meaning": "reason; basis"
+        },
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        },
+        {
+          "word": "sozial",
+          "ipa": "zˌoːtsiːˈɑːl",
+          "meaning": "social"
+        }
+      ]
     },
     {
       "de": "Und wir?",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Auch wir können aus diesen Dingen Freude ziehen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Ding",
+          "ipa": "dˈɪŋ",
+          "meaning": "thing"
+        },
+        {
+          "word": "ziehen",
+          "ipa": "tsˈiːən",
+          "meaning": "to pull; to draw"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Aber uns beglückt ebenso, ein Haiku zu lesen oder im Lotto zu gewinnen.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Bei Menschen geht es noch viel mehr um die Erwartung von Belohnung.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Belohnung",
+          "ipa": "bəlˈoːnʊŋ",
+          "meaning": "reward"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        },
+        {
+          "word": "mehr",
+          "ipa": "mˈeːɾ",
+          "meaning": "more"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        },
+        {
+          "word": "viel",
+          "ipa": "fˈiːl",
+          "meaning": "a lot; much"
+        }
+      ]
     },
     {
       "de": "Die beteiligten Hirnregionen und der Neurotransmitter Dopamin vermitteln Belohnung und Freude.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Belohnung",
+          "ipa": "bəlˈoːnʊŋ",
+          "meaning": "reward"
+        }
+      ]
     },
     {
       "de": "Wir Menschen können 14 Jahre lang versuchen, ein mathematisches Theorem zu beweisen, oder die vollkommenste Klavierdarbietung aller Zeiten hinlegen und uns daran erfreuen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Jahr",
+          "ipa": "jˈɑːɾ",
+          "meaning": "year"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "Zeit",
+          "ipa": "tsˈaɪt",
+          "meaning": "time"
+        },
+        {
+          "word": "lang",
+          "ipa": "lˈaŋ",
+          "meaning": "for a long time"
+        }
+      ]
     },
     {
       "de": "Bei den meisten Säugetieren ist die Zahl der Dinge überschaubar, wenn es um Belohnung, Erwartung und Motivation geht.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Belohnung",
+          "ipa": "bəlˈoːnʊŋ",
+          "meaning": "reward"
+        },
+        {
+          "word": "Ding",
+          "ipa": "dˈɪŋ",
+          "meaning": "thing"
+        },
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        }
+      ]
     },
     {
       "de": "Seltsam, oder?",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "ZEIT: Es klingt ein bisschen so wie in einem Woody-Allen-Film:",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Intellektuelle Leute in Manhattan reden über superabstrakte Dinge – und am Ende geht es doch immer um Sex.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Ding",
+          "ipa": "dˈɪŋ",
+          "meaning": "thing"
+        },
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        },
+        {
+          "word": "immer",
+          "ipa": "ˈɪmɜ",
+          "meaning": "always"
+        }
+      ]
     },
     {
       "de": "Die andere Sichtweise wäre:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        }
+      ]
     },
     {
       "de": "In meinem Gehirn passiert etwas, aber ich kann entscheiden, ob Sex das Wichtigste in meinem Leben ist oder nicht.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gehirn",
+          "ipa": "ɡəhˈɪɾn",
+          "meaning": "brain"
+        },
+        {
+          "word": "Leben",
+          "ipa": "lˈeːbən",
+          "meaning": "life"
+        },
+        {
+          "word": "entscheiden",
+          "ipa": "ɛntʃˈaɪdən",
+          "meaning": "to decide"
+        }
+      ]
     },
     {
       "de": "Gibt es nicht eine zusätzliche Ebene bei uns Menschen, sodass ich über meine Gefühle nachdenken kann, bevor ich handle?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gefühl",
+          "ipa": "ɡəfˈyːl",
+          "meaning": "feeling"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "nachdenken",
+          "ipa": "nˈaxdɛŋkən",
+          "meaning": "to think about; to reflect"
+        }
+      ]
     },
     {
       "de": "Und haben Tiere die auch?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Tier",
+          "ipa": "tˈiːɾ",
+          "meaning": "animal"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Sapolsky:",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Bei uns können auch die Gefühle zuerst kommen, und dann denken wir uns eine Erklärung aus, die es so aussehen lässt, als hätten wir gerade etwas Logisches mit unseren Gefühlen getan.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gefühl",
+          "ipa": "ɡəfˈyːl",
+          "meaning": "feeling"
+        },
+        {
+          "word": "denken",
+          "ipa": "dˈɛŋkən",
+          "meaning": "to think"
+        },
+        {
+          "word": "kommen",
+          "ipa": "kˈɔmən",
+          "meaning": "to come"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        },
+        {
+          "word": "gerade",
+          "ipa": "ɡərˈɑːdə",
+          "meaning": "just; right now"
+        }
+      ]
     },
     {
       "de": "Wir können es also in beide Richtungen laufen lassen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "lassen",
+          "ipa": "lˈasən",
+          "meaning": "to let; to allow"
+        },
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        }
+      ]
     },
     {
       "de": "Vielleicht lässt sich das so zusammenfassen:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "vielleicht",
+          "ipa": "fɪlˈaɪçt",
+          "meaning": "perhaps; maybe"
+        }
+      ]
     },
     {
       "de": "Ja, wir sind eine biologische Maschine, genau wie jeder andere Organismus.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Maschine",
+          "ipa": "maʃˈiːnə",
+          "meaning": "machine"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        },
+        {
+          "word": "biologisch",
+          "ipa": "bˌɪoːlˈoːɡɪʃ",
+          "meaning": "biological"
+        },
+        {
+          "word": "genau",
+          "ipa": "ɡənˈaʊ",
+          "meaning": "exactly"
+        }
+      ]
     },
     {
       "de": "Aber wir sind die einzige biologische Maschine, die erkennen kann, dass sie eine ist – und die etwas darüber lernen kann, wo bei uns die Knöpfe und Hebel sitzen und welche Dinge unser künftiges Verhalten beeinflussen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Ding",
+          "ipa": "dˈɪŋ",
+          "meaning": "thing"
+        },
+        {
+          "word": "Maschine",
+          "ipa": "maʃˈiːnə",
+          "meaning": "machine"
+        },
+        {
+          "word": "Verhalten",
+          "ipa": "fɛɾhˈaltən",
+          "meaning": "behavior"
+        },
+        {
+          "word": "lernen",
+          "ipa": "lˈɛɾnən",
+          "meaning": "to learn"
+        },
+        {
+          "word": "biologisch",
+          "ipa": "bˌɪoːlˈoːɡɪʃ",
+          "meaning": "biological"
+        },
+        {
+          "word": "darüber",
+          "ipa": "dɑːrˈyːbɜ",
+          "meaning": "about it; over it"
+        }
+      ]
     },
     {
       "de": "Manchmal sind das ganz einfache Dinge:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Ding",
+          "ipa": "dˈɪŋ",
+          "meaning": "thing"
+        },
+        {
+          "word": "ganz",
+          "ipa": "ɡˈants",
+          "meaning": "quite; entirely"
+        },
+        {
+          "word": "manchmal",
+          "ipa": "mˈançmɑːl",
+          "meaning": "sometimes"
+        }
+      ]
     },
     {
       "de": "Fälle keine überstürzten Urteile, wenn du richtig hungrig bist, weil du dann weniger vernünftig entscheidest, mehr Unsinn machst, impulsiver bist.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "machen",
+          "ipa": "mˈaxən",
+          "meaning": "to make; to do"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "Wir kennen sogar die Biologie dahinter und die beteiligte Hirnregion.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Wir zeigen ständig, dass wir zu dieser Selbstreflexion fähig sind, der keine andere Spezies auch nur nahekommt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Spezies",
+          "ipa": "ʃpˈeːtsɪəs",
+          "meaning": "species"
+        },
+        {
+          "word": "zeigen",
+          "ipa": "tsˈaɪɡən",
+          "meaning": "to show"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "»Fragen über das Bewusstsein machen mich unruhig und ängstlich«",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Bewusstsein",
+          "ipa": "bəvˈʊsʃtzaɪn",
+          "meaning": "consciousness; awareness"
+        },
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "machen",
+          "ipa": "mˈaxən",
+          "meaning": "to make; to do"
+        }
+      ]
     },
     {
       "de": "ZEIT: Können Tiere rationale Entscheidungen treffen?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Entscheidung",
+          "ipa": "ɛntʃˈaɪdʊŋ",
+          "meaning": "decision"
+        },
+        {
+          "word": "Tier",
+          "ipa": "tˈiːɾ",
+          "meaning": "animal"
+        },
+        {
+          "word": "treffen",
+          "ipa": "tɾˈɛfən",
+          "meaning": "to meet; to make (a decision)"
+        }
+      ]
     },
     {
       "de": "Ist das ein Kontinuum der Entwicklung?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Entwicklung",
+          "ipa": "ɛntvˈɪklʊŋ",
+          "meaning": "development"
+        },
+        {
+          "word": "Kontinuum",
+          "ipa": "kɔntˈiːnuːˌʊm",
+          "meaning": "continuum"
+        }
+      ]
     },
     {
       "de": "Sapolsky: Andere Primaten können sehr rational denken, sie können Probleme lösen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "denken",
+          "ipa": "dˈɛŋkən",
+          "meaning": "to think"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        },
+        {
+          "word": "sehr",
+          "ipa": "zˈeːɾ",
+          "meaning": "very"
+        }
+      ]
     },
     {
       "de": "Krähen und Raben können für die Zukunft planen;",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "sie verstecken Nahrung als Vorbereitung auf den Winter.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Es gibt also allerlei raffinierte Kognition, und die meisten Forscher sehen uns da auf einem Kontinuum.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Kontinuum",
+          "ipa": "kɔntˈiːnuːˌʊm",
+          "meaning": "continuum"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        }
+      ]
     },
     {
       "de": "In dieser Hinsicht sind wir nichts Besonderes.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Besondere",
+          "ipa": "bəzˈɔndərə",
+          "meaning": "special feature; something distinctive"
+        }
+      ]
     },
     {
       "de": "ZEIT: Sind Menschen die einzigen Wesen, die ein Bewusstsein haben?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Bewusstsein",
+          "ipa": "bəvˈʊsʃtzaɪn",
+          "meaning": "consciousness; awareness"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        }
+      ]
     },
     {
       "de": "Sapolsky: Fragen über das Bewusstsein machen mich unruhig und ängstlich.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Bewusstsein",
+          "ipa": "bəvˈʊsʃtzaɪn",
+          "meaning": "consciousness; awareness"
+        },
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "machen",
+          "ipa": "mˈaxən",
+          "meaning": "to make; to do"
+        }
+      ]
     },
     {
       "de": "Ich verstehe das Bewusstsein nicht im Geringsten.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Bewusstsein",
+          "ipa": "bəvˈʊsʃtzaɪn",
+          "meaning": "consciousness; awareness"
+        }
+      ]
     },
     {
       "de": "Alle zehn Jahre mache ich meine Hausaufgaben, besorge mir eine gute aktuelle Übersichtsarbeit über die Neurobiologie des Bewusstseins und arbeite sie durch.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Bewusstsein",
+          "ipa": "bəvˈʊsʃtzaɪn",
+          "meaning": "consciousness; awareness"
+        },
+        {
+          "word": "Jahr",
+          "ipa": "jˈɑːɾ",
+          "meaning": "year"
+        },
+        {
+          "word": "arbeiten",
+          "ipa": "ˈaɾbaɪtən",
+          "meaning": "to work"
+        },
+        {
+          "word": "machen",
+          "ipa": "mˈaxən",
+          "meaning": "to make; to do"
+        }
+      ]
     },
     {
       "de": "Und ich komme immer zum selben Schluss:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "kommen",
+          "ipa": "kˈɔmən",
+          "meaning": "to come"
+        },
+        {
+          "word": "immer",
+          "ipa": "ˈɪmɜ",
+          "meaning": "always"
+        }
+      ]
     },
     {
       "de": "Ich verstehe nicht, was die Autoren sagen, und ich glaube auch nicht, dass sie es selbst verstehen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "glauben",
+          "ipa": "ɡlˈaʊbən",
+          "meaning": "to believe"
+        },
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Und sie haben es immer noch nicht herausgefunden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "immer",
+          "ipa": "ˈɪmɜ",
+          "meaning": "always"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        }
+      ]
     },
     {
       "de": "Also kann ich das für weitere zehn Jahre ignorieren.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Jahr",
+          "ipa": "jˈɑːɾ",
+          "meaning": "year"
+        },
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        }
+      ]
     },
     {
       "de": "Für mich ist intuitiv klar:",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Die anderen Menschenaffen haben ein Bewusstsein.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Bewusstsein",
+          "ipa": "bəvˈʊsʃtzaɪn",
+          "meaning": "consciousness; awareness"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        }
+      ]
     },
     {
       "de": "Und es dämmert mir allmählich, dass auch künstliche Intelligenzen ein Bewusstsein haben könnten – was ich zutiefst beunruhigend finde.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Bewusstsein",
+          "ipa": "bəvˈʊsʃtzaɪn",
+          "meaning": "consciousness; awareness"
+        },
+        {
+          "word": "finden",
+          "ipa": "fˈɪndən",
+          "meaning": "to find"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "ZEIT: Sie sind einer der führenden Experten auf diesem Gebiet – und Sie sagen mir, Sie hätten keine Ahnung, worüber wir reden, wenn wir über Bewusstsein sprechen?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Bewusstsein",
+          "ipa": "bəvˈʊsʃtzaɪn",
+          "meaning": "consciousness; awareness"
+        },
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        }
+      ]
     },
     {
       "de": "Sapolsky:",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Ja.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Wenn ich auf einer Konferenz bin und die Forscherinnen und Forscher anfangen, über Bewusstsein zu reden, gehe ich auf die Toilette und hole mir danach ein paar Kekse, weil es mir einfach zu viel ist.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Bewusstsein",
+          "ipa": "bəvˈʊsʃtzaɪn",
+          "meaning": "consciousness; awareness"
+        },
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        },
+        {
+          "word": "einfach",
+          "ipa": "ˈaɪnfˌax",
+          "meaning": "simply; easily"
+        }
+      ]
     },
     {
       "de": "ZEIT: Glauben Sie, dass auch Menschenaffen ein Bewusstsein haben?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Bewusstsein",
+          "ipa": "bəvˈʊsʃtzaɪn",
+          "meaning": "consciousness; awareness"
+        },
+        {
+          "word": "glauben",
+          "ipa": "ɡlˈaʊbən",
+          "meaning": "to believe"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Sapolsky:",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "In einer Art Kontinuum, ja – aber versprechen Sie mir, dass Sie mich nicht nach weiteren Details fragen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Kontinuum",
+          "ipa": "kɔntˈiːnuːˌʊm",
+          "meaning": "continuum"
+        },
+        {
+          "word": "fragen",
+          "ipa": "frˈɑːɡən",
+          "meaning": "to ask"
+        }
+      ]
     },
     {
       "de": "Das ist eine reine, formlose Intuition.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "ZEIT: Eine heute noch interessantere Frage wäre:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        }
+      ]
     },
     {
       "de": "Brauchen wir ein besonderes Substrat, um so etwas wie Bewusstsein hervorzubringen?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Bewusstsein",
+          "ipa": "bəvˈʊsʃtzaɪn",
+          "meaning": "consciousness; awareness"
+        }
+      ]
     },
     {
       "de": "Sie erwähnten KI.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Wenn sie Gefühle und Bewusstsein simuliert, ist das dasselbe, wie bewusst zu sein und Gefühle zu haben?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Bewusstsein",
+          "ipa": "bəvˈʊsʃtzaɪn",
+          "meaning": "consciousness; awareness"
+        },
+        {
+          "word": "Gefühl",
+          "ipa": "ɡəfˈyːl",
+          "meaning": "feeling"
+        }
+      ]
     },
     {
       "de": "Sapolsky: Ich weiß es nicht.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "wissen",
+          "ipa": "vˈɪsən",
+          "meaning": "to know"
+        }
+      ]
     },
     {
       "de": "Und es beunruhigt mich.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Kürzlich habe ich gelesen, dass die KI-Leute bei Anthropic – als Stanford-Angehöriger hat man zwei der größten Unternehmen quasi gleich um die Ecke – gerade eine große Konferenz mit Religionsvertretern abgehalten haben: über Bewusstsein, darüber, ob eine KI leiden kann, ob sie einen moralischen Kompass haben kann, der über das hinausgeht, was wir ihr einprogrammieren.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Bewusstsein",
+          "ipa": "bəvˈʊsʃtzaɪn",
+          "meaning": "consciousness; awareness"
+        },
+        {
+          "word": "leiden",
+          "ipa": "lˈaɪdən",
+          "meaning": "to suffer"
+        },
+        {
+          "word": "groß",
+          "ipa": "ɡɾˈoːs",
+          "meaning": "large; big"
+        },
+        {
+          "word": "moralisch",
+          "ipa": "moːrˈɑlɪʃ",
+          "meaning": "moral"
+        },
+        {
+          "word": "darüber",
+          "ipa": "dɑːrˈyːbɜ",
+          "meaning": "about it; over it"
+        },
+        {
+          "word": "gerade",
+          "ipa": "ɡərˈɑːdə",
+          "meaning": "just; right now"
+        }
+      ]
     },
     {
       "de": "Das Fazit der KI-Leute und der Theologen war: Wir wissen es nicht.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "wissen",
+          "ipa": "vˈɪsən",
+          "meaning": "to know"
+        }
+      ]
     },
     {
       "de": "Das ist ganz neues Terrain.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "ganz",
+          "ipa": "ɡˈants",
+          "meaning": "quite; entirely"
+        }
+      ]
     },
     {
       "de": "Am meisten Einblick in Ihre Frage – gibt es ein anderes Substrat?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        }
+      ]
     },
     {
       "de": "– bekommt man meines Erachtens über die Idee der emergenten Komplexität.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Komplexität",
+          "ipa": "kɔmplˌɛksiːtˈɛːt",
+          "meaning": "complexity"
+        },
+        {
+          "word": "bekommen",
+          "ipa": "bəkˈɔmən",
+          "meaning": "to get; to receive"
+        }
+      ]
     },
     {
       "de": "Man nimmt zehn Neuronen und wirft sie zusammen;",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Neuron",
+          "ipa": "nˈɔøroːn",
+          "meaning": "neuron"
+        },
+        {
+          "word": "nehmen",
+          "ipa": "nˈeːmən",
+          "meaning": "to take"
+        }
+      ]
     },
     {
       "de": "vielleicht steuert das einen ganz einfachen Wurm.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "ganz",
+          "ipa": "ɡˈants",
+          "meaning": "quite; entirely"
+        },
+        {
+          "word": "vielleicht",
+          "ipa": "fɪlˈaɪçt",
+          "meaning": "perhaps; maybe"
+        }
+      ]
     },
     {
       "de": "Man nimmt eine Million, wirft sie zusammen, und sie organisieren sich selbst zu einem Nervensystem, das vielleicht eine Qualle steuern kann.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "nehmen",
+          "ipa": "nˈeːmən",
+          "meaning": "to take"
+        },
+        {
+          "word": "vielleicht",
+          "ipa": "fɪlˈaɪçt",
+          "meaning": "perhaps; maybe"
+        }
+      ]
     },
     {
       "de": "Mit einer Milliarde hat man einen schlauen Vogel;",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Milliarde",
+          "ipa": "mˈɪliːˌaɾdə",
+          "meaning": "billion"
+        }
+      ]
     },
     {
       "de": "mit zehn Milliarden einen Hund;",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Milliarde",
+          "ipa": "mˈɪliːˌaɾdə",
+          "meaning": "billion"
+        }
+      ]
     },
     {
       "de": "dreißig Milliarden: ein Schimpanse; 80 Milliarden: daraus entstehen Ästhetik, Theologie und Wirtschaftstheorie, und das alles aus genau denselben biologischen Bausteinen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Milliarde",
+          "ipa": "mˈɪliːˌaɾdə",
+          "meaning": "billion"
+        },
+        {
+          "word": "Schimpanse",
+          "ipa": "ʃˈɪmpanzə",
+          "meaning": "chimpanzee"
+        },
+        {
+          "word": "entstehen",
+          "ipa": "ɛntʃtˈeːən",
+          "meaning": "to arise; to come into being"
+        },
+        {
+          "word": "biologisch",
+          "ipa": "bˌɪoːlˈoːɡɪʃ",
+          "meaning": "biological"
+        },
+        {
+          "word": "genau",
+          "ipa": "ɡənˈaʊ",
+          "meaning": "exactly"
+        }
+      ]
     },
     {
       "de": "Daraus schließt man: Genügend Quantität erzeugt neue Arten von Qualität.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Vielleicht gibt es bei KI eine entsprechende »Währung«:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "vielleicht",
+          "ipa": "fɪlˈaɪçt",
+          "meaning": "perhaps; maybe"
+        }
+      ]
     },
     {
       "de": "Hat man genug davon – und hier zeige ich meine völlige Unwissenheit –, unterliegt auch dieses System dem Prinzip »Quantität erzeugt neue Arten von Qualität«.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "System",
+          "ipa": "zʏstˈeːm",
+          "meaning": "system"
+        },
+        {
+          "word": "zeigen",
+          "ipa": "tsˈaɪɡən",
+          "meaning": "to show"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "hier",
+          "ipa": "hˈiːɾ",
+          "meaning": "here"
+        }
+      ]
     },
     {
       "de": "ZEIT: Ich habe aus Ihren Arbeiten gelernt, dass das menschliche Gehirn im Grunde ein Gehirn ist, das ein oder zwei Runden mehr gedreht hat, um mehr Neuronen zu produzieren und komplexer zu sein.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gehirn",
+          "ipa": "ɡəhˈɪɾn",
+          "meaning": "brain"
+        },
+        {
+          "word": "Grund",
+          "ipa": "ɡɾˈʊnt",
+          "meaning": "reason; basis"
+        },
+        {
+          "word": "Neuron",
+          "ipa": "nˈɔøroːn",
+          "meaning": "neuron"
+        },
+        {
+          "word": "lernen",
+          "ipa": "lˈɛɾnən",
+          "meaning": "to learn"
+        },
+        {
+          "word": "menschlich",
+          "ipa": "mˈɛnʃlɪç",
+          "meaning": "human; humane"
+        },
+        {
+          "word": "mehr",
+          "ipa": "mˈeːɾ",
+          "meaning": "more"
+        }
+      ]
     },
     {
       "de": "Ist es einfach so, dass unsere Hardware ein bisschen größer und komplexer ist als die anderer Tiere – und das war’s?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Tier",
+          "ipa": "tˈiːɾ",
+          "meaning": "animal"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        },
+        {
+          "word": "einfach",
+          "ipa": "ˈaɪnfˌax",
+          "meaning": "simply; easily"
+        }
+      ]
     },
     {
       "de": "Haben wir im Grunde einfach mehr vom Gleichen?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Grund",
+          "ipa": "ɡɾˈʊnt",
+          "meaning": "reason; basis"
+        },
+        {
+          "word": "einfach",
+          "ipa": "ˈaɪnfˌax",
+          "meaning": "simply; easily"
+        },
+        {
+          "word": "mehr",
+          "ipa": "mˈeːɾ",
+          "meaning": "more"
+        }
+      ]
     },
     {
       "de": "Sapolsky: Wir haben mehr vom Gleichen, und daraus entstehen durch Selbstorganisation kompliziertere Dinge.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Ding",
+          "ipa": "dˈɪŋ",
+          "meaning": "thing"
+        },
+        {
+          "word": "entstehen",
+          "ipa": "ɛntʃtˈeːən",
+          "meaning": "to arise; to come into being"
+        }
+      ]
     },
     {
       "de": "Einer der endlos wiederholten Sätze ist, dass wir rund 98,5 Prozent unserer DNA mit Schimpansen teilen, ebenso mit Bonobos.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        },
+        {
+          "word": "Schimpanse",
+          "ipa": "ʃˈɪmpanzə",
+          "meaning": "chimpanzee"
+        }
+      ]
     },
     {
       "de": "Als das menschliche und dann das erste Schimpansen-Genom sequenziert wurden, war das total aufregend:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "menschlich",
+          "ipa": "mˈɛnʃlɪç",
+          "meaning": "human; humane"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "Was sind die anderthalb Prozent, die sich unterscheiden?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        }
+      ]
     },
     {
       "de": "Man dachte, das wären erstaunliche Gene fürs Gehirn, die alles erklären.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gehirn",
+          "ipa": "ɡəhˈɪɾn",
+          "meaning": "brain"
+        },
+        {
+          "word": "denken",
+          "ipa": "dˈɛŋkən",
+          "meaning": "to think"
+        }
+      ]
     },
     {
       "de": "Es stellte sich aber heraus: Die Hälfte der genetischen Unterschiede hat damit zu tun, dass der Geruchssinn von Affen viel besser ist als unserer.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Unterschied",
+          "ipa": "ˌʊntɜʃˈiːt",
+          "meaning": "difference"
+        },
+        {
+          "word": "stellen",
+          "ipa": "ʃtˈɛlən",
+          "meaning": "to put; to pose"
+        },
+        {
+          "word": "aber",
+          "ipa": "ˈɑːbɜ",
+          "meaning": "however; but"
+        },
+        {
+          "word": "viel",
+          "ipa": "fˈiːl",
+          "meaning": "a lot; much"
+        }
+      ]
     },
     {
       "de": "Andere Unterschiede betreffen das viele Fell über den Schultern oder das Immunsystem.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Unterschied",
+          "ipa": "ˌʊntɜʃˈiːt",
+          "meaning": "difference"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        }
+      ]
     },
     {
       "de": "Wo sind die Gene fürs Gehirn, die die Unterschiede erklären?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gehirn",
+          "ipa": "ɡəhˈɪɾn",
+          "meaning": "brain"
+        },
+        {
+          "word": "Unterschied",
+          "ipa": "ˌʊntɜʃˈiːt",
+          "meaning": "difference"
+        }
+      ]
     },
     {
       "de": "Es gibt gar nicht so viele davon.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        }
+      ]
     },
     {
       "de": "Und einige der ersten, die man verstanden hat, bringen genau das auf den Punkt, was Sie gerade gesagt haben:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "genau",
+          "ipa": "ɡənˈaʊ",
+          "meaning": "exactly"
+        },
+        {
+          "word": "gerade",
+          "ipa": "ɡərˈɑːdə",
+          "meaning": "just; right now"
+        }
+      ]
     },
     {
       "de": "Gene, die mit der Zahl der Zellteilungsrunden zusammenhängen, die Stammzellen im fetalen Gehirn durchlaufen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gehirn",
+          "ipa": "ɡəhˈɪɾn",
+          "meaning": "brain"
+        }
+      ]
     },
     {
       "de": "Mit anderen Worten: Man nimmt ein Schimpansengehirn und manipuliert seine fetale Genetik so, dass es ein paar Teilungsrunden mehr durchläuft und auf die menschliche Zahl an Neuronen kommt – und dann werden auch Schimpansen Theologie erfinden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Neuron",
+          "ipa": "nˈɔøroːn",
+          "meaning": "neuron"
+        },
+        {
+          "word": "Schimpanse",
+          "ipa": "ʃˈɪmpanzə",
+          "meaning": "chimpanzee"
+        },
+        {
+          "word": "kommen",
+          "ipa": "kˈɔmən",
+          "meaning": "to come"
+        },
+        {
+          "word": "manipulieren",
+          "ipa": "mˌɑniːpuːlˈiːrən",
+          "meaning": "to manipulate"
+        },
+        {
+          "word": "nehmen",
+          "ipa": "nˈeːmən",
+          "meaning": "to take"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        },
+        {
+          "word": "menschlich",
+          "ipa": "mˈɛnʃlɪç",
+          "meaning": "human; humane"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "Eine bis zur Unkenntlichkeit andere Theologie und Ästhetik, aber immerhin.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        }
+      ]
     },
     {
       "de": "ZEIT: Warum sind wir bei einem bestimmten Grad an Komplexität stehen geblieben?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Komplexität",
+          "ipa": "kɔmplˌɛksiːtˈɛːt",
+          "meaning": "complexity"
+        },
+        {
+          "word": "bleiben",
+          "ipa": "blˈaɪbən",
+          "meaning": "to remain; to stay"
+        },
+        {
+          "word": "warum",
+          "ipa": "vɑːrˈʊm",
+          "meaning": "why"
+        }
+      ]
     },
     {
       "de": "Wäre es nicht logisch, dass es noch eine Ebene gäbe und noch eine, bis wir das Optimum erreicht hätten?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        }
+      ]
     },
     {
       "de": "Warum haben wir Menschen keine Superintelligenz?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "warum",
+          "ipa": "vɑːrˈʊm",
+          "meaning": "why"
+        }
+      ]
     },
     {
       "de": "Sapolsky: Fantastische Frage – über eine Variante davon denke ich seit ein paar Jahren obsessiv nach.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "Jahr",
+          "ipa": "jˈɑːɾ",
+          "meaning": "year"
+        },
+        {
+          "word": "denken",
+          "ipa": "dˈɛŋkən",
+          "meaning": "to think"
+        }
+      ]
     },
     {
       "de": "Ich habe keine Antwort, aber lassen Sie es mich so umformulieren:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "lassen",
+          "ipa": "lˈasən",
+          "meaning": "to let; to allow"
+        }
+      ]
     },
     {
       "de": "Wir haben 80 Milliarden Neuronen – warum nicht 100, warum nicht 200 Milliarden?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Milliarde",
+          "ipa": "mˈɪliːˌaɾdə",
+          "meaning": "billion"
+        },
+        {
+          "word": "Neuron",
+          "ipa": "nˈɔøroːn",
+          "meaning": "neuron"
+        },
+        {
+          "word": "warum",
+          "ipa": "vɑːrˈʊm",
+          "meaning": "why"
+        }
+      ]
     },
     {
       "de": "Ich glaube, wir stoßen schon bei diesen 80 Milliarden an einen Konstruktionsfehler des menschlichen Gehirns.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gehirn",
+          "ipa": "ɡəhˈɪɾn",
+          "meaning": "brain"
+        },
+        {
+          "word": "Milliarde",
+          "ipa": "mˈɪliːˌaɾdə",
+          "meaning": "billion"
+        },
+        {
+          "word": "glauben",
+          "ipa": "ɡlˈaʊbən",
+          "meaning": "to believe"
+        },
+        {
+          "word": "menschlich",
+          "ipa": "mˈɛnʃlɪç",
+          "meaning": "human; humane"
+        },
+        {
+          "word": "schon",
+          "ipa": "ʃˈoːn",
+          "meaning": "already"
+        }
+      ]
     },
     {
       "de": "Welchen?",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Psychische Erkrankungen.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Warum ist es so, dass 25 bis 30 Prozent der Menschen irgendwann erleben, dass ihr Gehirn in diesen Zustand gerät, den wir psychische Krankheit nennen?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gehirn",
+          "ipa": "ɡəhˈɪɾn",
+          "meaning": "brain"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        },
+        {
+          "word": "nennen",
+          "ipa": "nˈɛnən",
+          "meaning": "to name; to call"
+        },
+        {
+          "word": "warum",
+          "ipa": "vɑːrˈʊm",
+          "meaning": "why"
+        }
+      ]
     },
     {
       "de": "Und, am wichtigsten:",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Anders als eine Herzkrankheit, die einen mit 80 erwischt, treffen psychische Erkrankungen die Menschen meist schon in der Jugend oder im jungen Erwachsenenalter.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "treffen",
+          "ipa": "tɾˈɛfən",
+          "meaning": "to meet; to make (a decision)"
+        },
+        {
+          "word": "anders",
+          "ipa": "ˈandɜs",
+          "meaning": "differently"
+        },
+        {
+          "word": "schon",
+          "ipa": "ʃˈoːn",
+          "meaning": "already"
+        }
+      ]
     },
     {
       "de": "Wir beobachten eine unvermeidliche konstruktionsbedingte Schwachstelle in dem, was entsteht, wenn man 80 Milliarden Neuronen hat.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Milliarde",
+          "ipa": "mˈɪliːˌaɾdə",
+          "meaning": "billion"
+        },
+        {
+          "word": "Neuron",
+          "ipa": "nˈɔøroːn",
+          "meaning": "neuron"
+        },
+        {
+          "word": "beobachten",
+          "ipa": "bəˈoːbaxtən",
+          "meaning": "to observe"
+        },
+        {
+          "word": "entstehen",
+          "ipa": "ɛntʃtˈeːən",
+          "meaning": "to arise; to come into being"
+        }
+      ]
     },
     {
       "de": "Ich glaube, die hohe Wahrscheinlichkeit, eine psychische Erkrankung zu entwickeln, ist der begrenzende Faktor.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "entwickeln",
+          "ipa": "ɛntvˈɪkəln",
+          "meaning": "to develop"
+        },
+        {
+          "word": "glauben",
+          "ipa": "ɡlˈaʊbən",
+          "meaning": "to believe"
+        }
+      ]
     },
     {
       "de": "Bei Schimpansen oder Pavianen sieht man so etwas nicht.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Pavian",
+          "ipa": "pˌɑviːˈɑːn",
+          "meaning": "baboon"
+        },
+        {
+          "word": "Schimpanse",
+          "ipa": "ʃˈɪmpanzə",
+          "meaning": "chimpanzee"
+        }
+      ]
     },
     {
       "de": "Das legt für mich zumindest nahe, dass es katastrophal wäre, wenn wir stattdessen 100 oder 200 Milliarden Neuronen hätten.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Milliarde",
+          "ipa": "mˈɪliːˌaɾdə",
+          "meaning": "billion"
+        },
+        {
+          "word": "Neuron",
+          "ipa": "nˈɔøroːn",
+          "meaning": "neuron"
+        }
+      ]
     },
     {
       "de": "ZEIT: Wenn ich KI-Entwickler wäre, würde ich Ihnen gut zuhören, denn vielleicht besteht die Gefahr, dass sich in anderen Systemen eine ähnliche Entwicklung vollzieht.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Entwicklung",
+          "ipa": "ɛntvˈɪklʊŋ",
+          "meaning": "development"
+        },
+        {
+          "word": "System",
+          "ipa": "zʏstˈeːm",
+          "meaning": "system"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        },
+        {
+          "word": "vielleicht",
+          "ipa": "fɪlˈaɪçt",
+          "meaning": "perhaps; maybe"
+        }
+      ]
     },
     {
       "de": "KIs sind zwar mit dem menschlichen Gehirn überhaupt nicht vergleichbar, sie sind längst nicht so komplex – aber ihre Komplexität nimmt gerade rasant zu.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gehirn",
+          "ipa": "ɡəhˈɪɾn",
+          "meaning": "brain"
+        },
+        {
+          "word": "Komplexität",
+          "ipa": "kɔmplˌɛksiːtˈɛːt",
+          "meaning": "complexity"
+        },
+        {
+          "word": "nehmen",
+          "ipa": "nˈeːmən",
+          "meaning": "to take"
+        },
+        {
+          "word": "menschlich",
+          "ipa": "mˈɛnʃlɪç",
+          "meaning": "human; humane"
+        },
+        {
+          "word": "gerade",
+          "ipa": "ɡərˈɑːdə",
+          "meaning": "just; right now"
+        }
+      ]
     },
     {
       "de": "Und auch hier sind Halluzinationen bereits zu beobachten.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "beobachten",
+          "ipa": "bəˈoːbaxtən",
+          "meaning": "to observe"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "bereits",
+          "ipa": "bərˈaɪts",
+          "meaning": "already"
+        },
+        {
+          "word": "hier",
+          "ipa": "hˈiːɾ",
+          "meaning": "here"
+        }
+      ]
     },
     {
       "de": "Sapolsky: Vielleicht handelt es sich um dasselbe Phänomen – nur in einer völlig anderen Sprache und in einem völlig anderen System.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "System",
+          "ipa": "zʏstˈeːm",
+          "meaning": "system"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        },
+        {
+          "word": "vielleicht",
+          "ipa": "fɪlˈaɪçt",
+          "meaning": "perhaps; maybe"
+        }
+      ]
     },
     {
       "de": "Es gibt inzwischen Psychiater, die der Frage nachgehen, ob eine KI leiden kann.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "leiden",
+          "ipa": "lˈaɪdən",
+          "meaning": "to suffer"
+        }
+      ]
     },
     {
       "de": "Wie würde Leiden bei einer KI aussehen, wenn in ihr ein Bewusstsein entsteht?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Bewusstsein",
+          "ipa": "bəvˈʊsʃtzaɪn",
+          "meaning": "consciousness; awareness"
+        },
+        {
+          "word": "entstehen",
+          "ipa": "ɛntʃtˈeːən",
+          "meaning": "to arise; to come into being"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Und was tun KIs, wenn sie leiden?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "leiden",
+          "ipa": "lˈaɪdən",
+          "meaning": "to suffer"
+        }
+      ]
     },
     {
       "de": "»Wir sind eine sehr merkwürdige Spezies«",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Spezies",
+          "ipa": "ʃpˈeːtsɪəs",
+          "meaning": "species"
+        },
+        {
+          "word": "sehr",
+          "ipa": "zˈeːɾ",
+          "meaning": "very"
+        }
+      ]
     },
     {
       "de": "ZEIT: Glauben Sie, dass wir darüber nachdenken müssen?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "glauben",
+          "ipa": "ɡlˈaʊbən",
+          "meaning": "to believe"
+        },
+        {
+          "word": "nachdenken",
+          "ipa": "nˈaxdɛŋkən",
+          "meaning": "to think about; to reflect"
+        },
+        {
+          "word": "darüber",
+          "ipa": "dɑːrˈyːbɜ",
+          "meaning": "about it; over it"
+        }
+      ]
     },
     {
       "de": "Dass wir uns womöglich schuldig machen, wenn wir solche KIs entwickeln, ohne zu berücksichtigen, dass sie vielleicht bereits ein Bewusstsein haben?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Bewusstsein",
+          "ipa": "bəvˈʊsʃtzaɪn",
+          "meaning": "consciousness; awareness"
+        },
+        {
+          "word": "entwickeln",
+          "ipa": "ɛntvˈɪkəln",
+          "meaning": "to develop"
+        },
+        {
+          "word": "machen",
+          "ipa": "mˈaxən",
+          "meaning": "to make; to do"
+        },
+        {
+          "word": "bereits",
+          "ipa": "bərˈaɪts",
+          "meaning": "already"
+        },
+        {
+          "word": "vielleicht",
+          "ipa": "fɪlˈaɪçt",
+          "meaning": "perhaps; maybe"
+        }
+      ]
     },
     {
       "de": "Vielleicht ist das eine dumme Frage.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "vielleicht",
+          "ipa": "fɪlˈaɪçt",
+          "meaning": "perhaps; maybe"
+        }
+      ]
     },
     {
       "de": "Aber was, wenn sie schon leiden und wir Millionen solcher Systeme bauen?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "System",
+          "ipa": "zʏstˈeːm",
+          "meaning": "system"
+        },
+        {
+          "word": "leiden",
+          "ipa": "lˈaɪdən",
+          "meaning": "to suffer"
+        },
+        {
+          "word": "schon",
+          "ipa": "ʃˈoːn",
+          "meaning": "already"
+        }
+      ]
     },
     {
       "de": "Sapolsky: Das ist eine große moralische Frage, der wir uns irgendwann stellen müssen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "stellen",
+          "ipa": "ʃtˈɛlən",
+          "meaning": "to put; to pose"
+        },
+        {
+          "word": "groß",
+          "ipa": "ɡɾˈoːs",
+          "meaning": "large; big"
+        },
+        {
+          "word": "moralisch",
+          "ipa": "moːrˈɑlɪʃ",
+          "meaning": "moral"
+        }
+      ]
     },
     {
       "de": "Lassen Sie mich ein Beispiel vom anderen Ende des Spektrums geben, das dennoch dieselben Fragen aufwirft.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Beispiel",
+          "ipa": "bˈaɪʃpiːl",
+          "meaning": "example"
+        },
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "lassen",
+          "ipa": "lˈasən",
+          "meaning": "to let; to allow"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        }
+      ]
     },
     {
       "de": "Eine Möglichkeit, das Gehirn zu untersuchen, besteht darin, es im gesamten Organismus zu erforschen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gehirn",
+          "ipa": "ɡəhˈɪɾn",
+          "meaning": "brain"
+        },
+        {
+          "word": "darin",
+          "ipa": "dɑːrˈɪn",
+          "meaning": "in it; therein"
+        }
+      ]
     },
     {
       "de": "Eine andere besteht darin, Neuronen zu entnehmen und sie in Petrischalen in Nährlösungen zu kultivieren.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Neuron",
+          "ipa": "nˈɔøroːn",
+          "meaning": "neuron"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        },
+        {
+          "word": "darin",
+          "ipa": "dɑːrˈɪn",
+          "meaning": "in it; therein"
+        }
+      ]
     },
     {
       "de": "Seit einigen Jahren hat man eine erstaunliche neue Kulturmethode für Nervenzellen entwickelt: dreidimensionale neuronale Kulturen, die man Organoide nennt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Jahr",
+          "ipa": "jˈɑːɾ",
+          "meaning": "year"
+        },
+        {
+          "word": "entwickeln",
+          "ipa": "ɛntvˈɪkəln",
+          "meaning": "to develop"
+        },
+        {
+          "word": "nennen",
+          "ipa": "nˈɛnən",
+          "meaning": "to name; to call"
+        }
+      ]
     },
     {
       "de": "Tausende Neuronen organisieren sich auf diese Weise selbst.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Neuron",
+          "ipa": "nˈɔøroːn",
+          "meaning": "neuron"
+        },
+        {
+          "word": "Weise",
+          "ipa": "vˈaɪzə",
+          "meaning": "way; manner"
+        }
+      ]
     },
     {
       "de": "Sie lagern sich zusammen und beginnen, Zellschichten zu bilden, die der Hirnrinde ähneln.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Sie entwickeln elektrische Aktivität, wie man sie in einem frühen Stadium eines fetalen Nervensystems beobachten kann.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "beobachten",
+          "ipa": "bəˈoːbaxtən",
+          "meaning": "to observe"
+        },
+        {
+          "word": "entwickeln",
+          "ipa": "ɛntvˈɪkəln",
+          "meaning": "to develop"
+        }
+      ]
     },
     {
       "de": "Man beginnt gerade erst, sich mit der Frage auseinanderzusetzen:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "gerade",
+          "ipa": "ɡərˈɑːdə",
+          "meaning": "just; right now"
+        }
+      ]
     },
     {
       "de": "Wann zieht man bei einem solchen Organoid den Stecker?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "ziehen",
+          "ipa": "tsˈiːən",
+          "meaning": "to pull; to draw"
+        }
+      ]
     },
     {
       "de": "Wann muss man die Möglichkeit in Betracht ziehen, dass es darin – genau wie Sie sagen – Leiden und Bewusstsein gibt?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Bewusstsein",
+          "ipa": "bəvˈʊsʃtzaɪn",
+          "meaning": "consciousness; awareness"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "ziehen",
+          "ipa": "tsˈiːən",
+          "meaning": "to pull; to draw"
+        },
+        {
+          "word": "darin",
+          "ipa": "dɑːrˈɪn",
+          "meaning": "in it; therein"
+        },
+        {
+          "word": "genau",
+          "ipa": "ɡənˈaʊ",
+          "meaning": "exactly"
+        }
+      ]
     },
     {
       "de": "Das ist inzwischen keine verrückte Frage mehr.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "mehr",
+          "ipa": "mˈeːɾ",
+          "meaning": "more"
+        }
+      ]
     },
     {
       "de": "ZEIT: Wie werde ich ein guter Mensch?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Sapolsky: Oje, warum fragen Sie ausgerechnet mich?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "fragen",
+          "ipa": "frˈɑːɡən",
+          "meaning": "to ask"
+        }
+      ]
     },
     {
       "de": "Ich habe keine Ahnung.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Das ist sehr kulturspezifisch, hängt stark von Zeit und Ort ab.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Zeit",
+          "ipa": "tsˈaɪt",
+          "meaning": "time"
+        },
+        {
+          "word": "sehr",
+          "ipa": "zˈeːɾ",
+          "meaning": "very"
+        }
+      ]
     },
     {
       "de": "Aber ich habe dazu eine sehr extreme Position:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "sehr",
+          "ipa": "zˈeːɾ",
+          "meaning": "very"
+        }
+      ]
     },
     {
       "de": "Ich glaube, wir stärken die menschliche Güte, wenn wir anerkennen, dass wir keinen freien Willen haben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Wille",
+          "ipa": "vˈɪlə",
+          "meaning": "will; free will"
+        },
+        {
+          "word": "glauben",
+          "ipa": "ɡlˈaʊbən",
+          "meaning": "to believe"
+        },
+        {
+          "word": "frei",
+          "ipa": "frˈaɪ",
+          "meaning": "free"
+        },
+        {
+          "word": "menschlich",
+          "ipa": "mˈɛnʃlɪç",
+          "meaning": "human; humane"
+        }
+      ]
     },
     {
       "de": "ZEIT: Wir hatten schon eine Folge zur Frage, ob wir einen freien Willen haben – die war ziemlich deprimierend.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Folge",
+          "ipa": "fˈɔlɡə",
+          "meaning": "consequence; result"
+        },
+        {
+          "word": "Frage",
+          "ipa": "frˈɑːɡə",
+          "meaning": "question"
+        },
+        {
+          "word": "Wille",
+          "ipa": "vˈɪlə",
+          "meaning": "will; free will"
+        },
+        {
+          "word": "frei",
+          "ipa": "frˈaɪ",
+          "meaning": "free"
+        },
+        {
+          "word": "schon",
+          "ipa": "ʃˈoːn",
+          "meaning": "already"
+        }
+      ]
     },
     {
       "de": "Nun deprimieren Sie mich noch mehr.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "mehr",
+          "ipa": "mˈeːɾ",
+          "meaning": "more"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        }
+      ]
     },
     {
       "de": "Bitte erklären Sie das.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Sapolsky: Ich glaube nicht nur, dass wir keinen freien Willen haben, sondern auch, dass es wunderbar wäre, wenn alle es akzeptieren würden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Wille",
+          "ipa": "vˈɪlə",
+          "meaning": "will; free will"
+        },
+        {
+          "word": "glauben",
+          "ipa": "ɡlˈaʊbən",
+          "meaning": "to believe"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "frei",
+          "ipa": "frˈaɪ",
+          "meaning": "free"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Es wäre enorm befreiend.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "befreiend",
+          "ipa": "bəfrˈaɪənt",
+          "meaning": "in a liberating way"
+        }
+      ]
     },
     {
       "de": "Wenn man Neuronen, Gene, frühe Erfahrungen, Umwelt, Kultur und ökologische Einflüsse zusammennimmt, bleibt kein Raum dafür, dass irgendein Teil des Gehirns gerade ein Verhalten in Gang setzt, das völlig unabhängig von seiner Vorgeschichte ist.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gehirn",
+          "ipa": "ɡəhˈɪɾn",
+          "meaning": "brain"
+        },
+        {
+          "word": "Neuron",
+          "ipa": "nˈɔøroːn",
+          "meaning": "neuron"
+        },
+        {
+          "word": "Verhalten",
+          "ipa": "fɛɾhˈaltən",
+          "meaning": "behavior"
+        },
+        {
+          "word": "bleiben",
+          "ipa": "blˈaɪbən",
+          "meaning": "to remain; to stay"
+        },
+        {
+          "word": "gerade",
+          "ipa": "ɡərˈɑːdə",
+          "meaning": "just; right now"
+        }
+      ]
     },
     {
       "de": "Warum hat der Organismus gerade das getan, was er getan hat?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "gerade",
+          "ipa": "ɡərˈɑːdə",
+          "meaning": "just; right now"
+        },
+        {
+          "word": "warum",
+          "ipa": "vɑːrˈʊm",
+          "meaning": "why"
+        }
+      ]
     },
     {
       "de": "Aufgrund dessen, was eine Sekunde zuvor geschah und eine Minute zuvor und eine Stunde zuvor und vor hundert Millionen Jahren – es ist diese Kontinuität vorausgehender Kausalität.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Jahr",
+          "ipa": "jˈɑːɾ",
+          "meaning": "year"
+        }
+      ]
     },
     {
       "de": "Es ist unmöglich, eine unverursachte Ursache zu finden, wenn es um das Gehirn und unser Verhalten geht.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gehirn",
+          "ipa": "ɡəhˈɪɾn",
+          "meaning": "brain"
+        },
+        {
+          "word": "Verhalten",
+          "ipa": "fɛɾhˈaltən",
+          "meaning": "behavior"
+        },
+        {
+          "word": "finden",
+          "ipa": "fˈɪndən",
+          "meaning": "to find"
+        },
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        }
+      ]
     },
     {
       "de": "Leute, die sich an der Idee stören, fragen typischerweise: Was für eine Gesellschaft hätten wir dann?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        },
+        {
+          "word": "fragen",
+          "ipa": "frˈɑːɡən",
+          "meaning": "to ask"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "Man kann moralische Verantwortung herausrechnen und trotzdem Menschen vor gefährlichen, kaputten Individuen schützen – das ist relativ leicht zu lösen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "moralisch",
+          "ipa": "moːrˈɑlɪʃ",
+          "meaning": "moral"
+        }
+      ]
     },
     {
       "de": "Wirklich wütend werden die Leute, wenn es um Anerkennung geht.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "wirklich",
+          "ipa": "vˈɪɾklɪç",
+          "meaning": "really; truly"
+        }
+      ]
     },
     {
       "de": "Dann sagen sie: »Ich habe so hart gearbeitet, um CEO meiner Firma zu werden und dieses riesige Gehalt zu haben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "arbeiten",
+          "ipa": "ˈaɾbaɪtən",
+          "meaning": "to work"
+        },
+        {
+          "word": "sagen",
+          "ipa": "zˈɑːɡən",
+          "meaning": "to say"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "Ich habe es verdient.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "verdienen",
+          "ipa": "fɛɾdˈiːnən",
+          "meaning": "to deserve; to earn"
+        }
+      ]
     },
     {
       "de": "Ich bin ein guter Mensch, ich verdiene es, als besser angesehen zu werden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "verdienen",
+          "ipa": "fɛɾdˈiːnən",
+          "meaning": "to deserve; to earn"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "«",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Das ist die Position eines Menschen, der sein Leben lang besser als der Durchschnitt behandelt wurde, aus Gründen, mit denen er nichts zu tun hatte.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Grund",
+          "ipa": "ɡɾˈʊnt",
+          "meaning": "reason; basis"
+        },
+        {
+          "word": "Leben",
+          "ipa": "lˈeːbən",
+          "meaning": "life"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "lang",
+          "ipa": "lˈaŋ",
+          "meaning": "for a long time"
+        }
+      ]
     },
     {
       "de": "Und die Hälfte der Menschen wird schlechter als der Durchschnitt behandelt, aus Gründen, mit denen sie nichts zu tun hatte.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Grund",
+          "ipa": "ɡɾˈʊnt",
+          "meaning": "reason; basis"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Für sie ist es unglaublich befreiend, zu hören, dass es keinen freien Willen gibt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Wille",
+          "ipa": "vˈɪlə",
+          "meaning": "will; free will"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "frei",
+          "ipa": "frˈaɪ",
+          "meaning": "free"
+        },
+        {
+          "word": "befreiend",
+          "ipa": "bəfrˈaɪənt",
+          "meaning": "in a liberating way"
+        }
+      ]
     },
     {
       "de": "Menschen mit Legasthenie oder Autismus berichten oft, wie befreiend es für sie war, als sie endlich eine Diagnose erhielten.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "befreiend",
+          "ipa": "bəfrˈaɪənt",
+          "meaning": "in a liberating way"
+        }
+      ]
     },
     {
       "de": "Nein, sie sind nicht dumm, faul oder nicht liebenswert.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Nein – ihr Gehirn ist einfach anders verschaltet.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gehirn",
+          "ipa": "ɡəhˈɪɾn",
+          "meaning": "brain"
+        },
+        {
+          "word": "anders",
+          "ipa": "ˈandɜs",
+          "meaning": "differently"
+        },
+        {
+          "word": "einfach",
+          "ipa": "ˈaɪnfˌax",
+          "meaning": "simply; easily"
+        }
+      ]
     },
     {
       "de": "Wie befreiend es war, als die Menschen vor 400 Jahren herausfanden, dass das Unwetter, das die Ernten zerstörte, nicht von einer Hexe im Dorf verursacht wurde!",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Jahr",
+          "ipa": "jˈɑːɾ",
+          "meaning": "year"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "befreiend",
+          "ipa": "bəfrˈaɪənt",
+          "meaning": "in a liberating way"
+        }
+      ]
     },
     {
       "de": "Es ist eine viel bessere Welt, in der wir niemanden mehr auf dem Scheiterhaufen verbrennen, weil wir glauben, sie oder er beherrsche das Wetter – oder in der wir Kindern, die nicht lesen können, weil ihre Hirnrinde Buchstaben verdreht, nicht mehr einreden, sie seien faul und unmotiviert.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Kind",
+          "ipa": "kˈɪnt",
+          "meaning": "child"
+        },
+        {
+          "word": "Welt",
+          "ipa": "vˈɛlt",
+          "meaning": "world"
+        },
+        {
+          "word": "glauben",
+          "ipa": "ɡlˈaʊbən",
+          "meaning": "to believe"
+        },
+        {
+          "word": "mehr",
+          "ipa": "mˈeːɾ",
+          "meaning": "more"
+        },
+        {
+          "word": "viel",
+          "ipa": "fˈiːl",
+          "meaning": "a lot; much"
+        }
+      ]
     },
     {
       "de": "Jedes Mal, wenn wir die Vorstellung vom freien Willen aus einer Gleichung herausrechnen, stürzt nicht nur das Dach nicht über uns ein – im Gegenteil:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Wille",
+          "ipa": "vˈɪlə",
+          "meaning": "will; free will"
+        },
+        {
+          "word": "frei",
+          "ipa": "frˈaɪ",
+          "meaning": "free"
+        }
+      ]
     },
     {
       "de": "Die Welt wird humaner.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Welt",
+          "ipa": "vˈɛlt",
+          "meaning": "world"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "ZEIT: Räumt uns der präfrontale Kortex hier nicht ein bisschen Spielraum ein?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Kortex",
+          "ipa": "kˈɔɾtɛks",
+          "meaning": "cortex"
+        },
+        {
+          "word": "präfrontal",
+          "ipa": "pɾˌɛfrɔntˈɑːl",
+          "meaning": "prefrontal"
+        },
+        {
+          "word": "hier",
+          "ipa": "hˈiːɾ",
+          "meaning": "here"
+        }
+      ]
     },
     {
       "de": "Beim Studium Ihrer Arbeit habe ich gelernt, dass es Regionen in meinem Gehirn gibt, die es mir erlauben, rationale Dinge zu tun.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Ding",
+          "ipa": "dˈɪŋ",
+          "meaning": "thing"
+        },
+        {
+          "word": "Gehirn",
+          "ipa": "ɡəhˈɪɾn",
+          "meaning": "brain"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "lernen",
+          "ipa": "lˈɛɾnən",
+          "meaning": "to learn"
+        }
+      ]
     },
     {
       "de": "Ich kann über das nachdenken, was ich tue, und mich für etwas anderes entscheiden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "entscheiden",
+          "ipa": "ɛntʃˈaɪdən",
+          "meaning": "to decide"
+        },
+        {
+          "word": "nachdenken",
+          "ipa": "nˈaxdɛŋkən",
+          "meaning": "to think about; to reflect"
+        }
+      ]
     },
     {
       "de": "Und ich hatte die Hoffnung, dass das mit so etwas wie dem freien Willen zu tun hat.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Wille",
+          "ipa": "vˈɪlə",
+          "meaning": "will; free will"
+        },
+        {
+          "word": "frei",
+          "ipa": "frˈaɪ",
+          "meaning": "free"
+        }
+      ]
     },
     {
       "de": "Sapolsky: Jetzt kommen wir ins Feilschen:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "kommen",
+          "ipa": "kˈɔmən",
+          "meaning": "to come"
+        }
+      ]
     },
     {
       "de": "Wie wär’s mit ein bisschen freiem Willen?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Wille",
+          "ipa": "vˈɪlə",
+          "meaning": "will; free will"
+        },
+        {
+          "word": "frei",
+          "ipa": "frˈaɪ",
+          "meaning": "free"
+        }
+      ]
     },
     {
       "de": "Das erinnert mich an meine Studenten, wenn ich ihnen beibringe, wie schädlich Alkohol fürs Gehirn ist.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gehirn",
+          "ipa": "ɡəhˈɪɾn",
+          "meaning": "brain"
+        }
+      ]
     },
     {
       "de": "Da fragen mich dann 20-Jährige:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "fragen",
+          "ipa": "frˈɑːɡən",
+          "meaning": "to ask"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "Kann ich drei Drinks pro Woche haben?",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Wie wär’s mit fünf?",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Gibt es hier irgendeinen Spielraum?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "hier",
+          "ipa": "hˈiːɾ",
+          "meaning": "here"
+        }
+      ]
     },
     {
       "de": "Wir glauben, wir denken über das Denken nach, wir haben einen präfrontalen Kortex.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Kortex",
+          "ipa": "kˈɔɾtɛks",
+          "meaning": "cortex"
+        },
+        {
+          "word": "denken",
+          "ipa": "dˈɛŋkən",
+          "meaning": "to think"
+        },
+        {
+          "word": "glauben",
+          "ipa": "ɡlˈaʊbən",
+          "meaning": "to believe"
+        },
+        {
+          "word": "präfrontal",
+          "ipa": "pɾˌɛfrɔntˈɑːl",
+          "meaning": "prefrontal"
+        }
+      ]
     },
     {
       "de": "Aber wie sind Sie an diesen präfrontalen Kortex gekommen?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Kortex",
+          "ipa": "kˈɔɾtɛks",
+          "meaning": "cortex"
+        },
+        {
+          "word": "kommen",
+          "ipa": "kˈɔmən",
+          "meaning": "to come"
+        },
+        {
+          "word": "präfrontal",
+          "ipa": "pɾˌɛfrɔntˈɑːl",
+          "meaning": "prefrontal"
+        }
+      ]
     },
     {
       "de": "Egal wie sehr Sie es wollen – Sie können nicht denken, was Sie als Nächstes denken werden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "denken",
+          "ipa": "dˈɛŋkən",
+          "meaning": "to think"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "sehr",
+          "ipa": "zˈeːɾ",
+          "meaning": "very"
+        }
+      ]
     },
     {
       "de": "Das können Sie nicht steuern.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Sie könnten sich nichts anderes wünschen als das, was Sie sich wünschen.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Und wenn wir den präfrontalen Kortex als Kern der menschlichen Handlungsfähigkeit betrachten – wo bleibt da der freie Wille?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Kortex",
+          "ipa": "kˈɔɾtɛks",
+          "meaning": "cortex"
+        },
+        {
+          "word": "Wille",
+          "ipa": "vˈɪlə",
+          "meaning": "will; free will"
+        },
+        {
+          "word": "betrachten",
+          "ipa": "bətɾˈaxtən",
+          "meaning": "to regard; to view"
+        },
+        {
+          "word": "bleiben",
+          "ipa": "blˈaɪbən",
+          "meaning": "to remain; to stay"
+        },
+        {
+          "word": "frei",
+          "ipa": "frˈaɪ",
+          "meaning": "free"
+        },
+        {
+          "word": "menschlich",
+          "ipa": "mˈɛnʃlɪç",
+          "meaning": "human; humane"
+        },
+        {
+          "word": "präfrontal",
+          "ipa": "pɾˌɛfrɔntˈɑːl",
+          "meaning": "prefrontal"
+        }
+      ]
     },
     {
       "de": "Schauen Sie sich jemanden an, der in Armut hineingeboren wird.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Es gibt replizierte Studien, die zeigen:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "zeigen",
+          "ipa": "tsˈaɪɡən",
+          "meaning": "to show"
+        }
+      ]
     },
     {
       "de": "Mit fünf Jahren liegt der präfrontale Kortex eines Kindes armer Eltern in der Entwicklung bereits hinter dem gleichaltriger Kinder zurück.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Entwicklung",
+          "ipa": "ɛntvˈɪklʊŋ",
+          "meaning": "development"
+        },
+        {
+          "word": "Jahr",
+          "ipa": "jˈɑːɾ",
+          "meaning": "year"
+        },
+        {
+          "word": "Kind",
+          "ipa": "kˈɪnt",
+          "meaning": "child"
+        },
+        {
+          "word": "Kortex",
+          "ipa": "kˈɔɾtɛks",
+          "meaning": "cortex"
+        },
+        {
+          "word": "präfrontal",
+          "ipa": "pɾˌɛfrɔntˈɑːl",
+          "meaning": "prefrontal"
+        },
+        {
+          "word": "bereits",
+          "ipa": "bərˈaɪts",
+          "meaning": "already"
+        }
+      ]
     },
     {
       "de": "Es hat schon Schwierigkeiten mit Selbstkontrolle und langfristiger Planung.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "schon",
+          "ipa": "ʃˈoːn",
+          "meaning": "already"
+        }
+      ]
     },
     {
       "de": "Warum?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "warum",
+          "ipa": "vɑːrˈʊm",
+          "meaning": "why"
+        }
+      ]
     },
     {
       "de": "Weil es mit fünf Jahren im Schnitt wegen der Armut seiner Familie erhöhte Spiegel von Stresshormonen hat, und diese stören die Reifung des präfrontalen Kortex.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Jahr",
+          "ipa": "jˈɑːɾ",
+          "meaning": "year"
+        },
+        {
+          "word": "Kortex",
+          "ipa": "kˈɔɾtɛks",
+          "meaning": "cortex"
+        },
+        {
+          "word": "präfrontal",
+          "ipa": "pɾˌɛfrɔntˈɑːl",
+          "meaning": "prefrontal"
+        }
+      ]
     },
     {
       "de": "Vierzig Jahre später ist das jemand, der selbstdiszipliniert sein soll – er erkennt, dass das Trinken sein Leben ruiniert hat, also soll er nicht in die Bar gehen, und er geht hinein.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Jahr",
+          "ipa": "jˈɑːɾ",
+          "meaning": "year"
+        },
+        {
+          "word": "Leben",
+          "ipa": "lˈeːbən",
+          "meaning": "life"
+        },
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        },
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        }
+      ]
     },
     {
       "de": "Er hat es wieder getan.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Jedes Mal trifft er die falsche Entscheidung.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Entscheidung",
+          "ipa": "ɛntʃˈaɪdʊŋ",
+          "meaning": "decision"
+        },
+        {
+          "word": "treffen",
+          "ipa": "tɾˈɛfən",
+          "meaning": "to meet; to make (a decision)"
+        }
+      ]
     },
     {
       "de": "Liegt das daran, dass er eine verdorbene Seele hat und den freien Willen gehabt hätte, sich anders zu entscheiden?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Wille",
+          "ipa": "vˈɪlə",
+          "meaning": "will; free will"
+        },
+        {
+          "word": "entscheiden",
+          "ipa": "ɛntʃˈaɪdən",
+          "meaning": "to decide"
+        },
+        {
+          "word": "frei",
+          "ipa": "frˈaɪ",
+          "meaning": "free"
+        },
+        {
+          "word": "anders",
+          "ipa": "ˈandɜs",
+          "meaning": "differently"
+        }
+      ]
     },
     {
       "de": "Nein, er hat einen miserablen präfrontalen Kortex, und das begann sehr früh.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Kortex",
+          "ipa": "kˈɔɾtɛks",
+          "meaning": "cortex"
+        },
+        {
+          "word": "präfrontal",
+          "ipa": "pɾˌɛfrɔntˈɑːl",
+          "meaning": "prefrontal"
+        },
+        {
+          "word": "sehr",
+          "ipa": "zˈeːɾ",
+          "meaning": "very"
+        }
+      ]
     },
     {
       "de": "Wenn bereits mit fünf Jahren die sozioökonomische Lage beeinflusst, wie sich der präfrontale Kortex entwickelt – und wir suchen uns weder den Mutterleib noch unsere Eltern aus –, dann ist dieser genauso eine Maschine wie der Rest unseres Nervensystems.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Jahr",
+          "ipa": "jˈɑːɾ",
+          "meaning": "year"
+        },
+        {
+          "word": "Kortex",
+          "ipa": "kˈɔɾtɛks",
+          "meaning": "cortex"
+        },
+        {
+          "word": "Maschine",
+          "ipa": "maʃˈiːnə",
+          "meaning": "machine"
+        },
+        {
+          "word": "entwickeln",
+          "ipa": "ɛntvˈɪkəln",
+          "meaning": "to develop"
+        },
+        {
+          "word": "präfrontal",
+          "ipa": "pɾˌɛfrɔntˈɑːl",
+          "meaning": "prefrontal"
+        },
+        {
+          "word": "bereits",
+          "ipa": "bərˈaɪts",
+          "meaning": "already"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "ZEIT: Was ist mit ethischen Entscheidungen?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Entscheidung",
+          "ipa": "ɛntʃˈaɪdʊŋ",
+          "meaning": "decision"
+        }
+      ]
     },
     {
       "de": "Wenn ich es etwa für richtig halte, eine Person zu retten, und ich tue es: Ist es immer eine Anstrengung, das Richtige zu tun, oder gibt es ein grundlegendes Richtig?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Person",
+          "ipa": "pɛɾzˈoːn",
+          "meaning": "person"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "immer",
+          "ipa": "ˈɪmɜ",
+          "meaning": "always"
+        }
+      ]
     },
     {
       "de": "Sind wir von Natur aus gut?",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Sind wir ein soziales Tier, das anderen hilft?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Tier",
+          "ipa": "tˈiːɾ",
+          "meaning": "animal"
+        },
+        {
+          "word": "sozial",
+          "ipa": "zˌoːtsiːˈɑːl",
+          "meaning": "social"
+        }
+      ]
     },
     {
       "de": "Ist das fest verdrahtet, oder treffe ich die Entscheidung?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Entscheidung",
+          "ipa": "ɛntʃˈaɪdʊŋ",
+          "meaning": "decision"
+        },
+        {
+          "word": "treffen",
+          "ipa": "tɾˈɛfən",
+          "meaning": "to meet; to make (a decision)"
+        }
+      ]
     },
     {
       "de": "Sapolsky: Ich glaube, als Menschen sind wir absolut so verdrahtet, mehr Empathie zu haben als jede andere Spezies.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Empathie",
+          "ipa": "ɛmpatˈiː",
+          "meaning": "empathy"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "Spezies",
+          "ipa": "ʃpˈeːtsɪəs",
+          "meaning": "species"
+        },
+        {
+          "word": "glauben",
+          "ipa": "ɡlˈaʊbən",
+          "meaning": "to believe"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        }
+      ]
     },
     {
       "de": "Wir sind zu mehr Altruismus, Fürsorge und Zuwendung fähig.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Aber zugleich sind wir ebenso verdrahtet, die gewalttätigste Spezies auf diesem Planeten zu sein.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Spezies",
+          "ipa": "ʃpˈeːtsɪəs",
+          "meaning": "species"
+        }
+      ]
     },
     {
       "de": "Das ist eines der größten Rätsel an uns.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "groß",
+          "ipa": "ɡɾˈoːs",
+          "meaning": "large; big"
+        }
+      ]
     },
     {
       "de": "Nichtmenschliche Primaten können aggressiv und empathisch sein – aber wir sind nicht nur die gewalttätigste, rachsüchtigste und grausamste Spezies, sondern zugleich die kooperativste und altruistischste.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Spezies",
+          "ipa": "ʃpˈeːtsɪəs",
+          "meaning": "species"
+        },
+        {
+          "word": "aggressiv",
+          "ipa": "ˌaɡɾɛsˈiːf",
+          "meaning": "aggressively"
+        }
+      ]
     },
     {
       "de": "Wie bringen wir das in Einklang?",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Wir sind eine sehr merkwürdige Spezies, die zu solchen Extremen fähig ist – manchmal in ein und derselben Person, manchmal beim selben Verhalten, je nachdem, wer es betrachtet und deutet.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Person",
+          "ipa": "pɛɾzˈoːn",
+          "meaning": "person"
+        },
+        {
+          "word": "Spezies",
+          "ipa": "ʃpˈeːtsɪəs",
+          "meaning": "species"
+        },
+        {
+          "word": "Verhalten",
+          "ipa": "fɛɾhˈaltən",
+          "meaning": "behavior"
+        },
+        {
+          "word": "betrachten",
+          "ipa": "bətɾˈaxtən",
+          "meaning": "to regard; to view"
+        },
+        {
+          "word": "manchmal",
+          "ipa": "mˈançmɑːl",
+          "meaning": "sometimes"
+        },
+        {
+          "word": "sehr",
+          "ipa": "zˈeːɾ",
+          "meaning": "very"
+        }
+      ]
     },
     {
       "de": "In der einen Situation tut jemand etwas Aggressives, und es ist das Abscheulichste, was man sich vorstellen kann.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "In einer anderen tut er dasselbe mit denselben Neuronen und Muskeln, und man gibt ihm eine Medaille, nennt ihn einen Helden, wählt ihn, ist begeistert, ihm zuzusehen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Neuron",
+          "ipa": "nˈɔøroːn",
+          "meaning": "neuron"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "nennen",
+          "ipa": "nˈɛnən",
+          "meaning": "to name; to call"
+        }
+      ]
     },
     {
       "de": "Wir sind eine kontextabhängige Spezies.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Spezies",
+          "ipa": "ʃpˈeːtsɪəs",
+          "meaning": "species"
+        }
+      ]
     },
     {
       "de": "»Man kann niemanden wirklich loben oder belohnen«",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "wirklich",
+          "ipa": "vˈɪɾklɪç",
+          "meaning": "really; truly"
+        }
+      ]
     },
     {
       "de": "ZEIT: Wir bilden die komplexesten Gesellschaften.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        }
+      ]
     },
     {
       "de": "Wir gehen ins Kino;",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        }
+      ]
     },
     {
       "de": "Ameisen gehen nicht ins Kino und wählen auch keine Präsidenten.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Es gibt also etwas Besonderes an uns.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Besondere",
+          "ipa": "bəzˈɔndərə",
+          "meaning": "special feature; something distinctive"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        }
+      ]
     },
     {
       "de": "Ist das auch Teil der Komplexität der menschlichen Hirnentwicklung?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Komplexität",
+          "ipa": "kɔmplˌɛksiːtˈɛːt",
+          "meaning": "complexity"
+        },
+        {
+          "word": "menschlich",
+          "ipa": "mˈɛnʃlɪç",
+          "meaning": "human; humane"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Gibt es eine Wechselwirkung?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        }
+      ]
     },
     {
       "de": "Wurden wir sozialer, brauchten wir dafür mehr Rechenleistung und entwickelte sich das Gehirn im sozialen Kontext deswegen zu dieser Komplexität?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gehirn",
+          "ipa": "ɡəhˈɪɾn",
+          "meaning": "brain"
+        },
+        {
+          "word": "Komplexität",
+          "ipa": "kɔmplˌɛksiːtˈɛːt",
+          "meaning": "complexity"
+        },
+        {
+          "word": "entwickeln",
+          "ipa": "ɛntvˈɪkəln",
+          "meaning": "to develop"
+        },
+        {
+          "word": "sozial",
+          "ipa": "zˌoːtsiːˈɑːl",
+          "meaning": "social"
+        }
+      ]
     },
     {
       "de": "Sapolsky: Was ist eines der schlimmsten Dinge, die man einem Menschen antun kann?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Ding",
+          "ipa": "dˈɪŋ",
+          "meaning": "thing"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        }
+      ]
     },
     {
       "de": "Ihn in Einzelhaft stecken.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Wir sind unglaublich soziale Tiere, und nichts an unserem Verhalten ergibt außerhalb des Kontextes unserer Sozialität einen Sinn.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Tier",
+          "ipa": "tˈiːɾ",
+          "meaning": "animal"
+        },
+        {
+          "word": "Verhalten",
+          "ipa": "fɛɾhˈaltən",
+          "meaning": "behavior"
+        },
+        {
+          "word": "sozial",
+          "ipa": "zˌoːtsiːˈɑːl",
+          "meaning": "social"
+        }
+      ]
     },
     {
       "de": "Ein Beispiel: Ein Hamster läuft herum und stößt auf einen Artgenossen, den er noch nie gesehen hat.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Beispiel",
+          "ipa": "bˈaɪʃpiːl",
+          "meaning": "example"
+        },
+        {
+          "word": "noch",
+          "ipa": "nˈɔx",
+          "meaning": "still; yet"
+        }
+      ]
     },
     {
       "de": "Er kann an dem Geruch erkennen, ob es ein naher Verwandter ist oder ein Fremder.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Es gibt genetische Geruchssignaturen, und die bestimmen:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        }
+      ]
     },
     {
       "de": "Mit Verwandten kooperierst du, mit Nichtverwandten konkurrierst du.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Das ist ein Muster bei vielen sozialen Tieren.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Tier",
+          "ipa": "tˈiːɾ",
+          "meaning": "animal"
+        },
+        {
+          "word": "sozial",
+          "ipa": "zˌoːtsiːˈɑːl",
+          "meaning": "social"
+        }
+      ]
     },
     {
       "de": "Aber bei uns ist es anders: Wir können nicht riechen, mit wem wir verwandt sind.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "anders",
+          "ipa": "ˈandɜs",
+          "meaning": "differently"
+        }
+      ]
     },
     {
       "de": "Wir müssen darüber nachdenken.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "nachdenken",
+          "ipa": "nˈaxdɛŋkən",
+          "meaning": "to think about; to reflect"
+        },
+        {
+          "word": "darüber",
+          "ipa": "dɑːrˈyːbɜ",
+          "meaning": "about it; over it"
+        }
+      ]
     },
     {
       "de": "Und sobald wir das tun, eröffnet das die Möglichkeit, getäuscht zu werden – dazu gebracht zu werden, zu glauben, diese Person sei näher mit uns verwandt, als sie es ist.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Person",
+          "ipa": "pɛɾzˈoːn",
+          "meaning": "person"
+        },
+        {
+          "word": "glauben",
+          "ipa": "ɡlˈaʊbən",
+          "meaning": "to believe"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Das nennt man Pseudoverwandtschaft.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "nennen",
+          "ipa": "nˈɛnən",
+          "meaning": "to name; to call"
+        }
+      ]
     },
     {
       "de": "Wo beobachtet man das?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "beobachten",
+          "ipa": "bəˈoːbaxtən",
+          "meaning": "to observe"
+        }
+      ]
     },
     {
       "de": "Jedes Militär der Welt weiß seit Jahrtausenden, wie man Soldaten so ausbildet, dass sie einander als Brüder betrachten.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Welt",
+          "ipa": "vˈɛlt",
+          "meaning": "world"
+        },
+        {
+          "word": "betrachten",
+          "ipa": "bətɾˈaxtən",
+          "meaning": "to regard; to view"
+        },
+        {
+          "word": "wissen",
+          "ipa": "vˈɪsən",
+          "meaning": "to know"
+        }
+      ]
     },
     {
       "de": "Man erzeugt Pseudoverwandtschaft – und zugleich in die entgegengesetzte Richtung:",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Man kann uns manipulieren, einen anderen als weniger verwandt zu betrachten, als er es ist – Pseudospeziation.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "betrachten",
+          "ipa": "bətɾˈaxtən",
+          "meaning": "to regard; to view"
+        },
+        {
+          "word": "manipulieren",
+          "ipa": "mˌɑniːpuːlˈiːrən",
+          "meaning": "to manipulate"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        }
+      ]
     },
     {
       "de": "Jedes totalitäre Monster weiß, wie man das ausnutzt:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "wissen",
+          "ipa": "vˈɪsən",
+          "meaning": "to know"
+        }
+      ]
     },
     {
       "de": "Die Nazis nannten Juden »Ungeziefer«, die Sinti und Roma »ein Krebsgeschwür« an der europäischen Zivilisation.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "nennen",
+          "ipa": "nˈɛnən",
+          "meaning": "to name; to call"
+        }
+      ]
     },
     {
       "de": "In Ruanda betrieben die Hutu-Extremisten Pseudospeziation an den Tutsi:",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Manche Radiosender bezeichneten sie nicht als Tutsi, als Menschen, sondern als Kakerlaken.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        }
+      ]
     },
     {
       "de": "ZEIT: Liegen hier die Wurzeln des Rassismus?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "hier",
+          "ipa": "hˈiːɾ",
+          "meaning": "here"
+        }
+      ]
     },
     {
       "de": "Sapolsky:",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Absolut.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Und wenn man an einen Punkt kommt, an dem das Gesicht eines Menschen nicht mehr als das eines Mitmenschen registriert wird, können wir auf allerlei Weise manipuliert werden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gesicht",
+          "ipa": "ɡəzˈɪçt",
+          "meaning": "face"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "Weise",
+          "ipa": "vˈaɪzə",
+          "meaning": "way; manner"
+        },
+        {
+          "word": "kommen",
+          "ipa": "kˈɔmən",
+          "meaning": "to come"
+        },
+        {
+          "word": "manipulieren",
+          "ipa": "mˌɑniːpuːlˈiːrən",
+          "meaning": "to manipulate"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        }
+      ]
     },
     {
       "de": "Wir können uns mit manchen Menschen enger verwandt fühlen, als wir es sind, und mit anderen weniger.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        }
+      ]
     },
     {
       "de": "Das ist eine Komplexitätsebene in unserem Sozialverhalten, die es bei keiner anderen Spezies gibt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Spezies",
+          "ipa": "ʃpˈeːtsɪəs",
+          "meaning": "species"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        }
+      ]
     },
     {
       "de": "Man kann einem Pavian nicht einreden, dass jener andere, feindselige Pavian wie ein Krebsgeschwür sei.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Pavian",
+          "ipa": "pˌɑviːˈɑːn",
+          "meaning": "baboon"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        }
+      ]
     },
     {
       "de": "Das funktioniert nicht.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Bei uns funktioniert es.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "ZEIT: Gibt es einen Mechanismus, Menschen als anders wahrzunehmen und zu entscheiden, dass sie nicht wie ich sind und ich nicht mit ihnen kooperieren sollte?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "entscheiden",
+          "ipa": "ɛntʃˈaɪdən",
+          "meaning": "to decide"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "anders",
+          "ipa": "ˈandɜs",
+          "meaning": "differently"
+        }
+      ]
     },
     {
       "de": "Sapolsky:",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Ja.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Und es ist ein grundlegender Mechanismus, den man in irgendeiner Form bei fast jeder sozialen Spezies findet.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Spezies",
+          "ipa": "ʃpˈeːtsɪəs",
+          "meaning": "species"
+        },
+        {
+          "word": "finden",
+          "ipa": "fˈɪndən",
+          "meaning": "to find"
+        },
+        {
+          "word": "sozial",
+          "ipa": "zˌoːtsiːˈɑːl",
+          "meaning": "social"
+        }
+      ]
     },
     {
       "de": "Beim Menschen kann man zeigen, dass das Gehirn die Unterscheidung zwischen »wir« und »die« in weniger als einer Zehntelsekunde vornimmt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gehirn",
+          "ipa": "ɡəhˈɪɾn",
+          "meaning": "brain"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "zeigen",
+          "ipa": "tsˈaɪɡən",
+          "meaning": "to show"
+        }
+      ]
     },
     {
       "de": "Ein Beispiel und mehrfach replizierter, deprimierender Befund:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Beispiel",
+          "ipa": "bˈaɪʃpiːl",
+          "meaning": "example"
+        }
+      ]
     },
     {
       "de": "Man steckt weiße Amerikaner in einen Hirnscanner und blendet Gesichter ein.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Gesicht",
+          "ipa": "ɡəzˈɪçt",
+          "meaning": "face"
+        }
+      ]
     },
     {
       "de": "Beim Gesicht eines Menschen einer anderen Hautfarbe kommt es bei etwa 75 Prozent der Probanden zu einer Aktivierung der Amygdala, die mit Angst und Furcht zu tun hat.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Amygdala",
+          "ipa": "ˈɑmʏɡdˌɑlɑː",
+          "meaning": "amygdala"
+        },
+        {
+          "word": "Gesicht",
+          "ipa": "ɡəzˈɪçt",
+          "meaning": "face"
+        },
+        {
+          "word": "Hautfarbe",
+          "ipa": "hˈaʊtfaɾbə",
+          "meaning": "skin color"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "Prozent",
+          "ipa": "pɾoːtsˈɛnt",
+          "meaning": "percent"
+        },
+        {
+          "word": "kommen",
+          "ipa": "kˈɔmən",
+          "meaning": "to come"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        }
+      ]
     },
     {
       "de": "Du bist vielleicht nicht rassistisch, aber deine Gesellschaft hat dich darauf trainiert, dass die Hautfarbe ein Faktor ist – also aktiviert sich durch soziale Prägung deine Amygdala in 60 bis 70 Tausendstelsekunden, bevor du überhaupt bewusst reagierst.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Amygdala",
+          "ipa": "ˈɑmʏɡdˌɑlɑː",
+          "meaning": "amygdala"
+        },
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        },
+        {
+          "word": "Hautfarbe",
+          "ipa": "hˈaʊtfaɾbə",
+          "meaning": "skin color"
+        },
+        {
+          "word": "sozial",
+          "ipa": "zˌoːtsiːˈɑːl",
+          "meaning": "social"
+        },
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        },
+        {
+          "word": "vielleicht",
+          "ipa": "fɪlˈaɪçt",
+          "meaning": "perhaps; maybe"
+        }
+      ]
     },
     {
       "de": "Wir sind auf »wir gegen die« getrimmt.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Man zeigt zehn Monate alten Kindern »wir/die«-Bilder, und sie treffen in einem Sekundenbruchteil eine Entscheidung.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Entscheidung",
+          "ipa": "ɛntʃˈaɪdʊŋ",
+          "meaning": "decision"
+        },
+        {
+          "word": "Kind",
+          "ipa": "kˈɪnt",
+          "meaning": "child"
+        },
+        {
+          "word": "treffen",
+          "ipa": "tɾˈɛfən",
+          "meaning": "to meet; to make (a decision)"
+        },
+        {
+          "word": "zeigen",
+          "ipa": "tsˈaɪɡən",
+          "meaning": "to show"
+        }
+      ]
     },
     {
       "de": "Das ist so tief in uns eingebaut wie bei jeder anderen Spezies.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Spezies",
+          "ipa": "ʃpˈeːtsɪəs",
+          "meaning": "species"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        }
+      ]
     },
     {
       "de": "Aber bei uns gibt es eine Besonderheit:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        }
+      ]
     },
     {
       "de": "Es ist unglaublich leicht, zu manipulieren, wen wir als »wir« und als »die« wahrnehmen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "manipulieren",
+          "ipa": "mˌɑniːpuːlˈiːrən",
+          "meaning": "to manipulate"
+        }
+      ]
     },
     {
       "de": "Jemand zieht das Sweatshirt deiner Lieblingsmannschaft an, ihr fiebert beide mit – und du würdest dein Leben für diesen Fankollegen geben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Leben",
+          "ipa": "lˈeːbən",
+          "meaning": "life"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "ziehen",
+          "ipa": "tsˈiːən",
+          "meaning": "to pull; to draw"
+        }
+      ]
     },
     {
       "de": "In nur einer Sekunde ändert sich, wer als »wir« und als »die« zählt.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Eine Fortsetzung jener Studie: Blendet man das Gesicht eines Menschen einer anderen Hautfarbe ein, aktiviert sich die Amygdala.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Amygdala",
+          "ipa": "ˈɑmʏɡdˌɑlɑː",
+          "meaning": "amygdala"
+        },
+        {
+          "word": "Gesicht",
+          "ipa": "ɡəzˈɪçt",
+          "meaning": "face"
+        },
+        {
+          "word": "Hautfarbe",
+          "ipa": "hˈaʊtfaɾbə",
+          "meaning": "skin color"
+        },
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        }
+      ]
     },
     {
       "de": "Jetzt eine Variante mit amerikanischem Baseball:",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Nimmt man einen fanatischen Fan einer Stadtmannschaft und einen verhassten Gegner, blendet dann Gesichter unterschiedlicher Hautfarbe ein – mit Baseballkappen, entweder mit dem Logo der eigenen Mannschaft oder dem des verhassten Gegners – dann schaut die Amygdala in 60 bis 70 Tausendstelsekunden nicht mehr auf die Hautfarbe, sondern auf die Kappe.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Amygdala",
+          "ipa": "ˈɑmʏɡdˌɑlɑː",
+          "meaning": "amygdala"
+        },
+        {
+          "word": "Gesicht",
+          "ipa": "ɡəzˈɪçt",
+          "meaning": "face"
+        },
+        {
+          "word": "Hautfarbe",
+          "ipa": "hˈaʊtfaɾbə",
+          "meaning": "skin color"
+        },
+        {
+          "word": "nehmen",
+          "ipa": "nˈeːmən",
+          "meaning": "to take"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        },
+        {
+          "word": "mehr",
+          "ipa": "mˈeːɾ",
+          "meaning": "more"
+        }
+      ]
     },
     {
       "de": "So schnell kann man ändern, wer als »wir« und als »die« zählt.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "ZEIT: Wenn ich also nur ein weiteres Tier und nur eine Maschine bin, habe ich keinen freien Willen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Maschine",
+          "ipa": "maʃˈiːnə",
+          "meaning": "machine"
+        },
+        {
+          "word": "Tier",
+          "ipa": "tˈiːɾ",
+          "meaning": "animal"
+        },
+        {
+          "word": "Wille",
+          "ipa": "vˈɪlə",
+          "meaning": "will; free will"
+        },
+        {
+          "word": "frei",
+          "ipa": "frˈaɪ",
+          "meaning": "free"
+        },
+        {
+          "word": "also",
+          "ipa": "ˈalzoː",
+          "meaning": "so; therefore"
+        }
+      ]
     },
     {
       "de": "Wir sind wie jede andere Spezies, wir sind nur komplizierter.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Spezies",
+          "ipa": "ʃpˈeːtsɪəs",
+          "meaning": "species"
+        },
+        {
+          "word": "anderer",
+          "ipa": "ˈandərɜ",
+          "meaning": "other; different"
+        }
+      ]
     },
     {
       "de": "Was ist dann mit all dem Gerede über Verantwortung, Ethik und Philosophie?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "Wenn niemand verantwortlich für irgendetwas ist, könnten wir dann die Gefängnisse abschaffen?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "Sapolsky: Wenn man konsequent glaubt, dass es keinen freien Willen gibt, dann ist es intellektuell wie moralisch nicht haltbar, jemals jemanden für etwas verantwortlich zu machen, ihn zu bestrafen, zu loben, zu belohnen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Wille",
+          "ipa": "vˈɪlə",
+          "meaning": "will; free will"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "glauben",
+          "ipa": "ɡlˈaʊbən",
+          "meaning": "to believe"
+        },
+        {
+          "word": "machen",
+          "ipa": "mˈaxən",
+          "meaning": "to make; to do"
+        },
+        {
+          "word": "frei",
+          "ipa": "frˈaɪ",
+          "meaning": "free"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "Dann ist es auch nicht haltbar, anzunehmen, dass es irgendeinen Menschen gibt, dessen Grundbedürfnisse wichtiger wären als die eines anderen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "Und, noch extremer: Jemanden zu hassen, ergibt dann genauso wenig Sinn, wie einen Hurrikan oder ein Virus zu hassen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "Trotzdem ist es in der Realität so, dass es Menschen gibt, die ohne eigenes Verschulden geschädigt sind und dann das Potenzial haben, andere zu schädigen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "dann",
+          "ipa": "dˈan",
+          "meaning": "then"
+        }
+      ]
     },
     {
       "de": "Lässt man sie einfach auf den Straßen herumlaufen, weil sie für nichts verantwortlich sind?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "einfach",
+          "ipa": "ˈaɪnfˌax",
+          "meaning": "simply; easily"
+        }
+      ]
     },
     {
       "de": "Natürlich nicht.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Das klingt jetzt wie eine schreckliche Metapher, sie ist aber sehr treffend:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "aber",
+          "ipa": "ˈɑːbɜ",
+          "meaning": "however; but"
+        },
+        {
+          "word": "sehr",
+          "ipa": "zˈeːɾ",
+          "meaning": "very"
+        }
+      ]
     },
     {
       "de": "Wenn ein Auto Bremsen hat, die nicht richtig funktionieren, darf man es nicht auf die Straße lassen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "lassen",
+          "ipa": "lˈasən",
+          "meaning": "to let; to allow"
+        }
+      ]
     },
     {
       "de": "Es könnte jemanden töten, es ist eine Gefahr.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Es gehört in die Garage.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Garage",
+          "ipa": "ɡarˈɑʒə",
+          "meaning": "garage"
+        }
+      ]
     },
     {
       "de": "Aber man steht auch nicht jeden Morgen mit einem großen Hammer auf, geht in die Garage, schlägt auf das Auto ein und schreit:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Garage",
+          "ipa": "ɡarˈɑʒə",
+          "meaning": "garage"
+        },
+        {
+          "word": "gehen",
+          "ipa": "ɡˈeːən",
+          "meaning": "to go"
+        },
+        {
+          "word": "groß",
+          "ipa": "ɡɾˈoːs",
+          "meaning": "large; big"
+        },
+        {
+          "word": "auch",
+          "ipa": "ˈaʊx",
+          "meaning": "also; too"
+        }
+      ]
     },
     {
       "de": "Du hast eine verdorbene Seele, deshalb bist du eine Gefahr!",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Man predigt und moralisiert nicht.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Man weiß einfach:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "wissen",
+          "ipa": "vˈɪsən",
+          "meaning": "to know"
+        },
+        {
+          "word": "einfach",
+          "ipa": "ˈaɪnfˌax",
+          "meaning": "simply; easily"
+        }
+      ]
     },
     {
       "de": "Ein Auto mit kaputten Bremsen darf nicht fahren.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Wenn man es reparieren kann, großartig.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Wenn nicht, muss es in der Garage bleiben.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Garage",
+          "ipa": "ɡarˈɑʒə",
+          "meaning": "garage"
+        },
+        {
+          "word": "bleiben",
+          "ipa": "blˈaɪbən",
+          "meaning": "to remain; to stay"
+        }
+      ]
     },
     {
       "de": "Das klingt so mechanistisch, so entmenschlichend.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Aber es ist viel besser, als zu moralisieren und Menschen zu Sündern abzustempeln.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "viel",
+          "ipa": "fˈiːl",
+          "meaning": "a lot; much"
+        }
+      ]
     },
     {
       "de": "ZEIT: Aber sind Philosophie und Moral nicht Dinge, die die Gesellschaft erfunden hat, um mich zu motivieren, das Richtige zu tun?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Ding",
+          "ipa": "dˈɪŋ",
+          "meaning": "thing"
+        },
+        {
+          "word": "Gesellschaft",
+          "ipa": "ɡəzˈɛlʃaft",
+          "meaning": "society"
+        }
+      ]
     },
     {
       "de": "Sapolsky: Sicher.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Darin steckt implizit die Kehrseite:",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "darin",
+          "ipa": "dɑːrˈɪn",
+          "meaning": "in it; therein"
+        }
+      ]
     },
     {
       "de": "Man kann niemanden wirklich loben oder belohnen – niemand hat seine Belohnung verdient, es ergibt keinen Sinn.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Belohnung",
+          "ipa": "bəlˈoːnʊŋ",
+          "meaning": "reward"
+        },
+        {
+          "word": "verdienen",
+          "ipa": "fɛɾdˈiːnən",
+          "meaning": "to deserve; to earn"
+        },
+        {
+          "word": "wirklich",
+          "ipa": "vˈɪɾklɪç",
+          "meaning": "really; truly"
+        }
+      ]
     },
     {
       "de": "Lob kann ein nützliches Instrument sein, um Verhalten zu formen, genauso wie Strafe.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Verhalten",
+          "ipa": "fɛɾhˈaltən",
+          "meaning": "behavior"
+        }
+      ]
     },
     {
       "de": "Aber es ist nichts weiter als ein Instrument.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Es hat keinen inneren moralischen Wert, zu entscheiden, dass diese Person ein höheres Gehalt bekommen sollte oder dass jene Person kaputte Bremsen hat und deshalb in einer Garage gehalten werden muss.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Garage",
+          "ipa": "ɡarˈɑʒə",
+          "meaning": "garage"
+        },
+        {
+          "word": "Person",
+          "ipa": "pɛɾzˈoːn",
+          "meaning": "person"
+        },
+        {
+          "word": "bekommen",
+          "ipa": "bəkˈɔmən",
+          "meaning": "to get; to receive"
+        },
+        {
+          "word": "entscheiden",
+          "ipa": "ɛntʃˈaɪdən",
+          "meaning": "to decide"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "moralisch",
+          "ipa": "moːrˈɑlɪʃ",
+          "meaning": "moral"
+        }
+      ]
     },
     {
       "de": "Es sind Werkzeuge, die Verhalten verändern können, aber jeder moralische Wert wird ihnen nur übergestülpt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Verhalten",
+          "ipa": "fɛɾhˈaltən",
+          "meaning": "behavior"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "moralisch",
+          "ipa": "moːrˈɑlɪʃ",
+          "meaning": "moral"
+        }
+      ]
     },
     {
       "de": "Das sind Mechanismen, um Menschen vor gefährlichen Individuen zu schützen.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        }
+      ]
     },
     {
       "de": "Manchmal verändert man die Wahrscheinlichkeit, dass sie es wieder tun, indem man Strafen als rein instrumentelle Intervention einsetzt – ohne zu behaupten, dass darin irgendein moralischer Wert liegt.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "moralisch",
+          "ipa": "moːrˈɑlɪʃ",
+          "meaning": "moral"
+        },
+        {
+          "word": "darin",
+          "ipa": "dɑːrˈɪn",
+          "meaning": "in it; therein"
+        },
+        {
+          "word": "manchmal",
+          "ipa": "mˈançmɑːl",
+          "meaning": "sometimes"
+        }
+      ]
     },
     {
       "de": "Umgekehrt kann man Belohnung einsetzen, um jemanden zu motivieren, zehn Jahre lang hart zu lernen und ein guter Hirnchirurg zu werden.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Belohnung",
+          "ipa": "bəlˈoːnʊŋ",
+          "meaning": "reward"
+        },
+        {
+          "word": "Jahr",
+          "ipa": "jˈɑːɾ",
+          "meaning": "year"
+        },
+        {
+          "word": "lernen",
+          "ipa": "lˈɛɾnən",
+          "meaning": "to learn"
+        },
+        {
+          "word": "werden",
+          "ipa": "vˈɛɾdən",
+          "meaning": "to become"
+        },
+        {
+          "word": "lang",
+          "ipa": "lˈaŋ",
+          "meaning": "for a long time"
+        }
+      ]
     },
     {
       "de": "Aber das Fazit ist in beiden Fällen:",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Es gibt kein »verdient«, kein »erarbeitet«, keine Vorstellung, dass jemandem etwas zusteht.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "geben",
+          "ipa": "ɡˈeːbən",
+          "meaning": "to give"
+        },
+        {
+          "word": "verdienen",
+          "ipa": "fɛɾdˈiːnən",
+          "meaning": "to deserve; to earn"
+        }
+      ]
     },
     {
       "de": "ZEIT: Professor Sapolsky, sind Menschen wirklich nichts als Tiere?",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Mensch",
+          "ipa": "mˈɛnʃ",
+          "meaning": "human being; person"
+        },
+        {
+          "word": "Tier",
+          "ipa": "tˈiːɾ",
+          "meaning": "animal"
+        },
+        {
+          "word": "wirklich",
+          "ipa": "vˈɪɾklɪç",
+          "meaning": "really; truly"
+        }
+      ]
     },
     {
       "de": "Sapolsky:",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Ja.",
-      "en": ""
+      "en": "",
+      "words": []
     },
     {
       "de": "Wirklich interessante, wirklich nichtlineare, nichtadditive Tiere.",
-      "en": ""
+      "en": "",
+      "words": [
+        {
+          "word": "Tier",
+          "ipa": "tˈiːɾ",
+          "meaning": "animal"
+        },
+        {
+          "word": "wirklich",
+          "ipa": "vˈɪɾklɪç",
+          "meaning": "really; truly"
+        }
+      ]
     }
   ]
 }

@@ -4,11 +4,12 @@ const quizDataUrl = new URL(requestedDataPath, document.currentScript.src);
 if (quizDataUrl.origin !== window.location.origin || !quizDataUrl.pathname.toLowerCase().endsWith(".json")) {
   throw new Error("The data parameter must point to a same-origin JSON file");
 }
-quizDataUrl.searchParams.set("v", "20261205-5");
+quizDataUrl.searchParams.set("v", "20261210-2");
 const articleTitleNode = document.getElementById("articleTitle");
 const articleInfoNode = document.getElementById("articleInfo");
 const positionNode = document.getElementById("position");
 const sentenceNode = document.getElementById("sentence");
+const sentenceVocabularyNode = document.getElementById("sentenceVocabulary");
 const englishSentenceNode = document.getElementById("englishSentence");
 const translationRevealArea = document.getElementById("translationRevealArea");
 const errorNode = document.getElementById("error");
@@ -53,9 +54,42 @@ function renderSentence() {
   positionNode.textContent = `${sentenceIndex + 1} / ${sentences.length}`;
   sentenceNode.textContent = sentence.de;
   englishSentenceNode.textContent = sentence.en;
+  renderSentenceVocabulary(sentence.words);
   saveSentenceIndex();
   previousButton.disabled = sentenceIndex === 0;
   nextButton.disabled = sentenceIndex === sentences.length - 1;
+}
+
+function renderSentenceVocabulary(words) {
+  sentenceVocabularyNode.replaceChildren();
+  const sentenceWords = Array.isArray(words) ? words : [];
+  sentenceVocabularyNode.hidden = sentenceWords.length === 0;
+
+  for (const entry of sentenceWords) {
+    const row = document.createElement("p");
+    row.className = "vocabulary-entry";
+
+    const word = document.createElement("span");
+    word.className = "vocabulary-word";
+    word.textContent = entry.word || "";
+    row.append(word);
+
+    if (entry.ipa) {
+      const ipa = document.createElement("span");
+      ipa.className = "vocabulary-ipa";
+      ipa.textContent = entry.ipa;
+      row.append(ipa);
+    }
+
+    if (entry.meaning) {
+      const meaning = document.createElement("span");
+      meaning.className = "vocabulary-meaning";
+      meaning.textContent = entry.meaning;
+      row.append(meaning);
+    }
+
+    sentenceVocabularyNode.append(row);
+  }
 }
 
 function openChatGPTWithSentence(sentence) {
