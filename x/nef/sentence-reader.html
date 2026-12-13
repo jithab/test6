@@ -11,29 +11,28 @@
     :root { color-scheme:light; --ink:#20251f; --muted:#687168; --paper:#fff; --card:#fff; --line:#fff; --accent:#3a624d; }
     * { box-sizing:border-box; }
     body { margin:0; min-height:100vh; background:var(--paper); color:var(--ink); font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; padding:28px 0 140px; }
-    main { width:min(100%,820px); margin:0 auto; }
+    main { width:min(100%,820px); margin: 0 auto; }
     .article-info { margin:0 0 16px; color:#660; font-size:.6rem; font-weight:400; text-align:center; }
     .position { display:inline; margin-left:.6em; color:#660; font-size:.6rem; }
     .reveal-area { cursor:pointer; -webkit-tap-highlight-color:transparent; }
     .reveal-area:focus-visible { outline:2px solid #8eaa94; outline-offset:3px; }
     .reveal-area:focus:not(:focus-visible), .reveal-area:active { outline:none; box-shadow:none; background:#fff; }
-    .article-info.concealed #articleTitle, .translation-card.concealed #englishSentence { visibility:hidden; }
-    .sentence-card, .translation-card { background:#fff; border:0; border-radius:0; box-shadow:none; padding:8px; margin-bottom:14px; }
-    .sentence { display:none; margin:0; color:#252525; font:1.25rem/1.7 FranziskaWebPro,Georgia,Palatino,"Palatino Linotype",FreeSerif,serif; }
+    #sentenceVocabularyBox.concealed #sentenceVocabulary, .article-info.concealed #articleTitle, .translation-card.concealed #englishSentence { visibility:hidden; }
+    .sentence-card, .translation-card { background:#fff; border:0; border-radius:0; box-shadow:none; padding:8px; }
+    .sentence { margin:0; color:#252525; font:1.2rem/1.7 FranziskaWebPro,Georgia,Palatino,"Palatino Linotype",FreeSerif,serif; padding:8px }
     .sentence[role="link"] { cursor:pointer; }
     .sentence[role="link"]:focus-visible { outline:3px solid #8eaa94; outline-offset:5px; border-radius:4px; }
-    .sentence-vocabulary { margin-top:14px; }
     .vocabulary-entry { margin:0px; color:#252525; font:1.1rem FranziskaWebPro,Georgia,Palatino,"Palatino Linotype",FreeSerif,serif; text-wrap: nowrap;}
     .vocabulary-word { font-weight:bold; }
     .vocabulary-ipa { margin-left:12px; }
     .vocabulary-meaning { margin-left:12px; font:1rem ; color:#444}
-    .english-sentence { display:none;  margin:0; color:var(--ink); font-size:1rem; line-height:1.7; }
-    .controls { position:fixed; z-index:2; left:0; right:0; bottom:0; display:flex; flex-direction:column; gap:8px; padding:10px max(16px, calc((100vw - 820px)/2)) max(12px, env(safe-area-inset-bottom)); background:#fff; }
+    .english-sentence { margin:0; color:var(--ink); font-size:1rem; line-height:1.7; }
+    .controls { border: 1px solid #F8F8F8; position:fixed; z-index:2; left:0; right:0; bottom:0; display:flex; flex-direction:column; gap:8px; padding:10px max(16px, calc((100vw - 820px)/2)) max(12px, env(safe-area-inset-bottom));  }
     .control-buttons { display:flex; gap:12px;}
-    button { flex:1; min-height:48px; border:0; border-radius:0; padding:10px 16px; font:inherit; font-weight:400; cursor:pointer; background:#fff; }
+    button { flex:1; min-height:48px; border:0; border-radius:0; padding:10px 16px; font:inherit; font-weight:400; cursor:pointer; background:transparent; }
     .control-buttons button { -webkit-tap-highlight-color:transparent; }
     .control-buttons button:focus:not(:focus-visible), .control-buttons button:active { outline:none; box-shadow:none; background:#fff; }
-    .previous, .next { background:#fff; color:var(--muted); }
+    .previous, .next { background:transparent; color:var(--muted); }
     button:disabled { opacity:.45; cursor:default; }
     .error { padding:16px; color:#8b2525; background:#fff; border-radius:0; }
     .load-data { margin-top:10px; background:#fff; color:var(--accent); }
@@ -51,6 +50,10 @@ html, body {
   max-width: 100%;
   overflow-x: hidden; /* or clip */
 }
+
+#sentenceVocabulary {
+  padding-top: 16px;
+}
 .vocabulary-entry::-webkit-scrollbar { display: none; }
 .vocabulary-ipa {
   font-family: system-ui, -apple-system, "Segoe UI", Roboto,
@@ -59,7 +62,7 @@ html, body {
   font-style: normal;                     /* IPA doesn't want italics */
   color: #AAA;
 }
-.vocabulary-entry { padding: .35rem .75rem; border-radius: 8px; }
+.vocabulary-entry { padding: .35rem 8px; border-radius: 8px; }
 .vocabulary-entry:nth-child(odd) { background: #FFFFFF; }
 .vocabulary-entry:nth-child(even) { background: #FDFDFD; }
   </style>
@@ -70,9 +73,11 @@ html, body {
     <p id="articleInfo" class="article-info reveal-area concealed" role="button" tabindex="0" aria-label="Show article title" aria-expanded="false"><span id="articleTitle"></span><span id="position" class="position"></span></p>
     <article class="sentence-card">
       <p id="sentence" class="sentence" role="link" tabindex="0" aria-label="Open this German sentence in ChatGPT"></p>
-      <div id="sentenceVocabulary" class="sentence-vocabulary" aria-label="Vocabulary in this sentence" hidden></div>
+      <article id="translationRevealArea" class="translation-card reveal-area concealed" role="button" tabindex="0" aria-label="Show English translation" aria-expanded="false"><p id="englishSentence" class="english-sentence"></p></article>
+      <div id="sentenceVocabularyBox" class="sentence-vocabulary reveal-area concealed" aria-label="Show Vocabulary explained">
+           <div id="sentenceVocabulary"></div>
+    </div>
     </article>
-    <article id="translationRevealArea" class="translation-card reveal-area concealed" role="button" tabindex="0" aria-label="Show English translation" aria-expanded="false"><p id="englishSentence" class="english-sentence"></p></article>
     <p id="error" class="error" hidden></p>
     <button id="chooseDataFile" class="load-data" type="button" hidden>Choose an article JSON file</button>
     <input id="dataFile" type="file" accept=".json,application/json" hidden>

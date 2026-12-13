@@ -9,6 +9,7 @@ const articleTitleNode = document.getElementById("articleTitle");
 const articleInfoNode = document.getElementById("articleInfo");
 const positionNode = document.getElementById("position");
 const sentenceNode = document.getElementById("sentence");
+const sentenceVocabularyBox = document.getElementById("sentenceVocabularyBox");
 const sentenceVocabularyNode = document.getElementById("sentenceVocabulary");
 const englishSentenceNode = document.getElementById("englishSentence");
 const translationRevealArea = document.getElementById("translationRevealArea");
@@ -48,6 +49,7 @@ function enableReveal(area, label) {
 
 enableReveal(articleInfoNode, "article title");
 enableReveal(translationRevealArea, "English translation");
+enableReveal(sentenceVocabularyBox, "Vocabulary explained");
 
 function renderSentence() {
   const sentence = sentences[sentenceIndex];
