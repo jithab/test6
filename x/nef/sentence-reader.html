@@ -22,6 +22,7 @@
     .sentence { margin:0; color:#252525; font:1.2rem/1.7 FranziskaWebPro,Georgia,Palatino,"Palatino Linotype",FreeSerif,serif; padding:8px }
     .sentence[role="link"] { cursor:pointer; }
     .sentence[role="link"]:focus-visible { outline:3px solid #8eaa94; outline-offset:5px; border-radius:4px; }
+    .sentence-audio { margin:4px 8px 8px; padding:6px 10px; min-height:36px; border:1px solid #dedede; border-radius:6px; color:var(--accent); background:#fff; font-size:.9rem; }
     .vocabulary-entry { margin:0px; color:#252525; font:1.1rem FranziskaWebPro,Georgia,Palatino,"Palatino Linotype",FreeSerif,serif; text-wrap: nowrap;}
     .vocabulary-word { font-weight:bold; }
     .vocabulary-ipa { margin-left:12px; }
@@ -66,13 +67,14 @@ html, body {
 .vocabulary-entry:nth-child(odd) { background: #FFFFFF; }
 .vocabulary-entry:nth-child(even) { background: #FDFDFD; }
   </style>
-  <script src="sentence-reader.js?v=20261210-2" defer></script>
+  <script src="sentence-reader.js?v=20261220-4" defer></script>
 </head>
 <body>
   <main>
     <p id="articleInfo" class="article-info reveal-area concealed" role="button" tabindex="0" aria-label="Show article title" aria-expanded="false"><span id="articleTitle"></span><span id="position" class="position"></span></p>
     <article class="sentence-card">
       <p id="sentence" class="sentence" role="link" tabindex="0" aria-label="Open this German sentence in ChatGPT"></p>
+      <button id="playSentenceAudio" class="sentence-audio" type="button" hidden>▶ Play sentence</button>
       <article id="translationRevealArea" class="translation-card reveal-area concealed" role="button" tabindex="0" aria-label="Show English translation" aria-expanded="false"><p id="englishSentence" class="english-sentence"></p></article>
       <div id="sentenceVocabularyBox" class="sentence-vocabulary reveal-area concealed" aria-label="Show Vocabulary explained">
            <div id="sentenceVocabulary"></div>

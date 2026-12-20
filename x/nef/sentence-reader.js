@@ -18,9 +18,75 @@ const previousButton = document.getElementById("previousButton");
 const nextButton = document.getElementById("nextButton");
 const chooseDataFileButton = document.getElementById("chooseDataFile");
 const dataFileInput = document.getElementById("dataFile");
+const playSentenceAudioButton = document.getElementById("playSentenceAudio");
+const AudioContextConstructor = window.AudioContext || window.webkitAudioContext;
+const sentenceAudioContext = AudioContextConstructor ? new AudioContextConstructor() : null;
 let sentences = [];
 let sentenceIndex = 0;
 let positionStorageKey = null;
+let sentenceAudioUrl = null;
+let sentenceAudioBuffer = null;
+let currentSentenceSource = null;
+let audioLoadRequest = 0;
+
+function timestampToSeconds(timestamp) {
+  if (typeof timestamp === "number" && Number.isFinite(timestamp)) return timestamp;
+  if (typeof timestamp !== "string") return null;
+  const match = timestamp.match(/^(?:(\d+):)?([0-5]?\d):([0-5]\d)(?:\.(\d{1,3}))?$/);
+  if (!match) return null;
+  const hours = Number(match[1] || 0);
+  const minutes = Number(match[2]);
+  const seconds = Number(match[3]);
+  const milliseconds = Number((match[4] || "").padEnd(3, "0"));
+  return hours * 3600 + minutes * 60 + seconds + milliseconds / 1000;
+}
+
+function stopSentenceAudio() {
+  if (currentSentenceSource) {
+    const source = currentSentenceSource;
+    currentSentenceSource = null;
+    source.onended = null;
+    try {
+      source.stop();
+    } catch (error) {
+      // The source may have ended before the stop request.
+    }
+  }
+  playSentenceAudioButton.textContent = "▶ Play sentence";
+}
+
+function updateSentenceAudio(sentence) {
+  stopSentenceAudio();
+  const hasAudio = Boolean(sentenceAudioUrl);
+  const start = timestampToSeconds(sentence.start);
+  const end = timestampToSeconds(sentence.end);
+  const hasSegment = start !== null && end !== null && end > start;
+  playSentenceAudioButton.hidden = !hasAudio || !hasSegment;
+  const startsWithinAudio = !sentenceAudioBuffer || start < sentenceAudioBuffer.duration;
+  playSentenceAudioButton.disabled = !hasAudio || !hasSegment || !startsWithinAudio || !sentenceAudioBuffer || !sentenceAudioContext;
+  playSentenceAudioButton.title = sentenceAudioContext ? "Play this sentence from its timestamp in the audio" : "Audio playback is not supported in this browser";
+}
+
+async function loadSentenceAudio(url) {
+  const requestId = ++audioLoadRequest;
+  sentenceAudioUrl = url;
+  sentenceAudioBuffer = null;
+  if (sentences.length) updateSentenceAudio(sentences[sentenceIndex]);
+  if (!sentenceAudioContext) return;
+  try {
+    const response = await fetch(url, { cache: "no-store" });
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    const buffer = await sentenceAudioContext.decodeAudioData(await response.arrayBuffer());
+    if (requestId !== audioLoadRequest) return;
+    sentenceAudioBuffer = buffer;
+    if (sentences.length) updateSentenceAudio(sentences[sentenceIndex]);
+  } catch (error) {
+    if (requestId !== audioLoadRequest) return;
+    console.error("Sentence audio load failed:", url, error);
+    playSentenceAudioButton.disabled = true;
+    playSentenceAudioButton.title = "Could not load the sentence audio file";
+  }
+}
 
 function saveSentenceIndex() {
   if (!positionStorageKey) return;
@@ -57,6 +123,7 @@ function renderSentence() {
   sentenceNode.textContent = sentence.de;
   englishSentenceNode.textContent = sentence.en;
   renderSentenceVocabulary(sentence.words);
+  updateSentenceAudio(sentence);
   saveSentenceIndex();
   previousButton.disabled = sentenceIndex === 0;
   nextButton.disabled = sentenceIndex === sentences.length - 1;
@@ -93,6 +160,38 @@ function renderSentenceVocabulary(words) {
     sentenceVocabularyNode.append(row);
   }
 }
+
+playSentenceAudioButton.addEventListener("click", async () => {
+  if (currentSentenceSource) {
+    stopSentenceAudio();
+    return;
+  }
+  const sentence = sentences[sentenceIndex];
+  const start = timestampToSeconds(sentence.start);
+  const end = timestampToSeconds(sentence.end);
+  if (start === null || end === null || end <= start || !sentenceAudioBuffer || !sentenceAudioContext) return;
+
+  const playableEnd = Math.min(end, sentenceAudioBuffer.duration);
+  if (start >= playableEnd) return;
+  try {
+    await sentenceAudioContext.resume();
+    const source = sentenceAudioContext.createBufferSource();
+    source.buffer = sentenceAudioBuffer;
+    source.connect(sentenceAudioContext.destination);
+    currentSentenceSource = source;
+    source.onended = () => {
+      if (currentSentenceSource === source) {
+        currentSentenceSource = null;
+        playSentenceAudioButton.textContent = "▶ Play sentence";
+      }
+    };
+    playSentenceAudioButton.textContent = "■ Stop sentence";
+    source.start(0, start, playableEnd - start);
+  } catch (error) {
+    stopSentenceAudio();
+    console.error("Sentence audio could not be played:", error);
+  }
+});
 
 function openChatGPTWithSentence(sentence) {
   const prompt = `Show the german text in bold and then next line english meaning. After that show each word in bold, IPA and meaning one at a line.\n\n${sentence}`;
@@ -134,6 +233,18 @@ function applyData(data) {
     throw new Error("Unexpected quiz data format");
   }
   articleTitleNode.textContent = data.title;
+  stopSentenceAudio();
+  audioLoadRequest++;
+  sentenceAudioUrl = null;
+  sentenceAudioBuffer = null;
+  if (typeof data.audio === "string" && data.audio) {
+    const audioUrl = new URL(data.audio, quizDataUrl);
+    if (audioUrl.origin !== window.location.origin) {
+      throw new Error("Audio must be hosted on the same origin as the sentence reader");
+    }
+    sentenceAudioUrl = audioUrl.href;
+    void loadSentenceAudio(sentenceAudioUrl);
+  }
   sentences = data.articleSentences;
   positionStorageKey = `sentence-reader-position:${data.title}`;
   try {
