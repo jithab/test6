@@ -19,6 +19,7 @@
     .score { color:var(--accent); font-weight:750; }
     .word-trigger { cursor:pointer; text-decoration:underline; text-decoration-color:#c5d0c3; text-decoration-thickness:2px; text-underline-offset:6px; }
     .word-trigger:focus-visible { outline:3px solid #8eaa94; outline-offset:6px; border-radius:4px; }
+    .quiz-word-ipa { margin:-16px 0 22px; color:#858b84; font-family:ui-monospace,monospace; font-size:.9rem; }
     .article-modal { position:absolute; top:0; left:0; right:0; z-index:10; min-height:100vh; background:#20251fd9; padding:0; }
     .article-sheet { width:100%; min-height:100vh; background:var(--card); display:flex; flex-direction:column; overflow:visible; }
     .article-head { flex:none; padding:18px clamp(18px,4vw,42px); border-bottom:1px solid var(--line); text-align:center; }
@@ -42,8 +43,8 @@
     .choice { text-align:left; min-height:60px; padding:14px 17px; border-radius:13px; border:1px solid var(--line); background:#fff; color:var(--ink); transition:transform .12s ease, border-color .12s ease, background .12s ease; }
     .quiz-drag-handle { width:48px; height:7px; margin:-8px auto 18px; border-radius:99px; background:#d3d7cc; cursor:ns-resize; touch-action:none; user-select:none; }
     #quizCard.dragging { box-shadow:0 20px 55px #20251f33; }
-    #quizCard.align-right #word, #quizCard.align-right .choice { text-align:right; }
-    #quizCard.align-left #word, #quizCard.align-left .choice { text-align:left; }
+    #quizCard.align-right #word, #quizCard.align-right #wordIpa, #quizCard.align-right .choice { text-align:right; }
+    #quizCard.align-left #word, #quizCard.align-left #wordIpa, #quizCard.align-left .choice { text-align:left; }
     .choice:hover:not(:disabled) { border-color:#8eaa94; transform:translateY(-1px); }
     .choice:disabled { cursor:default; }
     .choice.correct { border-color:#7fc59d; background:var(--green-bg); color:#145b39; }
@@ -62,7 +63,7 @@
     [hidden] { display:none !important; }
     @media (prefers-reduced-motion:reduce) { *,*::before,*::after { transition:none !important; } }
   </style>
-  <script src="vocab-quiz.js?v=20261205-5" defer></script>
+  <script src="vocab-quiz.js?v=20261229-9" defer></script>
 </head>
 <body>
   <main>
@@ -72,6 +73,7 @@
       <div id="quizDragHandle" class="quiz-drag-handle" role="separator" aria-label="Drag quiz card up or down" tabindex="0"></div>
       <div class="meta"><span id="score" class="score">Score: 0. Remaining: 0</span></div>
       <h2 id="word" class="word-trigger" role="button" tabindex="0" title="Click to view this word in the article"></h2>
+      <p id="wordIpa" class="quiz-word-ipa"></p>
       <div id="options" class="choices"></div>
     </section>
 
