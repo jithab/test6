@@ -27,6 +27,7 @@ const $ = (id) => document.getElementById(id);
 const card = $("quizCard");
 const done = $("doneCard");
 const wordNode = $("word");
+const wordIpaNode = $("wordIpa");
 const scoreNode = $("score");
 const articleInfoNode = $("articleInfo");
 const articleModal = $("articleModal");
@@ -114,6 +115,8 @@ function showCurrent() {
   const pool = eligible.length ? eligible : remaining;
   current = resumeCurrent || pool[Math.floor(Math.random() * pool.length)];
   wordNode.textContent = current.word;
+  wordIpaNode.textContent = current.ipa || "";
+  wordIpaNode.hidden = !current.ipa;
   updateScore();
   optionsNode.hidden = false;
   optionsNode.replaceChildren();
@@ -253,12 +256,40 @@ document.addEventListener("keydown", (event) => {
 window.addEventListener("popstate", () => {
   if (!articleModal.hidden) closeArticle(true);
 });
+function entriesFromSentences(sentences) {
+  const entriesByKey = new Map();
+  sentences.forEach((sentence, sentenceIndex) => {
+    if (!Array.isArray(sentence.words)) return;
+    for (const item of sentence.words) {
+      if (!item || typeof item.word !== "string" || typeof item.meaning !== "string") continue;
+      const key = `${item.word.toLocaleLowerCase()}\u0000${item.meaning}`;
+      let entry = entriesByKey.get(key);
+      if (!entry) {
+        entry = { group: "word", word: item.word, meaning: item.meaning, ipa: item.ipa || "", sentences: [] };
+        entriesByKey.set(key, entry);
+      }
+      entry.sentences.push(sentenceIndex);
+    }
+  });
+  return [...entriesByKey.values()];
+}
+
 function applyQuizData(data) {
-  if (!Array.isArray(data.entries) || !Array.isArray(data.articleSentences) || !data.articleSentences.every((sentence) => sentence && typeof sentence.de === "string" && typeof sentence.en === "string") || typeof data.title !== "string") {
+  if (!Array.isArray(data.articleSentences) || !data.articleSentences.every((sentence) => sentence && typeof sentence.de === "string" && typeof sentence.en === "string") || typeof data.title !== "string") {
     throw new Error("Quiz data has an unexpected format");
   }
+  const entries = Array.isArray(data.entries) ? data.entries : entriesFromSentences(data.articleSentences);
+  const usableEntries = entries.filter((entry) => {
+    if (!entry || typeof entry.word !== "string" || typeof entry.meaning !== "string") return false;
+    const word = entry.word.trim();
+    const wordLength = [...word].length;
+    return wordLength >= 5 && wordLength <= 12 && !/^\p{Lu}/u.test(word);
+  });
+  if (!usableEntries.length) {
+    throw new Error("Quiz data has no vocabulary entries between 5 and 12 characters");
+  }
   articleInfoNode.textContent = data.title;
-  allEntries = data.entries;
+  allEntries = usableEntries;
   articleSentences = data.articleSentences;
   const dataPath = quizDataUrl?.pathname || new URL(requestedDataPath, window.location.href).pathname;
   progressStorageKey = `german-vocab-quiz:${dataPath}`;
