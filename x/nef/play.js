@@ -3,13 +3,10 @@ const requestedData = params.get("data") || params.get("json");
 const titleNode = document.getElementById("title");
 const errorNode = document.getElementById("error");
 const audio = document.getElementById("audio");
-const wakeLockNote = document.getElementById("wakeLockNote");
 const sentencesNode = document.getElementById("sentences");
 let sentences = [];
 let activeIndex = -1;
 let jsonAudioUrl = null;
-let screenWakeLock = null;
-
 function timestampToSeconds(value) {
   if (typeof value === "number" && Number.isFinite(value)) return value;
   if (typeof value !== "string") return null;
@@ -21,31 +18,6 @@ function timestampToSeconds(value) {
 function showError(message) {
   errorNode.textContent = message;
   errorNode.hidden = false;
-}
-
-async function keepScreenAwake() {
-  if (!("wakeLock" in navigator) || !window.isSecureContext) {
-    wakeLockNote.textContent = "This connection cannot keep the screen awake. Open the page over HTTPS to enable it.";
-    wakeLockNote.hidden = false;
-    return;
-  }
-  if (document.visibilityState !== "visible") return;
-  try {
-    screenWakeLock = await navigator.wakeLock.request("screen");
-    wakeLockNote.hidden = true;
-    screenWakeLock.addEventListener("release", () => { screenWakeLock = null; }, { once: true });
-  } catch (error) {
-    wakeLockNote.textContent = "Could not keep the screen awake. Keep this page open and check your browser's power settings.";
-    wakeLockNote.hidden = false;
-    console.warn("Could not keep the screen awake:", error);
-  }
-}
-
-async function allowScreenToSleep() {
-  if (!screenWakeLock) return;
-  const lock = screenWakeLock;
-  screenWakeLock = null;
-  try { await lock.release(); } catch (error) { /* The browser may have released it already. */ }
 }
 
 function setActive(index) {
@@ -121,12 +93,6 @@ async function loadUrl(url) {
 
 audio.addEventListener("timeupdate", () => syncHighlight());
 audio.addEventListener("seeked", () => syncHighlight());
-audio.addEventListener("play", () => { syncHighlight(); void keepScreenAwake(); });
-audio.addEventListener("pause", () => { void allowScreenToSleep(); });
-audio.addEventListener("ended", () => { syncHighlight(); void allowScreenToSleep(); });
-document.addEventListener("visibilitychange", () => {
-  if (document.visibilityState === "visible" && !audio.paused && !audio.ended) void keepScreenAwake();
-});
 
 if (requestedData) {
   loadUrl(requestedData).catch((error) => showError(error.message || "Could not load the segment JSON."));
