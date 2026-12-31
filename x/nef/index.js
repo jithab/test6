@@ -16,7 +16,7 @@ async function loadArticles() {
       title.textContent = article.title;
       const actions = document.createElement("div");
       actions.className = "article-actions";
-      for (const [label, page] of [["Read", "sentence-reader.html"], ["Quiz", "vocab-quiz.html"]]) {
+      for (const [label, page] of [["Read", "sentence-reader.html"], ["Quiz", "vocab-quiz.html"], ["Play", "play.html"]]) {
         const link = document.createElement("a");
         const target = new URL(page, window.location.href);
         target.searchParams.set("data", article.data);
