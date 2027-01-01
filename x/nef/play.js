@@ -7,6 +7,57 @@ const sentencesNode = document.getElementById("sentences");
 let sentences = [];
 let activeIndex = -1;
 let jsonAudioUrl = null;
+let activeScrollFrame = 0;
+let manualScrollUntil = 0;
+let manualResumeTimer = 0;
+
+function suspendAutoScroll() {
+  manualScrollUntil = performance.now() + 3000;
+  cancelAnimationFrame(activeScrollFrame);
+  activeScrollFrame = 0;
+  clearTimeout(manualResumeTimer);
+  manualResumeTimer = setTimeout(() => {
+    if (!audio.paused && activeIndex >= 0) {
+      const activeNode = sentencesNode.children[activeIndex];
+      if (activeNode) scrollSentenceToCenter(activeNode);
+    }
+  }, 3000);
+}
+
+window.addEventListener("wheel", suspendAutoScroll, { passive: true });
+window.addEventListener("touchstart", suspendAutoScroll, { passive: true });
+window.addEventListener("touchmove", suspendAutoScroll, { passive: true });
+window.addEventListener("keydown", (event) => {
+  if (["ArrowDown", "ArrowUp", "PageDown", "PageUp", "Home", "End"].includes(event.key)) suspendAutoScroll();
+});
+window.addEventListener("pointerdown", (event) => {
+  if (event.clientX >= window.innerWidth - 18) suspendAutoScroll();
+});
+
+function scrollSentenceToCenter(node) {
+  if (performance.now() < manualScrollUntil) return;
+  cancelAnimationFrame(activeScrollFrame);
+  const targetY = window.scrollY + node.getBoundingClientRect().top - (window.innerHeight - node.getBoundingClientRect().height) / 2;
+  const startY = window.scrollY;
+  const distance = targetY - startY;
+  if (distance <= 2) return;
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    window.scrollTo(0, targetY);
+    return;
+  }
+  const duration = 6000;
+  const startedAt = performance.now();
+  function step(now) {
+    const progress = Math.min((now - startedAt) / duration, 1);
+    const eased = progress < 0.5
+      ? 4 * progress * progress * progress
+      : 1 - Math.pow(-2 * progress + 2, 3) / 2;
+    window.scrollTo(0, startY + distance * eased);
+    if (progress < 1) activeScrollFrame = requestAnimationFrame(step);
+  }
+  activeScrollFrame = requestAnimationFrame(step);
+}
+
 function timestampToSeconds(value) {
   if (typeof value === "number" && Number.isFinite(value)) return value;
   if (typeof value !== "string") return null;
@@ -27,6 +78,7 @@ function setActive(index) {
     const isActive = i === index;
     node.classList.toggle("active", isActive);
     node.setAttribute("aria-current", isActive ? "true" : "false");
+    if (isActive) scrollSentenceToCenter(node);
   }
 }
 
