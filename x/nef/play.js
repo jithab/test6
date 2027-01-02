@@ -7,6 +7,7 @@ const sentencesNode = document.getElementById("sentences");
 let sentences = [];
 let activeIndex = -1;
 let jsonAudioUrl = null;
+let screenWakeLock = null;
 let activeScrollFrame = 0;
 let manualScrollUntil = 0;
 let manualResumeTimer = 0;
@@ -56,6 +57,26 @@ function scrollSentenceToCenter(node) {
     if (progress < 1) activeScrollFrame = requestAnimationFrame(step);
   }
   activeScrollFrame = requestAnimationFrame(step);
+}
+
+
+async function setScreenAwake(awake) {
+  if (!("wakeLock" in navigator)) return;
+  try {
+    if (awake && document.visibilityState === "visible" && !screenWakeLock) {
+      const lock = await navigator.wakeLock.request("screen");
+      screenWakeLock = lock;
+      lock.addEventListener("release", () => {
+        if (screenWakeLock === lock) screenWakeLock = null;
+      }, { once: true });
+    } else if (!awake && screenWakeLock) {
+      const lock = screenWakeLock;
+      screenWakeLock = null;
+      await lock.release();
+    }
+  } catch (error) {
+    console.warn("Screen wake lock could not be changed:", error);
+  }
 }
 
 function timestampToSeconds(value) {
@@ -145,6 +166,14 @@ async function loadUrl(url) {
 
 audio.addEventListener("timeupdate", () => syncHighlight());
 audio.addEventListener("seeked", () => syncHighlight());
+audio.addEventListener("play", () => { void setScreenAwake(true); });
+audio.addEventListener("pause", () => { void setScreenAwake(false); });
+audio.addEventListener("ended", () => { void setScreenAwake(false); });
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "visible" && !audio.paused) void setScreenAwake(true);
+  else if (document.visibilityState !== "visible") void setScreenAwake(false);
+});
+window.addEventListener("pagehide", () => { void setScreenAwake(false); });
 
 if (requestedData) {
   loadUrl(requestedData).catch((error) => showError(error.message || "Could not load the segment JSON."));
